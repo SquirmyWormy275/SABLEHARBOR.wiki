@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/advisory/templates/INDEPENDENT_REVIEW_MEMO_TEMPLATE.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/advisory/templates/INDEPENDENT_REVIEW_MEMO_TEMPLATE.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 

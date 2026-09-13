@@ -53,7 +53,7 @@ Related reading describes useful connections, not additional reporting lines.
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 

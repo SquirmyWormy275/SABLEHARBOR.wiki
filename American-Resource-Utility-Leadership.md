@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/organization/charts/people-aru-leadership.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/organization/charts/people-aru-leadership.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![American Resource Utility Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/321354190005c17bd91fa15ce15bb1c57be56f88/docs/organization/assets/current/people-aru-leadership.png)
+![American Resource Utility Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/organization/assets/current/people-aru-leadership.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/organization/assets/current/people-aru-leadership.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/organization/assets/current/people-aru-leadership.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Years identify service with the original employer; group acquisition was in 2026.
 
@@ -34,4 +34,4 @@ Years identify service with the original employer; group acquisition was in 2026
 
 ## Sources
 
-- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)
+- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)

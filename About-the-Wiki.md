@@ -17,9 +17,9 @@ The wiki's canonical presentation source lives here in ordinary Markdown. Seven 
 
 The [live GitHub Wiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki) is initialized and published. Its first 56-page edition was accepted in September 2026; [PR #155](https://github.com/SquirmyWormy275/SABLEHARBOR/pull/155) expanded it to substantive business, department and history articles with 198 full supporting records. Earlier endpoint-unavailable reports are historical.
 
-The remote `sable-harbor-wiki-manifest.json` is the current publication receipt. It identifies the accepted source revision, page hashes and reading inputs. The [publication freshness workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/.github/workflows/wiki-freshness.yml) checks those inputs and the actual remote page bytes after main changes and daily. It reports stale content, independent edits or inspection errors; it does not publish automatically.
+The remote `sable-harbor-wiki-manifest.json` is the current publication receipt. It identifies the accepted source revision, page hashes and reading inputs. The [publication freshness workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/.github/workflows/wiki-freshness.yml) checks those inputs and the actual remote page bytes after main changes and daily. It reports stale content, independent edits or inspection errors; it does not publish automatically.
 
-Publish a clean, refreshed accepted-main checkout with `make wiki-publish`, using existing local Git authentication. The optional [manual Actions workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/.github/workflows/publish-wiki.yml) requires its own configured `WIKI_TOKEN`. No personal token needs to be copied to repository secrets for local publication.
+Publish a clean, refreshed accepted-main checkout with `make wiki-publish`, using existing local Git authentication. The optional [manual Actions workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/.github/workflows/publish-wiki.yml) requires its own configured `WIKI_TOKEN`. No personal token needs to be copied to repository secrets for local publication.
 
 The Wiki is a reading edition, not an independently edited source. Preserve the [Wiki policy](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Public-Repository-and-Wiki-Policy). Historical page addresses remain as routes to the clearer titles, including links to their original sections.
 
@@ -38,6 +38,6 @@ python -m pip install -r tools/documents/reader-preview-requirements.txt
 python tools/documents/preview_reader.py
 ```
 
-Open `http://127.0.0.1:8765/README.md` for repository Markdown. To review the composed reading edition and historical routes, use the export and browser commands in the [publication guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/tools/wiki/README.md). It serves only on the local machine and does not publish the wiki. The preview is an approximation; final GitHub layout may differ. Stop with Ctrl+C.
+Open `http://127.0.0.1:8765/README.md` for repository Markdown. To review the composed reading edition and historical routes, use the export and browser commands in the [publication guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/tools/wiki/README.md). It serves only on the local machine and does not publish the wiki. The preview is an approximation; final GitHub layout may differ. Stop with Ctrl+C.
 
 The [automated browser review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Repository-Checks#wiki-browser-review) checks department and business headers in light/dark themes and mobile/desktop viewports, preserving approved header hashes. Screenshots are review artifacts, not new visual sources.

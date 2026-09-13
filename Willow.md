@@ -2,7 +2,7 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/321354190005c17bd91fa15ce15bb1c57be56f88/assets/brand/logos/willow__reverse-horizontal.png" alt="Approved Willow logo" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/dff38f04131b8f10cd62b543becb71aec5a7080a/assets/brand/logos/willow__reverse-horizontal.png" alt="Approved Willow logo" width="360">
 
 Willow builds and tests industrial prototypes, sensors, software and experimental processes at the Pittsburgh-area Fort. Its outputs include experiments, failed-test records, prototypes and qualified transfers to operating owners.
 
@@ -38,7 +38,7 @@ Follow an experiment from its question and budget to a useful transfer or a reco
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
 
 Willow is an internal parent-book program and cost center, not a subsidiary or a product-sales business. Klein is its historical Pittsburgh lineage. The Fort’s three sheds and outdoor Museum have distinct functions.
 
@@ -47,7 +47,7 @@ Willow is an internal parent-book program and cost center, not a subsidiary or a
 
 ### Source: Willow — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/business-lines/WILLOW.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/business-lines/WILLOW.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -87,7 +87,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -103,7 +103,7 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ## Organization and people
 
-[![Willow existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/321354190005c17bd91fa15ce15bb1c57be56f88/docs/organization/assets/current/willow-fort.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort)
+[![Willow existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/organization/assets/current/willow-fort.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort)
 
 [Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort). Grouped functions are not automatically reporting lines, separate companies or additional employees.
 
@@ -132,9 +132,9 @@ The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 | Open | What you will find |
 |---|---|
 | [Fort and Bedford programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the Fort’s building purposes, visitor/service separation and explicit planning assumptions. |
-| [Fort master plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
+| [Fort master plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 [Klein, Emberline and the Willow transition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow) · [Failed research projects](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
 

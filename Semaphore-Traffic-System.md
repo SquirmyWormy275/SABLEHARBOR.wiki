@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/j2/alexandria/SEMAPHORE_TRAFFIC_SYSTEM.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/j2/alexandria/SEMAPHORE_TRAFFIC_SYSTEM.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -7,7 +7,7 @@
 **Document ID:** `SH-J2-SEMAPHORE-001` | **Version:** 1.0.1 | **Revised:** September 6, 2026 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** Canon, Judgment, EIB, provenance, temporal integrity | **Cross-reference:** `PROVENANCE_AND_LINEAGE.md`; `TEMPORAL_INTEGRITY.md`; `AI_AUTHORITY_AND_HUMAN_AUTHORSHIP.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks the precedence vocabulary and supersedes the earlier PROVISIONAL/deferred vocabulary state. The broader runtime implementation remains open; earlier approvals retain their historical scope.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks the precedence vocabulary and supersedes the earlier PROVISIONAL/deferred vocabulary state. The broader runtime implementation remains open; earlier approvals retain their historical scope.
 
 Semaphore is the cable-like longitudinal intelligence/decision traffic medium: durable, searchable, threaded, referential, supersession-aware, historically navigable, and human-authored. It is not Slack with formal typography and not a one-page cap on major decisions.
 

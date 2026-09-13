@@ -1,6 +1,6 @@
 # J2 Headquarters
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/19e92a08438dbc3e03dc18862750bf38577a602a/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -33,7 +33,7 @@ Headquarters coordinates the J2 institution and its supporting capacity. Read th
 
 ### Source: J2 HEADQUARTERS DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/19e92a08438dbc3e03dc18862750bf38577a602a/docs/j2/J2_HEADQUARTERS.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/j2/J2_HEADQUARTERS.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -95,13 +95,13 @@ J2's privileged access exists to improve institutional contact with reality and 
 - [Headquarters doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) — Institutional responsibilities and support structure.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 28 headquarters billets within the 237-billet J2 total.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Jonathan Goldstryker, Head of J2, joined 2020; Amanda Chenahot, Deputy Head, joined 2021.
-- [Controlled headquarters publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/19e92a08438dbc3e03dc18862750bf38577a602a/docs/j2/publications/SH-J2-HQ-001_v1.0.0.pdf) — Reader edition.
+- [Controlled headquarters publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/j2/publications/SH-J2-HQ-001_v1.0.0.pdf) — Reader edition.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/19e92a08438dbc3e03dc18862750bf38577a602a/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![J2 Headquarters — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/19e92a08438dbc3e03dc18862750bf38577a602a/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/19e92a08438dbc3e03dc18862750bf38577a602a/docs/organization/assets/current/corporate-j2.png)
+[![J2 Headquarters — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/corporate-j2.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 

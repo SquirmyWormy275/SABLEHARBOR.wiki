@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/enterprise/business/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/enterprise/business/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -6,7 +6,7 @@
 
 This separately versioned model replaces the **2027–2031 Core operating forecast** with business events. It retains the complete 2026 enterprise reconstruction, existing Core asset/debt balances, the industrial physical/financial models, legal ownership, funding limits and consolidation. Neither finance v0.1 nor industrial release v2 is rewritten.
 
-The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [unit export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) define interpretation and evidence. The [release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) identifies distribution. All new prices, contracts, future occupancy and process assumptions are public synthetic conditional inputs, not observed history, approved price lists or commitments.
+The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [unit export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) define interpretation and evidence. The [release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) identifies distribution. All new prices, contracts, future occupancy and process assumptions are public synthetic conditional inputs, not observed history, approved price lists or commitments.
 
 ```bash
 uv sync --frozen --all-extras

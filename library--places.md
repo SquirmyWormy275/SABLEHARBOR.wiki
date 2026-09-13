@@ -83,6 +83,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialfacilitiesvisitorv08artifacts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialfacilitiesvisitorv08artifacts)
 <a id="geospatialfacilitiesworkbench"></a>
 - [Continue to geospatialfacilitiesworkbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialfacilitiesworkbench)
+<a id="geospatialfinalization"></a>
+- [Continue to geospatialfinalization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialfinalization)
 <a id="geospatialhistory"></a>
 - [Continue to geospatialhistory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistory)
 <a id="geospatialhistoryrc3"></a>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/business-lines/CURRENT_SOURCE_CROSSWALK.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/business-lines/CURRENT_SOURCE_CROSSWALK.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -23,4 +23,4 @@
 | PR #9 / PR #13 | accepted finance platform and PR13 reconciliation closeout | September 3 backlog | #9 merged; #13 closed as reconciled through #93. |
 | Geography | PR #105 and geospatial program closeout matrix | superseded Geo drafts and approximate historical placement | Do not reopen the accepted topology; #106–108 retain specific evidence gaps. |
 
-The [development review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/dff38f04131b8f10cd62b543becb71aec5a7080a/docs/internal/development/REPOSITORY_DEVELOPMENT_REVIEW_2026-09-09.md) supplies commit-pinned evidence for each finding. Current paths are intentional living references; release manifests supply immutable hashes. A publication or modeled value does not override the source’s fact state. Remaining OPEN facts are not permission to invent a convenient answer.
+The [development review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/internal/development/REPOSITORY_DEVELOPMENT_REVIEW_2026-09-09.md) supplies commit-pinned evidence for each finding. Current paths are intentional living references; release manifests supply immutable hashes. A publication or modeled value does not override the source’s fact state. Remaining OPEN facts are not permission to invent a convenient answer.

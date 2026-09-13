@@ -6,11 +6,11 @@ Generated reconciliation queue, not an assertion that every unpaired record lack
 
 | State | Records |
 |---|---:|
-| COUNTERPART_REVIEW_REQUIRED | 30 |
+| COUNTERPART_REVIEW_REQUIRED | 31 |
 | HISTORICAL_COUNTERPART_UNRESOLVED | 57 |
 | NAVIGATION_ALIAS_NO_PUBLICATION | 3 |
 | READER_MAINTENANCE_NO_LETTERHEAD | 112 |
-| READER_OR_MAINTENANCE_PAGE | 153 |
+| READER_OR_MAINTENANCE_PAGE | 154 |
 | UNRESOLVED_DOCUMENT_COUNTERPART | 227 |
 | VERIFIED_ACCEPTED_EVIDENCE_PACKET | 1 |
 | VERIFIED_CHART_PUBLICATION | 40 |
@@ -19,39 +19,40 @@ Generated reconciliation queue, not an assertion that every unpaired record lack
 
 ## Records requiring counterpart reconciliation
 
-Finance records route to [SH-FIN-HUMAN-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/handoffs/FINANCE_HUMAN_EVIDENCE_COMPLETION.md). Other corporate records require scoped format review before any batch rendering. Existing approved visuals are retained; this queue does not authorize automatic publication.
+Finance records route to [SH-FIN-HUMAN-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/handoffs/FINANCE_HUMAN_EVIDENCE_COMPLETION.md). Other corporate records require scoped format review before any batch rendering. Existing approved visuals are retained; this queue does not authorize automatic publication.
 
-- [Contributing to Sable Harbor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/CONTRIBUTING.md) — Corporate document-format reconciliation
-- [Branch and Pull Request Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/audit/BRANCH_AND_PR_REGISTER.md) — SH-FIN-HUMAN-001
-- [Repository completion batch — September 13, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/audit/COMPLETION_BATCH_2026-09-13.md) — SH-FIN-HUMAN-001
-- [Outstanding issue review — September 12, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/audit/ISSUE_CLOSEOUT_2026-09-12.md) — SH-FIN-HUMAN-001
+- [Contributing to Sable Harbor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/CONTRIBUTING.md) — Corporate document-format reconciliation
+- [Branch and Pull Request Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/BRANCH_AND_PR_REGISTER.md) — SH-FIN-HUMAN-001
+- [Repository completion batch — September 13, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/COMPLETION_BATCH_2026-09-13.md) — SH-FIN-HUMAN-001
+- [Outstanding issue review — September 12, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/ISSUE_CLOSEOUT_2026-09-12.md) — SH-FIN-HUMAN-001
 - [Accounting, finance and audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) — SH-FIN-HUMAN-001
-- [Current industrial transaction and tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) — SH-FIN-HUMAN-001
-- [Actionable CCF procedure deltas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/internal/development/CCF_ACTIONABLE_CONTROL_DELTAS_2026-09-12.md) — Corporate document-format reconciliation
-- [Integrated CCF delivery workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/internal/development/CCF_INTEGRATED_DELIVERY_WORKFLOW_2026-09-12.md) — Corporate document-format reconciliation
-- [A practical first CCF system](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/internal/development/CCF_PILOT_SYSTEM_DESIGN_2026-09-12.md) — Corporate document-format reconciliation
-- [ARU share purchase, closing and tax bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/assets-rights/SH-LEGAL-READ-ARU-001.md) — SH-FIN-HUMAN-001
-- [Cradle host rights and material title](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/assets-rights/SH-LEGAL-READ-HOST-001.md) — SH-FIN-HUMAN-001
-- [Northern Nevada planning deed and cost boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/assets-rights/SH-LEGAL-READ-NV-001.md) — SH-FIN-HUMAN-001
-- [Red Wash purchase and closing-rights schedule](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/assets-rights/SH-LEGAL-READ-RW-001.md) — SH-FIN-HUMAN-001
-- [Campus and operating-site tenure review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/assets-rights/SH-LEGAL-READ-TENURE-001.md) — SH-FIN-HUMAN-001
-- [Advisory engagement and outcome terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/commercial/SH-LEGAL-READ-ADV-001.md) — SH-FIN-HUMAN-001
-- [Atlas licensing and amendment evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/commercial/SH-LEGAL-READ-ATL-001.md) — SH-FIN-HUMAN-001
-- [Colocation orders and SLA review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/commercial/SH-LEGAL-READ-COLO-001.md) — SH-FIN-HUMAN-001
-- [Taylor–Red Wash service terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) — SH-FIN-HUMAN-001
-- [Financing approvals and capital boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/corporate/SH-LEGAL-READ-CAPITAL-001.md) — SH-FIN-HUMAN-001
-- [Advisory carry and workforce instrument boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/corporate/SH-LEGAL-READ-CARRY-001.md) — SH-FIN-HUMAN-001
-- [Legal entities and separate books](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/corporate/SH-LEGAL-READ-ENTITY-001.md) — SH-FIN-HUMAN-001
-- [ARU transition and retention obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/legal/evidence/corporate/SH-LEGAL-READ-HR-001.md) — SH-FIN-HUMAN-001
-- [Closeout evidence releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/releases/CLOSEOUT_EVIDENCE_RELEASES.md) — Corporate document-format reconciliation
-- [Facility atlas controlled releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/releases/FACILITY_ATLAS_RELEASES.md) — Corporate document-format reconciliation
-- [Geographic evidence releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/releases/GEOGRAPHIC_EVIDENCE_RELEASES.md) — Corporate document-format reconciliation
-- [Evidence collection and scheduling](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/enterprise/ccf/operations/COLLECTION.md) — Corporate document-format reconciliation
-- [Bounded control test contracts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/enterprise/ccf/operations/CONTROL_TEST_CONTRACTS.md) — Corporate document-format reconciliation
-- [GitHub pull-request review source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/enterprise/ccf/operations/GITHUB_SOURCE.md) — Corporate document-format reconciliation
-- [Protected CCF workflow API](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/enterprise/ccf/operations/SERVICE.md) — Corporate document-format reconciliation
-- [Geo canon reconciliation and program closeout matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) — Corporate document-format reconciliation
+- [Current industrial transaction and tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) — SH-FIN-HUMAN-001
+- [Actionable CCF procedure deltas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/internal/development/CCF_ACTIONABLE_CONTROL_DELTAS_2026-09-12.md) — Corporate document-format reconciliation
+- [Integrated CCF delivery workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/internal/development/CCF_INTEGRATED_DELIVERY_WORKFLOW_2026-09-12.md) — Corporate document-format reconciliation
+- [A practical first CCF system](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/internal/development/CCF_PILOT_SYSTEM_DESIGN_2026-09-12.md) — Corporate document-format reconciliation
+- [ARU share purchase, closing and tax bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-ARU-001.md) — SH-FIN-HUMAN-001
+- [Cradle host rights and material title](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-HOST-001.md) — SH-FIN-HUMAN-001
+- [Northern Nevada planning deed and cost boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-NV-001.md) — SH-FIN-HUMAN-001
+- [Red Wash purchase and closing-rights schedule](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-RW-001.md) — SH-FIN-HUMAN-001
+- [Campus and operating-site tenure review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-TENURE-001.md) — SH-FIN-HUMAN-001
+- [Advisory engagement and outcome terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-ADV-001.md) — SH-FIN-HUMAN-001
+- [Atlas licensing and amendment evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-ATL-001.md) — SH-FIN-HUMAN-001
+- [Colocation orders and SLA review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-COLO-001.md) — SH-FIN-HUMAN-001
+- [Taylor–Red Wash service terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) — SH-FIN-HUMAN-001
+- [Financing approvals and capital boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-CAPITAL-001.md) — SH-FIN-HUMAN-001
+- [Advisory carry and workforce instrument boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-CARRY-001.md) — SH-FIN-HUMAN-001
+- [Legal entities and separate books](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-ENTITY-001.md) — SH-FIN-HUMAN-001
+- [ARU transition and retention obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-HR-001.md) — SH-FIN-HUMAN-001
+- [Closeout evidence releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/releases/CLOSEOUT_EVIDENCE_RELEASES.md) — Corporate document-format reconciliation
+- [Facility atlas controlled releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/releases/FACILITY_ATLAS_RELEASES.md) — Corporate document-format reconciliation
+- [Geographic evidence releases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/releases/GEOGRAPHIC_EVIDENCE_RELEASES.md) — Corporate document-format reconciliation
+- [Evidence collection and scheduling](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/ccf/operations/COLLECTION.md) — Corporate document-format reconciliation
+- [Bounded control test contracts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/ccf/operations/CONTROL_TEST_CONTRACTS.md) — Corporate document-format reconciliation
+- [GitHub pull-request review source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/ccf/operations/GITHUB_SOURCE.md) — Corporate document-format reconciliation
+- [Protected CCF workflow API](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/ccf/operations/SERVICE.md) — Corporate document-format reconciliation
+- [Klein shop and Fort continuity — proposed decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/geospatial/chronology/CONTINUITY_PROPOSAL.md) — Corporate document-format reconciliation
+- [Geo canon reconciliation and program closeout matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) — Corporate document-format reconciliation
 
 ## Dated counterpart dispositions
 
-The [complete dated audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/reader/reconciliation/README.md) records verified artifacts, maintenance exemptions and unresolved document counterparts. Its dispositions are applied only while each source hash matches; changed sources return to review. The database table `reader_counterpart_audit` retains the exact evidence for each applied row.
+The [complete dated audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/reader/reconciliation/README.md) records verified artifacts, maintenance exemptions and unresolved document counterparts. Its dispositions are applied only while each source hash matches; changed sources return to review. The database table `reader_counterpart_audit` retains the exact evidence for each applied row.

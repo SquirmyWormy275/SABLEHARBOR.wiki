@@ -1,6 +1,6 @@
 # People & Culture
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -41,7 +41,7 @@ Read People & Culture through the employee experience: joining, doing serious wo
 
 ### Source: SABLE HARBOR — PEOPLE & CULTURE DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/governance/PEOPLE_AND_CULTURE_DOCTRINE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/governance/PEOPLE_AND_CULTURE_DOCTRINE.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -147,15 +147,15 @@ P&C has a standing duty to challenge bureaucracy, including its own. Care may no
 - [Identity lifecycle example](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) — Inspect a public synthetic joiner/mover/leaver exercise and the evidence needed for independent re-performance; it is not an employee census.
 - [People & Culture doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) — Recruiting, benefits, careers, hybrid work and continuity.
 - [Full headquarters decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Section 6 includes the eight exploration assessments and workforce principles.
-- [Controlled people doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/governance/publications/SH-PNC-001_v1.0.0.pdf) — Reader edition.
+- [Controlled people doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/governance/publications/SH-PNC-001_v1.0.0.pdf) — Reader edition.
 - [Current people charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) — Supported names and joining years; not a complete employee census.
 - [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — Teaching ownership and practitioner faculty model.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![People & Culture — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cc0d2a5c31700dcd166ef9acf1dd284bddb6e8d/docs/organization/assets/current/corporate-enterprise-support.png)
+[![People & Culture — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/corporate-enterprise-support.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 

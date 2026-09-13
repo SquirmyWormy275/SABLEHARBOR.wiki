@@ -1,6 +1,6 @@
 # Alexandria institutional environment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION institutional environment; runtime design has separate accepted scope.<br>
 **Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
@@ -9,20 +9,20 @@ Alexandria preserves institutional records and their history and connects questi
 
 ## Read and use the records
 
-- [Alexandria source library](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/j2/alexandria/README.md) — Start with the charter and navigate all foundation doctrines.
-- [Charter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/j2/alexandria/ALEXANDRIA_CHARTER.md) — Temporal integrity, provenance and desktop-first access.
-- [Pinakes portal doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/j2/alexandria/PINAKES_PORTAL_AND_UX.md) — Human navigation and portal responsibilities.
-- [Temporal integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/j2/alexandria/TEMPORAL_INTEGRITY.md) — Separate event, record, access and institutional knowledge dates.
-- [Institutional catalog query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/internal/INSTITUTIONAL_CATALOG_QUERY_GUIDE.md) — Use the existing generated database without treating it as new canon.
-- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
-- [Current runtime design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/runtime/README.md) — Later accepted hosting and runtime implementation records.
-- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
+- [Alexandria source library](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/alexandria/README.md) — Start with the charter and navigate all foundation doctrines.
+- [Charter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/alexandria/ALEXANDRIA_CHARTER.md) — Temporal integrity, provenance and desktop-first access.
+- [Pinakes portal doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/alexandria/PINAKES_PORTAL_AND_UX.md) — Human navigation and portal responsibilities.
+- [Temporal integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/alexandria/TEMPORAL_INTEGRITY.md) — Separate event, record, access and institutional knowledge dates.
+- [Institutional catalog query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/internal/INSTITUTIONAL_CATALOG_QUERY_GUIDE.md) — Use the existing generated database without treating it as new canon.
+- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
+- [Current runtime design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/enterprise/runtime/README.md) — Later accepted hosting and runtime implementation records.
+- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/corporate-alexandria.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/charts/corporate-alexandria.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-alexandria.png)
+[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/corporate-alexandria.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 

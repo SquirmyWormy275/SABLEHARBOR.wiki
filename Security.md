@@ -1,6 +1,6 @@
 # Enterprise security capability
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -30,7 +30,7 @@ Security provides a distinct authority boundary alongside enterprise technology 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -101,9 +101,9 @@ Detailed control/evidence mechanics belong in the Common Controls Framework and 
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Enterprise security capability — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Enterprise security capability — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/docs/organization/assets/current/corporate-enterprise-support.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 

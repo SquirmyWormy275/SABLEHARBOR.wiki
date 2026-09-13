@@ -11,6 +11,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to authority order](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#authority-order)
 <a id="controls-and-presentation"></a>
 - [Continue to controls and presentation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#controls-and-presentation)
+<a id="draft-legal-gap-instruments--september-12"></a>
+- [Continue to draft legal gap instruments  september 12](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#draft-legal-gap-instruments--september-12)
 <a id="geospatial-framework--september-7-reconciliation"></a>
 - [Continue to geospatial framework  september 7 reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#geospatial-framework--september-7-reconciliation)
 <a id="governance"></a>

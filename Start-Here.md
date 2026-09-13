@@ -25,7 +25,7 @@ For the longer story, read [company history](https://github.com/SquirmyWormy275/
 
 | Exercise | What you work through | Starting point |
 |---|---|---|
-| Trace an invoice | Connect an invoice to its contract, delivery evidence and accounting support. | [Invoice exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger) |
+| Trace an invoice | Connect an invoice to its contract terms, dated movements and journal entries. | [Invoice exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger) |
 | Review an acquisition | Reconcile selected consideration and accounting evidence while recording missing support. | [Acquisition exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reconcile-the-ARU-Acquisition-to-Its-Opening-Books) |
 | Review contract obligations | Compare an instrument with the available evidence of obligations and execution. | [Contract exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Turn-the-TaylorRed-Wash-Terms-Into-A-Testable-Obligation-Register) |
 | Examine a control | Follow a synthetic population, procedure, result and independent re-performance. | [CCF procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) |
@@ -48,4 +48,4 @@ The [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 
 Read Markdown in the browser. Open PDFs for formatted publications and download spreadsheets for calculations. Complete exercise packages live in the indexed [release guides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools).
 
-Readers who want to build or query the archive can follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/CONTRIBUTING.md). Source control, package manifests and reproducible checks support the reading experience; they are not prerequisites for exploring the company.
+Readers who want to build or query the archive can follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/CONTRIBUTING.md). Source control, package manifests and reproducible checks support the reading experience; they are not prerequisites for exploring the company.

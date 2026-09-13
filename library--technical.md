@@ -45,6 +45,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to toolsci](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#toolsci)
 <a id="toolsdocuments"></a>
 - [Continue to toolsdocuments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#toolsdocuments)
+<a id="toolslegal_gaps"></a>
+- [Continue to toolslegal_gaps](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#toolslegal_gaps)
 <a id="toolswiki"></a>
 - [Continue to toolswiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#toolswiki)
 

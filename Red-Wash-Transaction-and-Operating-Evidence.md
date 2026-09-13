@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -10,7 +10,7 @@
 
 Red Wash Mining, LLC is the Wyoming mine operator, wholly owned by Pale Sun Inc.
 The controlling industrial structure, acquisitions, integrated financing and Taylor
-service case are in the [industrial package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/README.md). This directory
+service case are in the [industrial package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/industrial/README.md). This directory
 supplies its detailed mine, diligence, operating and commercial evidence.
 
 The preserved standalone 2026 numerical baseline remains reproducible here. The
@@ -35,16 +35,16 @@ management forecast available at the publication cutoff.
 | Record | Source |
 |---|---|
 | Selected transaction and standalone baseline | [Canon 1.1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Record) |
-| Reconciled decisions | [Decision addendum 1.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-05_RED_WASH_R2.md) |
-| Full mine evidence narrative | [Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/RED_WASH_CASEBOOK.md) |
-| Operating archaeology and diligence | [Operating record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/TRANSACTION_OPERATING_RECORD.md) |
+| Reconciled decisions | [Decision addendum 1.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-05_RED_WASH_R2.md) |
+| Full mine evidence narrative | [Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/RED_WASH_CASEBOOK.md) |
+| Operating archaeology and diligence | [Operating record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/TRANSACTION_OPERATING_RECORD.md) |
 | Commercial instruments | [Transaction and contracts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Commercial-Instruments) |
-| Permits and closure | [Regulatory record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) |
+| Permits and closure | [Regulatory record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) |
 | Taylor relationship | [Interface record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Interface-and-Dependency-Record) |
-| Controlled mine inputs | [Core source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/source/core_operating_data.json) |
-| Controlled interface inputs | [Bridge source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/source/aru_bst_bridge.json) |
-| External references | [Source register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/source/external_source_register.csv) |
-| Historical source bytes | [Version 1.0 preservation manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/manifest.json) |
+| Controlled mine inputs | [Core source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/source/core_operating_data.json) |
+| Controlled interface inputs | [Bridge source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/source/aru_bst_bridge.json) |
+| External references | [Source register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/source/external_source_register.csv) |
+| Historical source bytes | [Version 1.0 preservation manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/red_wash/history/v1.0.0/manifest.json) |
 
 ## Geographic and visual control
 
@@ -53,11 +53,11 @@ Wamsutter, at 42.2200 N, 108.1800 W. Approximately 6,885 feet is a DEM screening
 value, not a survey. Current synthetic drill collars use NAD83 / UTM zone 12N
 (EPSG:26912). Resource, mine and facility geometry remain synthetic engineering data.
 
-[Current site schematic](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/visuals/red_wash_site.svg) ·
-[Current underground schematic](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/visuals/red_wash_underground.svg)
+[Current site schematic](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/industrial/visuals/red_wash_site.svg) ·
+[Current underground schematic](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/industrial/visuals/red_wash_underground.svg)
 
-The approved [Pale Sun logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/assets/brand/logos/pale_sun__canonical.png) and
-[Red Wash logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/assets/brand/logos/red_wash__canonical.png) remain byte-identical.
+The approved [Pale Sun logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/assets/brand/logos/pale_sun__canonical.png) and
+[Red Wash logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/assets/brand/logos/red_wash__canonical.png) remain byte-identical.
 The old Carbon County map PNGs retain their original bytes as superseded historical
 illustrations. Their approval manifest preserves provenance; their old location,
 elevation, operator and rail-loadout labels do not describe the current case.

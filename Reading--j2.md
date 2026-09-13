@@ -1,34 +1,17 @@
-# J2 reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[J2 and institutional memory Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room)**.
 
-- [CONTACT — COLLECTION DOCTRINE](records--docs--j2--CONTACT)
-- [CONTACT COLLECTION MANAGEMENT](records--docs--j2--CONTACT_COLLECTION_MANAGEMENT)
-- [J2 EDUCATION](records--docs--j2--EDUCATION)
-- [ENTERPRISE INTELLIGENCE BRIEF AND EDGE REPORTING STANDARD](records--docs--j2--EIB_AND_ENTERPRISE_QUESTIONS)
-- [INFORMATION ACCESS DOCTRINE](records--docs--j2--INFORMATION_ACCESS_DOCTRINE)
-- [J2 — JUDGMENT & JUNCTION CHARTER](records--docs--j2--J2_CHARTER)
-- [J2 ESTABLISHMENT](records--docs--j2--J2_ESTABLISHMENT)
-- [J2 HEADQUARTERS DOCTRINE](records--docs--j2--J2_HEADQUARTERS)
-- [J2 OPERATING MODEL](records--docs--j2--J2_OPERATING_MODEL)
-- [JUDGMENT — PROBLEM OWNERSHIP DOCTRINE](records--docs--j2--JUDGMENT)
-- [JUDGMENT OFFICER PROFESSION](records--docs--j2--JUDGMENT_OFFICER_PROFESSION)
-- [JUNCTION ADVISORY GROUP — FIELD DOCTRINE](records--docs--j2--JUNCTION_ADVISORY_GROUP)
-- [ORIENTATION — INSTITUTIONAL MENTAL MODEL](records--docs--j2--ORIENTATION)
-- [ORIENTATION OFFICER PROFESSION](records--docs--j2--ORIENTATION_OFFICER_PROFESSION)
-- [J2 — Judgment & Junction](records--docs--j2--README)
-- [AI AUTHORITY AND HUMAN AUTHORSHIP](records--docs--j2--alexandria--AI_AUTHORITY_AND_HUMAN_AUTHORSHIP)
-- [ALEXANDRIA CHARTER: TEMPORAL INTEGRITY, PROVENANCE, AND LINEAGE](records--docs--j2--alexandria--ALEXANDRIA_CHARTER)
-- [CANON — INSTITUTIONAL KNOWLEDGE CORPUS](records--docs--j2--alexandria--CANON_INSTITUTIONAL_KNOWLEDGE)
-- [DAEDALUS OPERATING DOCTRINE AND AI AUTHORITY BOUNDARIES](records--docs--j2--alexandria--DAEDALUS_OPERATING_DOCTRINE)
-- [DAEDALUS PERSONAL INSTANCE AND INVESTIGATIVE WORKSPACE](records--docs--j2--alexandria--DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE)
-- [ALEXANDRIA INFORMATION ACCESS AND DISCLOSURE](records--docs--j2--alexandria--INFORMATION_ACCESS_AND_DISCLOSURE)
-- [ALEXANDRIA INSTITUTIONAL MEMORY AND CONNECTION](records--docs--j2--alexandria--INSTITUTIONAL_MEMORY_AND_CONNECTION)
-- [PINAKES PORTAL AND HUMAN UX](records--docs--j2--alexandria--PINAKES_PORTAL_AND_UX)
-- [ALEXANDRIA PROVENANCE AND LINEAGE](records--docs--j2--alexandria--PROVENANCE_AND_LINEAGE)
-- [Alexandria Foundation](records--docs--j2--alexandria--README)
-- [ALEXANDRIA SEARCH AND HISTORICAL RECONSTRUCTION](records--docs--j2--alexandria--SEARCH_AND_HISTORICAL_RECONSTRUCTION)
-- [SEMAPHORE TRAFFIC SYSTEM](records--docs--j2--alexandria--SEMAPHORE_TRAFFIC_SYSTEM)
-- [ALEXANDRIA TEMPORAL INTEGRITY](records--docs--j2--alexandria--TEMPORAL_INTEGRITY)
-- [ALEXANDRIA VISUALIZATION AND BRANCHING HISTORY](records--docs--j2--alexandria--VISUALIZATION_AND_BRANCHING_HISTORY)
-- [J2 controlled publications](records--docs--j2--publications--README)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="j2-and-institutional-memory"></a>
+- [Continue to j2 and institutional memory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room#j2-and-institutional-memory)
+<a id="j2-reading-room"></a>
+- [Continue to j2 reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room#j2-and-institutional-memory)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room#read-the-records)
+
+</details>

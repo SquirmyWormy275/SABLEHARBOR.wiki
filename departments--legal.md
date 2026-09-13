@@ -1,55 +1,31 @@
-# Office of the General Counsel
+# This page has a new title
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+Continue to **[Office of the General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)**.
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
-
-OGC provides legal advice and manages corporate legal affairs. Corporate Secretary sits within OGC and handles formal corporate records and Board mechanics.
-
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT](#source-sable-harbor--corporate-headquarters-closeout)
-- [3. OGC doctrine](#3-ogc-doctrine)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [Boundaries and unresolved detail](#boundaries-and-unresolved-detail)
+<a id="3-ogc-doctrine"></a>
+- [Continue to 3 ogc doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#3-ogc-doctrine)
+<a id="boundaries-and-unresolved-detail"></a>
+- [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#what-remains-unknown)
+<a id="in-depth-reading"></a>
+- [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#in-depth-reading)
+<a id="office-of-the-general-counsel"></a>
+- [Continue to office of the general counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#office-of-the-general-counsel)
+<a id="organization-and-identity"></a>
+- [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#organization-and-identity)
+<a id="read-and-use-the-records"></a>
+- [Continue to read and use the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#read-and-use-the-records)
+<a id="reading-guide"></a>
+- [Continue to reading guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#reading-guide)
+<a id="related-reading"></a>
+- [Continue to related reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#related-reading)
+<a id="source-sable-harbor--corporate-headquarters-closeout"></a>
+- [Continue to source sable harbor  corporate headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#source-sable-harbor--corporate-headquarters-closeout)
+<a id="what-remains-unknown"></a>
+- [Continue to what remains unknown](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel#what-remains-unknown)
 
 </details>
-
-## In-depth reading
-
-### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
-
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--canon--CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
-
-### 3. OGC doctrine
-
-OGC is deliberately traditional and restrained. Legal advises; management decides. Legal may state when the law forecloses an action, but it is not a substitute management layer. OGC is expected to find lawful paths rather than merely block activity. Privilege is real and must not become a hiding mechanism. Corporate Secretary owns board mechanics, entity-governance administration, formal corporate records, and the coordination spine for enterprise continuity/crisis governance.
-
-## Read and use the records
-
-- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--canon--CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03) — Section 3 establishes legal advice and Corporate Secretary responsibilities.
-- [ESS independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE) — General Counsel standing with the CEO and Board.
-- [Reserved matters and subsidiary autonomy](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--RESERVED_MATTERS_AND_SUBSIDIARY_AUTONOMY) — Find matters requiring enterprise approval.
-- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--corporate-secretary) — Board records and crisis-governance access.
-- [Runtime contract dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--enterprise--runtime--docs--CONTRACT_DOSSIER) — Read contract baseline and schedules with their design/execution limits.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--corporate-enterprise-support) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Office of the General Counsel — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-enterprise-support.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-## Boundaries and unresolved detail
-
-Legal advises; management decides within the law. A contract baseline or model document is not evidence of a signed agreement.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)

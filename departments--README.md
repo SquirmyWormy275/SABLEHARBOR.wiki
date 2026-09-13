@@ -1,35 +1,13 @@
-# Departments, institutions and shared capabilities
+# This page has a new title
 
-**Last substantive review:** September 11, 2026. Secondary navigation to controlling repository records. Individual pages state canon and implementation limits.
+Continue to **[Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments)**.
 
-The Board governs, the CEO directs and businesses operate. ESS administers shared services while professional officers retain their substantive authority. Internal Audit reports functionally to the Board Audit & Compliance Committee. J2 remains outside ESS.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-Pages below describe institutions, offices, capabilities and systems as identified; a directory entry does not create a department. Existing corporate and J2 artwork and charts are reused.
+<details>
+<summary>Links to the original sections</summary>
 
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--board)
-- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--executive)
-- [Enterprise Support Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--ess)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--finance)
-- [People & Culture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--people-culture)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--technology)
-- [Office of the General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--legal)
-- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--corporate-secretary)
-- [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--risk-compliance)
-- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--internal-audit)
-- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--security)
-- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--procurement)
-- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--safety-environment)
-- [Quality and technical standards](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--quality-standards)
-- [Facilities and workplace services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--facilities)
-- [J2 — Judgment & Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--j2)
-- [J2 Headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--j2-headquarters)
-- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--contact)
-- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--judgment)
-- [Orientation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--orientation)
-- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--education)
-- [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--jag)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--alexandria)
+<a id="departments-institutions-and-shared-capabilities"></a>
+- [Continue to departments institutions and shared capabilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments#departments-institutions-and-shared-capabilities)
 
-[Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Current organization charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--README) · [ESS and independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-[History and cross-cutting subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--README) · [Continuity responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Continuity)
+</details>

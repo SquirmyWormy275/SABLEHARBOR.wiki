@@ -1,13 +1,13 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--governance) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/governance/committees/GOVERNANCE_AND_NOMINATING_COMMITTEE_CHARTER.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Governance and Nominating Committee Charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)**.
 
-# GOVERNANCE & NOMINATING COMMITTEE CHARTER
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**Document ID:** `SH-GOV-COM-GOVNOM-001` | **Version:** 1.0.0 | **Effective:** September 2, 2026 | **State:** LOCKED
-**Members:** Maggie Kincaid (Chair), Tom Calder, Jon Bell
-**Owner:** Board / Governance & Nominating Committee | **Related:** board composition, independence, abstention | **Cross-reference:** `../BOARD_EVOLUTION_2016_2026.md`; `../ABSTENTION_AND_INFORMATION_DEFICIENCY.md`
+<details>
+<summary>Links to the original sections</summary>
 
-The Committee assists the Board with composition, independence, nominations, conflicts, committee architecture, and governance effectiveness. It protects the separation of Chair and CEO, prevents institutional continuity from becoming hereditary power, and reviews whether board abstentions reveal deficient intelligence/process or individual fitness concerns.
+<a id="governance--nominating-committee-charter"></a>
+- [Continue to governance  nominating committee charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter#governance--nominating-committee-charter)
 
-The Committee applies cultural consensus norms without manufacturing legal veto rights.
+</details>

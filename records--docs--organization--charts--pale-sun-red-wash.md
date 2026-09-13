@@ -1,35 +1,17 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--organization) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/charts/pale-sun-red-wash.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Pale Sun and Red Wash Record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record)**.
 
-# Pale Sun and Red Wash
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**SH-ORG-PALE-SUN-RED-WASH · 2026-09-10 · v1.1.0**
+<details>
+<summary>Links to the original sections</summary>
 
-Grouped membership; no reporting line or legal ownership is asserted.
+<a id="pale-sun-and-red-wash"></a>
+- [Continue to pale sun and red wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record#pale-sun-and-red-wash)
+<a id="source-qualifications"></a>
+- [Continue to source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record#source-qualifications)
+<a id="sources"></a>
+- [Continue to sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record#sources)
 
-![Pale Sun and Red Wash](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/pale-sun-red-wash.png)
-
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/pale-sun-red-wash.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
-
-| Name | Location | Actual work |
-| --- | --- | --- |
-| Pale Sun Inc. | Location not recorded | Develops uranium operations and owns Red Wash Mining. |
-| Red Wash Mining, LLC | Sweetwater County, Wyoming | Operates the Red Wash uranium mine. |
-| Red Wash Mine | Sweetwater County, Wyoming | Underground uranium mine and processing plant. |
-| Red Wash receiving and reagent storage | Red Wash Mine, Wyoming | Receives truck deliveries and stores reagents, steel, and maintenance supplies. |
-| Red Wash access road | Sweetwater County, Wyoming | Connects Red Wash Mine to the industrial road network. |
-
-## Source qualifications
-
-- **Pale Sun Inc.:** 100% owned. Wyoming is Red Wash operating footprint; Pale Sun office not located. Delaware is jurisdiction.
-- **Red Wash Mining, LLC:** 100% owned since 2025-07-18. RWH is a code, never Red Wash Holdings. Mine and company not two businesses.
-- **Red Wash Mine:** Site anchor 42.22,-108.18. Great Divide Basin/Red Desert. Site, not second legal entity.
-- **Red Wash receiving and reagent storage:** Authored synthetic operating case; property envelope is not surveyed. Truck only; no rail spur.
-- **Red Wash access road:** Nine-mile last-mile road assumption; existing industrial access upgraded in 2026. No surveyed right-of-way or public road verification.
-
-## Sources
-
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/industrial/source/entities.json)
-- [geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md)
-- [industrial/source/operations.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/industrial/source/operations.json)
+</details>

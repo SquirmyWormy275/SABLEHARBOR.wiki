@@ -1,32 +1,17 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--j2) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/j2/J2_ESTABLISHMENT.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[J2 Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment)**.
 
-# J2 ESTABLISHMENT
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**Document ID:** `SH-J2-EST-001` | **Version:** 1.0.0 | **Effective:** September 3, 2026 | **State:** LOCKED
-**Owner:** J2 Headquarters | **Related:** Contact, Judgment, Orientation, JAG, Education | **Cross-reference:** `J2_HEADQUARTERS.md`; `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT.md`; `ORIENTATION_OFFICER_PROFESSION.md`; `JUNCTION_ADVISORY_GROUP.md`; `EDUCATION.md`
+<details>
+<summary>Links to the original sections</summary>
 
-## Canonical design point
+<a id="canonical-design-point"></a>
+- [Continue to canonical design point](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment#canonical-design-point)
+<a id="design-principles"></a>
+- [Continue to design principles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment#design-principles)
+<a id="j2-establishment"></a>
+- [Continue to j2 establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment#j2-establishment)
 
-The J2 working establishment is **237 billets**.
-
-| Arm | Billets | Working structure |
-|---|---:|---|
-| Contact | 78 | 1 Head, 1 Deputy, 6 Collection Directors, 8 Collection Managers, 20 Human Contact Officers, 16 Digital/Data Collectors, 14 Field/Technical Collectors, 10 External-Source Collectors, 2 Collection Methods Officers |
-| Judgment | 42 | 1 Head, 1 Deputy, 6 Senior Judgment Directors, 28 Judgment Officers, 6 Judgment Watch Officers |
-| Orientation | 24 | 1 Head, 1 Deputy, 4 Senior Orientation Officers, 18 Orientation Officers |
-| Junction Advisory Group | 30 | 6 active five-person teams |
-| Education | 35 | Permanent teaching/program core supplemented by rotating practitioners |
-| J2 Headquarters | 28 | Head, Deputy, Chief of Staff, executive office, operations, people/professional services, knowledge, security/access, budget/procurement/travel, workplace/hospitality/admin support |
-| **Total** | **237** | |
-
-## Design principles
-
-This is a design establishment, not an instruction to maximize occupancy. J2 deliberately carries professional depth, particularly in Contact, so that capability is available before a requirement becomes urgent.
-
-Headquarters support is first class but subordinate to mission. J2 should be unusually rewarding to work in because its people receive excellent tools, administrative support, research resources, education, travel and field support, fellowships, sabbaticals, and strong workplace/hospitality support. These benefits do not alter professional independence or create line authority.
-
-Contact uses a consulting-bench model rather than permanent problem silos. Judgment Officers retain individual problem ownership. Orientation remains a small commissioned profession. JAG remains six rotating five-person teams. Education is primarily enterprise-wide while also serving as the J2 schoolhouse and conference center.
-
-Material changes to this structure require explicit canon action. Administrative convenience alone may not silently convert J2 into a larger command bureaucracy, an audit function, or a line-management apparatus.
+</details>

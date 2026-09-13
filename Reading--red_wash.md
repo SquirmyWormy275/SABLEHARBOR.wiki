@@ -1,9 +1,17 @@
-# Red_Wash reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Red Wash records Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room)**.
 
-- [Red Wash transaction and operating evidence](records--red_wash--README)
-- [RED WASH TRANSACTION AND COMMERCIAL INSTRUMENTS](records--red_wash--agreements--TRANSACTION_AND_COMMERCIAL_INSTRUMENTS)
-- [Mine Plan and Operating System](records--red_wash--docs--03_MINE_PLAN_AND_OPERATING_SYSTEM)
-- [Processing, Metallurgy and Uranium Product](records--red_wash--docs--04_PROCESSING_METALLURGY_AND_PRODUCT)
-- [ARU/BS&T interface and dependency record](records--red_wash--logistics--ARU_BST_INTERFACE_AND_DEPENDENCY_RECORD)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room#read-the-records)
+<a id="red-wash-records"></a>
+- [Continue to red wash records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room#red-wash-records)
+<a id="red_wash-reading-room"></a>
+- [Continue to red_wash reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room#red-wash-records)
+
+</details>

@@ -1,88 +1,33 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--advisory) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/advisory/templates/TRANSFER_CERTIFICATE_TEMPLATE.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Sable Harbor Advisory Transfer Certificate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate)**.
 
-# SABLE HARBOR ADVISORY — TRANSFER CERTIFICATE
-
-**Template ID:** `SH-ADV-TPL-004`
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Matter](#matter)
-- [Client-owned artifacts delivered](#client-owned-artifacts-delivered)
-- [Licensed Sable Harbor capability](#licensed-sable-harbor-capability)
-- [Reserved / nontransferable components](#reserved--nontransferable-components)
-- [Third-party dependencies](#third-party-dependencies)
-- [Transferred agents/workflows](#transferred-agentsworkflows)
-- [Training and operating readiness](#training-and-operating-readiness)
-- [Data / records disposition](#data--records-disposition)
-- [Post-close support](#post-close-support)
-- [Certification](#certification)
+<a id="certification"></a>
+- [Continue to certification](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#certification)
+<a id="client-owned-artifacts-delivered"></a>
+- [Continue to client owned artifacts delivered](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#client-owned-artifacts-delivered)
+<a id="data--records-disposition"></a>
+- [Continue to data  records disposition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#data--records-disposition)
+<a id="licensed-sable-harbor-capability"></a>
+- [Continue to licensed sable harbor capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#licensed-sable-harbor-capability)
+<a id="matter"></a>
+- [Continue to matter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#matter)
+<a id="post-close-support"></a>
+- [Continue to post close support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#post-close-support)
+<a id="reserved--nontransferable-components"></a>
+- [Continue to reserved  nontransferable components](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#reserved--nontransferable-components)
+<a id="sable-harbor-advisory--transfer-certificate"></a>
+- [Continue to sable harbor advisory  transfer certificate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#sable-harbor-advisory--transfer-certificate)
+<a id="third-party-dependencies"></a>
+- [Continue to third party dependencies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#third-party-dependencies)
+<a id="training-and-operating-readiness"></a>
+- [Continue to training and operating readiness](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#training-and-operating-readiness)
+<a id="transferred-agentsworkflows"></a>
+- [Continue to transferred agentsworkflows](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate#transferred-agentsworkflows)
 
 </details>
-
-## Matter
-- Matter ID:
-- Client:
-- Transfer Owner:
-- Matter Principal:
-- Date:
-
-## Client-owned artifacts delivered
-| Artifact | Version | Format/location | Acceptance |
-|---|---|---|---|
-| | | | |
-
-## Licensed Sable Harbor capability
-| Component | License/edition | Dependency | Post-close rights |
-|---|---|---|---|
-| | | | |
-
-## Reserved / nontransferable components
-| Component/class | Reason | Client impact |
-|---|---|---|
-| | | |
-
-## Third-party dependencies
-| Dependency | Owner/license | Renewal/support | Risk |
-|---|---|---|---|
-| | | | |
-
-## Transferred agents/workflows
-For each package confirm:
-- [ ] owner named
-- [ ] version recorded
-- [ ] prompts/instructions classified
-- [ ] data scope documented
-- [ ] action permissions documented
-- [ ] stop conditions documented
-- [ ] evaluation suite passed
-- [ ] monitoring established
-- [ ] runbook delivered
-- [ ] rollback/support path known
-
-## Training and operating readiness
-- Client owner(s):
-- Training completed:
-- Supervised operation completed:
-- Acceptance tests:
-- Known limitations:
-
-## Data / records disposition
-- Export completed:
-- Sable Harbor retained professional records:
-- Deletion/retention schedule:
-- Legal hold/exception if any:
-
-## Post-close support
-- Support term:
-- Atlas subscription:
-- Managed continuity matter ID, if any:
-- Escalation route:
-
-## Certification
-**Transfer Owner:**  
-**Matter Principal:**  
-**Client acceptance owner:**  
-**Exceptions/open items:**

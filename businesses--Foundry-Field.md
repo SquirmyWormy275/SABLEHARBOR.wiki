@@ -1,133 +1,51 @@
-# Foundry Field
+# This page has a new title
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--business-lines--README) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--README)
+Continue to **[Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field)**.
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/logos/foundry-field__reverse-horizontal.png" alt="Approved Foundry Field logo" width="360">
-
-Foundry Field is software for production tracking, maintenance, reconciliations and operating exceptions. Foundry supplies the underlying representation of records, relationships, provenance and authority. Foundry Field packages that capability for customer operating work.
-
-**Reader status:** Navigation summary checked September 11, 2026. Linked canon controls; this page creates no new facts. Existing chart artwork is from publication 1.1.0, September 10, 2026. Financial cases are publicly synthetic.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Start here](#start-here)
-- [In-depth reading](#in-depth-reading)
-- [Source: Foundry Field — current business dossier](#source-foundry-field--current-business-dossier)
-- [Business and output](#business-and-output)
-- [Operating lifecycle](#operating-lifecycle)
-- [Organization and authority](#organization-and-authority)
-- [Financial architecture](#financial-architecture)
-- [Natural records and controls](#natural-records-and-controls)
-- [Executable financial evidence](#executable-financial-evidence)
-- [Remaining boundaries](#remaining-boundaries)
-- [Controlling sources](#controlling-sources)
-- [Organization and people](#organization-and-people)
-- [Operating, legal and control records](#operating-legal-and-control-records)
-- [Finance and accounting practice](#finance-and-accounting-practice)
-- [Places and plans](#places-and-plans)
-- [Limits to keep visible](#limits-to-keep-visible)
+<a id="business-and-output"></a>
+- [Continue to business and output](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#business-and-output)
+<a id="controlling-sources"></a>
+- [Continue to controlling sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#controlling-sources)
+<a id="executable-financial-evidence"></a>
+- [Continue to executable financial evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#executable-financial-evidence)
+<a id="finance-and-accounting-practice"></a>
+- [Continue to finance and accounting practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#finance-and-accounting-practice)
+<a id="financial-architecture"></a>
+- [Continue to financial architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#financial-architecture)
+<a id="foundry-field"></a>
+- [Continue to foundry field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#foundry-field)
+<a id="in-depth-reading"></a>
+- [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#in-depth-reading)
+<a id="limits-to-keep-visible"></a>
+- [Continue to limits to keep visible](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#what-remains-unknown)
+<a id="natural-records-and-controls"></a>
+- [Continue to natural records and controls](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#natural-records-and-controls)
+<a id="operating-legal-and-control-records"></a>
+- [Continue to operating legal and control records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#operating-legal-and-control-records)
+<a id="operating-lifecycle"></a>
+- [Continue to operating lifecycle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#operating-lifecycle)
+<a id="organization-and-authority"></a>
+- [Continue to organization and authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#organization-and-authority)
+<a id="organization-and-people"></a>
+- [Continue to organization and people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#organization-and-people)
+<a id="places-and-plans"></a>
+- [Continue to places and plans](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#places-and-plans)
+<a id="reading-guide"></a>
+- [Continue to reading guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#reading-guide)
+<a id="related-reading"></a>
+- [Continue to related reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#related-reading)
+<a id="remaining-boundaries"></a>
+- [Continue to remaining boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#remaining-boundaries)
+<a id="source-foundry-field--current-business-dossier"></a>
+- [Continue to source foundry field  current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#source-foundry-field--current-business-dossier)
+<a id="start-here"></a>
+- [Continue to start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#start-here)
+<a id="what-remains-unknown"></a>
+- [Continue to what remains unknown](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field#what-remains-unknown)
 
 </details>
-
-## Start here
-
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--business-lines--FOUNDRY_FIELD) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/business-lines/publications/SH-BIZ-FOUNDRY-FIELD-001_v1.1.0.pdf)
-
-It is a commercial product business recorded on the parent’s SHI books. A dedicated working base is unresolved; the Sacramento product floor is a proposed campus allocation, not proof of current occupancy.
-
-
-## In-depth reading
-
-### Source: Foundry Field — current business dossier
-
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--business-lines--FOUNDRY_FIELD) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/business-lines/FOUNDRY_FIELD.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
-
-**Document ID:** `SH-BIZ-FOUNDRY-FIELD-001`
-**Version:** 1.1.0
-**As of:** September 9, 2026
-**State:** CURRENT SOURCE SYNTHESIS
-**Owner:** Foundry Field product and deployment leadership
-
-### Business and output
-
-Sable Harbor’s flagship deployable product, built on the Foundry substrate. Foundry preserves identity, meaning, provenance and authority in context; Foundry Field makes those foundations useful in operating work.
-
-Deployable applications for operating, maintenance, reconciliation and exception workflows. Application names remain working descriptions where the source has not locked a commercial name. Product subscriptions, deployment acceptance and ongoing support are distinct obligations.
-
-### Operating lifecycle
-
-Qualify customer and information rights → agree scope and acceptance → configure and validate → deploy under the customer’s operating authority → support, renew, expand or retire. A successful demonstration does not authorize production.
-
-### Organization and authority
-
-Priya carries product architecture, Elena deployment, Marcus technical architecture and Caleb field integration in the existing record. Nadia’s remaining naming/title details stay open. These people are not automatically additional paid staff when they appear in several responsibility maps.
-
-The customer and accountable operating owner retain operating decisions. Product administration, professional standards and deployment support do not create an alternative command chain.
-
-### Financial architecture
-
-Named synthetic customer cohorts, contract terms, deployment dates, subscription obligations, renewals/churn, usage costs, support capacity and collections should drive the successor. Annual prepayment creates deferred revenue; deployment revenue requires acceptance. Customer concentration, recurring revenue, cost to serve and renewal timing must be visible separately from consolidated revenue.
-
-### Natural records and controls
-
-Customer and contract master; order and performance obligations; deployment acceptance; support incidents and capacity; invoices, cash application, AR aging and deferred-revenue rollforward; configuration/change history.
-
-Priority failure modes: Premature recognition before acceptance; a support promise exceeding capacity; cross-selling counted twice; restricted operational data copied into demonstrations; configuration drift.
-
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--business-lines--BUSINESS_FINANCE_AND_ALEXANDRIA_INTERFACES) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
-
-### Executable financial evidence
-
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--enterprise--business--README) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--audit--UNIT_EXPORT_SPECIFICATION) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
-
-### Remaining boundaries
-
-Exact commercial price cards, service commitments and unresolved personnel details are scenario inputs or open decisions. Industrial internal use must be identified separately from third-party sales.
-
-Numerical successor assumptions remain publicly synthetic and separately versioned. Released v0.1 and industrial v2 evidence retains its original source boundary.
-
-### Controlling sources
-
-- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--canon--SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1)
-- [FOUNDRY_AND_FOUNDRY_FIELD.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--FOUNDRY_AND_FOUNDRY_FIELD)
-
-## Organization and people
-
-[![Foundry Field existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/foundry-field.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--foundry-field)
-
-[Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--foundry-field). Grouped functions are not automatically reporting lines, separate companies or additional employees.
-
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--people-foundry-field) — the current chart preserves unknown joining years rather than inventing them.
-
-## Operating, legal and control records
-
-| Open | What you will find |
-|---|---|
-| [Product and authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--FOUNDRY_AND_FOUNDRY_FIELD) | Understand the distinction between the substrate and deployable product, and between information and operating authority. |
-| [Product responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--FOUNDRY_FIELD_ORGANIZATION) | Read the documented architecture, deployment and customer-delivery responsibilities. |
-| [Business controls](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--business-lines--BUSINESS_FINANCE_AND_ALEXANDRIA_INTERFACES) | Find the evidence expected at contract, acceptance, support and billing boundaries. |
-
-## Finance and accounting practice
-
-Compare deployment acceptance with deployment revenue; then compare subscription service periods, advance billing, deferred revenue and collections. The unit package includes contracts, subscription events, invoices, renewal/churn and capacity evidence.
-
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--releases--BUSINESS_FINANCE_RELEASES) and download its indexed ZIP.
-2. Open `units/foundry-field/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts provide the same scoped evidence; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--audit--UNIT_EXPORT_SPECIFICATION) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
-
-The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--enterprise--business--README) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
-
-## Places and plans
-
-| Open | What you will find |
-|---|---|
-| [Proposed product floor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/geospatial/maps/facilities/SH-MAP-SAC-025.pdf) | Open the Sacramento product-engineering/deployment floor proposal. |
-
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--geospatial--maps--facilities--ARTIFACT_INDEX) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
-
-## Limits to keep visible
-
-Customer operation remains under the customer’s authority. Synthetic forecast contracts and prices are exercises, not approved commercial offers. Unnamed role details and a dedicated footprint remain unresolved.

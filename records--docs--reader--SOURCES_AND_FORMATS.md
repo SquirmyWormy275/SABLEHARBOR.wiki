@@ -1,71 +1,25 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--reader) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/reader/SOURCES_AND_FORMATS.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Sources Formats and Reading the Archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive)**.
 
-# Sources, formats, and reading the archive
-
-**Reviewed:** September 11, 2026 · **Role:** navigation and interpretation guide.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Read the company, then inspect the evidence](#read-the-company-then-inspect-the-evidence)
-- [Three connected forms](#three-connected-forms)
-- [Database scope](#database-scope)
-- [Current and historical material](#current-and-historical-material)
-- [Wiki and interactive pages](#wiki-and-interactive-pages)
-- [Maintenance](#maintenance)
+<a id="current-and-historical-material"></a>
+- [Continue to current and historical material](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#current-and-historical-material)
+<a id="database-scope"></a>
+- [Continue to database scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#database-scope)
+<a id="maintenance"></a>
+- [Continue to maintenance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#maintenance)
+<a id="read-the-company-then-inspect-the-evidence"></a>
+- [Continue to read the company then inspect the evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#read-the-company-then-inspect-the-evidence)
+<a id="sources-formats-and-reading-the-archive"></a>
+- [Continue to sources formats and reading the archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#sources-formats-and-reading-the-archive)
+<a id="three-connected-forms"></a>
+- [Continue to three connected forms](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#three-connected-forms)
+<a id="wiki-and-interactive-pages"></a>
+- [Continue to wiki and interactive pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive#wiki-and-interactive-pages)
 
 </details>
-
-## Read the company, then inspect the evidence
-
-The [wiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) explains subjects and links to the actual records. The [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library) is the detailed file inventory. Use an existing document's title, date, status, and successor references before relying on it. A historical record remains useful evidence of what the case represented at that time.
-
-The repository's [authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/MAINTAINERS.md) govern conflicts. Current canon and accepted dated decisions control their stated scope. The wiki, rendered documents, financial outputs, and database indexes are representations; they do not establish facts independently.
-
-## Three connected forms
-
-The owner requested a human-readable archive on September 11, 2026:
-
-1. **Markdown:** a readable record or explanation accessible in the repository.
-2. **Corporate document or workbook:** a formatted corporate publication for documentary records, or a usable Excel workbook for financial/accounting tables and calculations.
-3. **Database entry:** an addressable record linked to its sources and human-facing representation.
-
-For a large transaction population, a readable Markdown guide and a workbook with the actual rows are more useful than thousands of nearly identical Markdown files. This is the implementation interpretation used for the audit; it does not claim that an existing CSV meets the workbook requirement. Source documents such as invoices or agreements still need individual readable forms when the exercise relies on them.
-
-For ordinary narrative documents, the existing controlled PDF system is the starting point. Existing publications are not restyled in bulk. Any new visual treatment follows the agreed small-batch preview and exact-file approval process. A technical README, code file, or navigation page is not represented as an in-universe letterhead document.
-
-## Database scope
-
-The existing institutional SQLite index identifies controlled documents. Its reader-library extension records Markdown, PDF and XLSX file locations and hashes, and links source/publication pairs verified by the controlled-publication manifest. This is discovery metadata, not an accounting subledger.
-
-Actual transactions and operational quantities remain in the native scoped financial and operating databases. A catalog row does not satisfy missing transaction detail. The [finance handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/handoffs/FINANCE_HUMAN_EVIDENCE_COMPLETION.md) separates human-document completion from native data-model work.
-
-Only explicitly manifested source/publication pairs are called verified. The [format-review queue](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--format-review) assigns all non-navigation unpaired Markdown records to finance or corporate-document reconciliation. Unmapped files may have a valid counterpart in a release or another manifest; they need reconciliation rather than an invented pairing. The library's coverage report is an inventory, not a certificate that all three forms exist for every record.
-
-## Current and historical material
-
-The detailed library deliberately includes history. Its folder organization is a discovery aid, not an inferred approval state. Open each record to read its actual status. Current subject pages select current entry points and identify important successors. Preserve dated finance release boundaries, including source locks and scenario assumptions.
-
-An external host is not a subsidiary; a selected provider is not an executed contract. Modelled facilities and conditional staffing are not actual occupancy or employees. A synthetic signature or transaction document is not real legal execution.
-
-## Wiki and interactive pages
-
-`docs/wiki/` is the versioned Markdown reading layer. The [live Wiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki) was published from accepted main on September 12, 2026. Its export manifest records the source revision and page hashes; [publication and verification details](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/README) distinguish the initial delivery from later updates. Repository sources remain controlling.
-
-The repository pages work directly in GitHub. Interactive HTML requires a local browser or a separately published copy of the same committed files. The atlas and packaged browsers retain their existing instructions. No second content authority is introduced.
-
-## Maintenance
-
-The [approved-file protection guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/reader/APPROVED_ASSET_PROTECTION.md) explains which exact files are protected by existing acceptance records and how changes are detected. It does not grant approval to new designs.
-
-Rebuild the institutional catalog and reader library with:
-
-```bash
-python tools/documents/build_institutional_catalog.py
-python scripts/validate_institutional_catalog.py
-python scripts/validate_reader_navigation.py
-```
-
-Publication changes first require the existing controlled-publication build and visual review. See [publication instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/tools/documents/README.md). Check the [reader delivery record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--reader--READER_DELIVERY) for the exact implemented scope, validation, and pending approvals.

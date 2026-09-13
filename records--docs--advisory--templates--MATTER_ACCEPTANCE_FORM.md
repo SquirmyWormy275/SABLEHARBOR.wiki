@@ -1,71 +1,23 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--advisory) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/advisory/templates/MATTER_ACCEPTANCE_FORM.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Sable Harbor Advisory Matter Acceptance Form](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form)**.
 
-# SABLE HARBOR ADVISORY — MATTER ACCEPTANCE FORM
-
-**Template ID:** `SH-ADV-TPL-001`  
-**Use:** required before substantive delivery
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Matter identity](#matter-identity)
-- [Problem](#problem)
-- [Acceptance review](#acceptance-review)
-- [Required conditions](#required-conditions)
-- [Acceptance disposition](#acceptance-disposition)
+<a id="acceptance-disposition"></a>
+- [Continue to acceptance disposition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#acceptance-disposition)
+<a id="acceptance-review"></a>
+- [Continue to acceptance review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#acceptance-review)
+<a id="matter-identity"></a>
+- [Continue to matter identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#matter-identity)
+<a id="problem"></a>
+- [Continue to problem](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#problem)
+<a id="required-conditions"></a>
+- [Continue to required conditions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#required-conditions)
+<a id="sable-harbor-advisory--matter-acceptance-form"></a>
+- [Continue to sable harbor advisory  matter acceptance form](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form#sable-harbor-advisory--matter-acceptance-form)
 
 </details>
-
-## Matter identity
-- Matter ID:
-- Client legal name:
-- Client decision owner:
-- Relationship Principal:
-- Proposed Matter Principal:
-- Practice(s):
-- Commercial class:
-- Quality tier:
-- Proposed start / decision deadline:
-
-## Problem
-- Consequential question:
-- Requested outcome/capability:
-- Why Sable Harbor is competent:
-- Explicit exclusions:
-- Client authority confirmed by:
-
-## Acceptance review
-| Domain | Determination | Evidence / condition |
-|---|---|---|
-| Client identity/integrity | PASS / CONDITIONAL / HOLD / FAIL | |
-| Conflicts | | |
-| Sable Harbor operating-business conflict | | |
-| J2/restricted-information proximity | | |
-| Competence/staffing | | |
-| Legal/regulatory | | |
-| Safety/operating authority | | |
-| Data rights/security/residency | | |
-| Atlas feasibility | | |
-| Pricing/economics | | |
-| Outcome measurement independence | | |
-| IP/transfer | | |
-| Insurance/liability | | |
-| Exit/termination | | |
-
-## Required conditions
-1.
-2.
-3.
-
-## Acceptance disposition
-- [ ] ACCEPT
-- [ ] ACCEPT WITH CONDITIONS
-- [ ] HOLD
-- [ ] DECLINE
-
-**Acceptance Principal:**  
-**Date:**  
-**Legal/Risk concurrence where required:**  
-**Reserved escalation reference, if any:**

@@ -1,12 +1,17 @@
-# Geospatial reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Places and facilities Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room)**.
 
-- [Sable Harbor geospatial framework](records--geospatial--README)
-- [Industrial facility planning source](records--geospatial--facilities--INDUSTRIAL_FACILITIES)
-- [Facility programme and atlas — R02 / v0.2.0](records--geospatial--facilities--README)
-- [Fort and Bedford concept programs](records--geospatial--facilities--RESEARCH_CAMPUSES)
-- [Facility coverage matrix](records--geospatial--facilities--coverage--COVERAGE_MATRIX)
-- [Headcount, occupancy and space bridge](records--geospatial--facilities--population--BRIDGE)
-- [Spatial architectural addendum v1.0.0](records--geospatial--facilities--spatial--README)
-- [Facility atlas artifact index · R02 / v0.2.0](records--geospatial--maps--facilities--ARTIFACT_INDEX)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="geospatial-reading-room"></a>
+- [Continue to geospatial reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room#places-and-facilities)
+<a id="places-and-facilities"></a>
+- [Continue to places and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room#places-and-facilities)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room#read-the-records)
+
+</details>

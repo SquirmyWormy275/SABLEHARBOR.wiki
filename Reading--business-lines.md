@@ -1,15 +1,17 @@
-# Business Lines reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Business dossiers Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room)**.
 
-- [Advisory — current business dossier](records--docs--business-lines--ADVISORY)
-- [American Resource Utility / BS&T — current business dossier](records--docs--business-lines--AMERICAN_RESOURCE_UTILITY)
-- [Atlas Meridian — current business dossier](records--docs--business-lines--ATLAS_MERIDIAN)
-- [Business, Finance and Alexandria interfaces](records--docs--business-lines--BUSINESS_FINANCE_AND_ALEXANDRIA_INTERFACES)
-- [Current source and financial-release crosswalk](records--docs--business-lines--CURRENT_SOURCE_CROSSWALK)
-- [Foundry Field — current business dossier](records--docs--business-lines--FOUNDRY_FIELD)
-- [Historical programs and external counterparties](records--docs--business-lines--HISTORICAL_AND_EXTERNAL_BOUNDARIES)
-- [Pale Sun / Red Wash — current business dossier](records--docs--business-lines--PALE_SUN)
-- [Cradle — current business dossier](records--docs--business-lines--PROJECT_CRADLE)
-- [Current business lines](records--docs--business-lines--README)
-- [Willow — current business dossier](records--docs--business-lines--WILLOW)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="business-dossiers"></a>
+- [Continue to business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room#business-dossiers)
+<a id="business-lines-reading-room"></a>
+- [Continue to business lines reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room#business-dossiers)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room#read-the-records)
+
+</details>

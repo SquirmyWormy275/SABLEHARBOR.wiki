@@ -1,12 +1,13 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--j2) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/j2/INFORMATION_ACCESS_DOCTRINE.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Information Access Doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Information-Access-Doctrine)**.
 
-# INFORMATION ACCESS DOCTRINE
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**Document ID:** `SH-J2-ACCESS-001` | **Version:** 1.0.0 | **State:** LOCKED
-**Owner:** Corporate Governance / J2 Headquarters | **Related:** Immaculate Intelligence, disclosure | **Cross-reference:** `alexandria/INFORMATION_ACCESS_AND_DISCLOSURE.md`; `J2_CHARTER.md`
+<details>
+<summary>Links to the original sections</summary>
 
-**Maximum useful visibility. Minimum necessary restriction.** Default access is open. Restriction is driven by information nature—not rank—including personal information, privilege, active M&A, and narrowly compartmented regulated/federal material.
+<a id="information-access-doctrine"></a>
+- [Continue to information access doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Information-Access-Doctrine#information-access-doctrine)
 
-Questions are common property and propagate wider than answers. Where lawful and appropriate, a user may see that relevant material exists but is restricted. Restriction creates named ownership, reason, challenge path, review, and duration/reconsideration. A failure to get knowledge to someone who needed it is investigated as an intelligence-system failure, not merely HR/IT administration. Security and IAM implement this doctrine; they do not define it.
+</details>

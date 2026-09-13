@@ -1,68 +1,23 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[J2 Leadership Appointments September 10 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026)**.
 
-# J2 leadership appointments — September 10, 2026
-
-**Document ID:** `SH-J2-PPL-20260910`
-**Version:** 1.0.0
-**Decision date:** September 10, 2026
-**State:** LOCKED
-**Scope:** Six current named J2 leaders and their Sable Harbor joining years. No establishment, authority, compensation or financial-model changes.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Approved roster](#approved-roster)
-- [Originating decisions and corrections](#originating-decisions-and-corrections)
-- [Existing offices and authority remain controlling](#existing-offices-and-authority-remain-controlling)
-- [Explicit remaining personnel scope](#explicit-remaining-personnel-scope)
-- [Repository representations](#repository-representations)
+<a id="approved-roster"></a>
+- [Continue to approved roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#approved-roster)
+<a id="existing-offices-and-authority-remain-controlling"></a>
+- [Continue to existing offices and authority remain controlling](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#existing-offices-and-authority-remain-controlling)
+<a id="explicit-remaining-personnel-scope"></a>
+- [Continue to explicit remaining personnel scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#explicit-remaining-personnel-scope)
+<a id="j2-leadership-appointments--september-10-2026"></a>
+- [Continue to j2 leadership appointments  september 10 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#j2-leadership-appointments--september-10-2026)
+<a id="originating-decisions-and-corrections"></a>
+- [Continue to originating decisions and corrections](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#originating-decisions-and-corrections)
+<a id="repository-representations"></a>
+- [Continue to repository representations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026#repository-representations)
 
 </details>
-
-## Approved roster
-
-| Person | Current office | Joined Sable Harbor |
-|---|---|---:|
-| Jonathan Goldstryker | Head of J2 | 2020 |
-| Amanda Chenahot | Deputy Head of J2 | 2021 |
-| Mara Hammer | Head of Contact | 2021 |
-| Anika Trish | Head of Judgment | 2021 |
-| Grant Kohrs | Head of Orientation | 2020 |
-| Brett Calder | Head of Education | 2021 |
-
-These are six distinct current people occupying existing institutional roles. Joining years are company joining years, not exact hire dates, J2 founding dates, appointment dates, commission dates or proof of uninterrupted service in the present office. Those separate historical facts remain unrecorded unless another accepted source establishes them.
-
-## Originating decisions and corrections
-
-The owner approved the roster in the September 10 leadership session and explicitly instructed repository implementation. Preserve the final decisions, not discarded suggestions:
-
-- Jonathan Goldstryker was selected as Head of J2; the proposed 2020 joining year was accepted.
-- Amanda Chenahot replaced the proposed Joe Manyfingers as Deputy Head of J2; 2021 was expressly retained. The proposed Arapaho background belonged only to the discarded Joe proposal and is not assigned to Amanda. This decision does not create a current or historical Joe Manyfingers employee record.
-- Mara Hammer was selected as Head of Contact, joined 2021.
-- Anika Trish was selected as Head of Judgment, joined 2021. The last name is literally Trish. The intervening spoken reference to Contact did not replace Mara or change Anika's selected office.
-- Grant Kohrs replaced the rejected Elena Marques suggestion as Head of Orientation. The owner spelled the surname K-O-H-R-S and corrected the joining year from 2021 to 2020.
-- Brett Calder was selected as Head of Education, joined 2021.
-
-No discarded suggestion supplies another appointment. No ethnicity, degree, age, former employer, family history or detailed career is inferred from a name.
-
-## Existing offices and authority remain controlling
-
-The [J2 establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--J2_ESTABLISHMENT), [headquarters doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--J2_HEADQUARTERS), [J2 charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--J2_CHARTER) and current arm-specific doctrine continue to define the offices. This record supplies occupants, not a new operating model.
-
-Jonathan's institutional remit is stewardship of professional standards, boundaries and continuity under the headquarters doctrine. Mara's collection tradecraft and external-engagement remit operates within Contact's existing authority; it does not create operating-business command or permission beyond existing collection rules. The remaining offices inherit their existing doctrine without new delegated powers.
-
-The Head of J2 retains administrative reporting to the CEO and protected Board access. Orientation's enterprise intelligence priorities, Judgment Officers' individual problem ownership, Contact's collection-method authority, the rotating JAG structure, Education's professional role and operating-business autonomy remain unchanged. J2 does not become Internal Audit, Risk & Compliance, Legal, an operating command or an Advisory staffing pool.
-
-The 237-billet establishment is unchanged. Six names do not add six billets or authorize six incremental salaries; appointments into existing roles must not be double-counted in workforce or finance models.
-
-## Explicit remaining personnel scope
-
-This is not a complete named J2 headquarters or arm roster. The Chief of Staff, Deputy Heads of Contact, Judgment and Orientation, other professional and administrative billets, exact appointment histories and personal biographies remain OPEN where not separately established. Issue #19 must be narrowed, not closed as though every J2 personnel question were settled.
-
-## Repository representations
-
-The people register and current organization-chart source/publication must represent the six names, offices and joining years consistently. Preserve established role identifiers and historical release bytes. Do not rewrite source-pinned finance inputs or create person-to-person reporting relationships not established by doctrine. Current indexes must link this decision and distinguish remaining unnamed roles from these six resolved offices.
-
-Acceptance evidence belongs in the implementation PR and validation record. A branch, conversation approval or this file alone is not a claim that charts, publications, validation or main-branch integration are complete.

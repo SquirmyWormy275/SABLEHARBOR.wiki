@@ -1,9 +1,17 @@
-# Blackridge reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Blackridge case Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-case-Reading-Room)**.
 
-- [Blackridge Enterprise Data Foundation v0.1.0](records--blackridge--README)
-- [Blackridge Provisional Accounting Policies](records--blackridge--docs--accounting--BLACKRIDGE_ACCOUNTING_POLICIES)
-- [Blackridge Financial Model Guide](records--blackridge--docs--accounting--BLACKRIDGE_FINANCIAL_MODEL_GUIDE)
-- [Blackridge Case Snapshot Guide](records--blackridge--docs--case--BLACKRIDGE_CASE_SNAPSHOT_GUIDE)
-- [Workbook QA Report](records--blackridge--reports--WORKBOOK_QA_REPORT)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="blackridge-case"></a>
+- [Continue to blackridge case](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-case-Reading-Room#blackridge-case)
+<a id="blackridge-reading-room"></a>
+- [Continue to blackridge reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-case-Reading-Room#blackridge-case)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-case-Reading-Room#read-the-records)
+
+</details>

@@ -1,12 +1,13 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--blackridge) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/blackridge/docs/accounting/BLACKRIDGE_ACCOUNTING_POLICIES.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Blackridge Provisional Accounting Policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies)**.
 
-# Blackridge Provisional Accounting Policies
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-The case uses USD minor units, calendar-month periods, double-entry journals, straight-line
-depreciation for the current foundation, transaction-derived statements, and a discounted-cash-
-flow recoverable amount for Phase 4. These synthetic policies are coherent case assumptions and
-are not authoritative GAAP guidance. The impairment equals carrying amount less recoverable
-amount and is posted only after that calculation.
+<details>
+<summary>Links to the original sections</summary>
 
+<a id="blackridge-provisional-accounting-policies"></a>
+- [Continue to blackridge provisional accounting policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies#blackridge-provisional-accounting-policies)
+
+</details>

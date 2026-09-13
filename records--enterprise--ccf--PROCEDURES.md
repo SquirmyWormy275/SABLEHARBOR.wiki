@@ -1,33 +1,21 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--enterprise) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/enterprise/ccf/PROCEDURES.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[CCF Preparation Procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures)**.
 
-# CCF preparation procedures
-
-These are engineering proposals and public synthetic exercises. They confer no appointment, production access, risk acceptance, procurement authority or assurance opinion. All example dates and actors belong to explicitly fictional 2027 exercises; the source inputs and required populations are versioned separately from conclusions.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Finance close](#finance-close)
-- [Identity lifecycle](#identity-lifecycle)
-- [Runtime recovery](#runtime-recovery)
-- [Review and exception authority](#review-and-exception-authority)
+<a id="ccf-preparation-procedures"></a>
+- [Continue to ccf preparation procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures#ccf-preparation-procedures)
+<a id="finance-close"></a>
+- [Continue to finance close](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures#finance-close)
+<a id="identity-lifecycle"></a>
+- [Continue to identity lifecycle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures#identity-lifecycle)
+<a id="review-and-exception-authority"></a>
+- [Continue to review and exception authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures#review-and-exception-authority)
+<a id="runtime-recovery"></a>
+- [Continue to runtime recovery](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures#runtime-recovery)
 
 </details>
-
-## Finance close
-
-Use existing `LC-REVENUE` / `SH-REV-003` for Advisory. Schedule the scoped close before extracting its population. Collect acceptance/invoice events, journal lines and AR/deferred rollforward. Independently reconcile the declared source counts, period and boundary, then reperform the existing business control assertions. Incomplete evidence cannot pass. An independent reviewer must hold the exercise's scoped review permission; a different display name is insufficient. Preserve the original result, issue a time-bounded synthetic waiver where configured, escalate expiry, and retest the same original-period source after restoring a missing attachment. A later period's success cannot close it.
-
-## Identity lifecycle
-
-Use proposed `SH-IAM-004-CORP-PREP-01` / `SH-IAM-004`. SuccessFactors represents authoritative worker events, Okta represents accounts, and IBM Security Verify represents review/governance evidence. The example uses local JSON contracts, not live vendor APIs. Reconcile all scoped lifecycle events, account identities and entitlements, including contract expiration and mover removal. A terminated or expired worker must have no enabled account or active entitlements. A mover must retain only the approved new role's entitlements; a joiner requires approved role access. Review independently and preserve failed original evidence before documenting remediation. Timing targets in fixtures are exercise assumptions, not newly approved enterprise SLAs. Production role correlation and disclosure authority remain separate acceptance work.
-
-## Runtime recovery
-
-Use existing Reno `SH-BCM-003-RUNTIME-RENO-COLO` / `SH-BCM-003`. Inventory every recovery-required service and reconcile backup and restore evidence to that inventory. Verify original artifact hashes, restore content, dependency recovery, stated exercise RTO/RPO and restoration suppression of deleted/held data. Use the existing runtime restore/tombstone function. A successful backup job alone cannot pass a recovery exercise. Targets are synthetic exercise parameters, not measured or approved commitments. Actual provider reports, carrier independence, load qualification and deployed failback remain external gates.
-
-## Review and exception authority
-
-The fixture actor registry binds immutable subject IDs to scoped prepare/review/approve permissions and effective intervals. These synthetic grants model workflow separation; they do not establish real appointments. A reviewer cannot be the preparer even when that subject has two role labels. Waiver approval requires an authorized independent subject, a reason, a risk statement, compensating action and expiry. Expiry escalates; it never deletes the finding. Closure requires a later authorized independent re-performance of the original period and population, linked to a documented remediation. For corrected source versions, preserve old and new content identities and require the original natural-key population; do not replace an original failure with a new period.

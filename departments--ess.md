@@ -1,131 +1,43 @@
-# Enterprise Support Services
+# This page has a new title
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+Continue to **[Enterprise Support Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services)**.
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
-
-ESS coordinates shared administration, service budgets, staffing support and facilities for the enterprise support functions. Its administrative umbrella preserves the substantive authority of the CFO, General Counsel, technology leader and other professional officers.
-
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [In-depth reading](#in-depth-reading)
-- [Source: ENTERPRISE SUPPORT SERVICES AND INDEPENDENCE DOCTRINE](#source-enterprise-support-services-and-independence-doctrine)
-- [Enterprise Support Services](#enterprise-support-services-1)
-- [Chief of ESS](#chief-of-ess)
-- [Substantive reporting and professional lines](#substantive-reporting-and-professional-lines)
-- [Internal Audit independence](#internal-audit-independence)
-- [Independence doctrine](#independence-doctrine)
-- [Physical design](#physical-design)
-- [Anti-empire rule](#anti-empire-rule)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [Boundaries and unresolved detail](#boundaries-and-unresolved-detail)
+<a id="anti-empire-rule"></a>
+- [Continue to anti empire rule](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#anti-empire-rule)
+<a id="boundaries-and-unresolved-detail"></a>
+- [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#what-remains-unknown)
+<a id="chief-of-ess"></a>
+- [Continue to chief of ess](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#chief-of-ess)
+<a id="enterprise-support-services"></a>
+- [Continue to enterprise support services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#enterprise-support-services)
+<a id="enterprise-support-services-1"></a>
+- [Continue to enterprise support services 1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#enterprise-support-services-1)
+<a id="in-depth-reading"></a>
+- [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#in-depth-reading)
+<a id="independence-doctrine"></a>
+- [Continue to independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#independence-doctrine)
+<a id="internal-audit-independence"></a>
+- [Continue to internal audit independence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#internal-audit-independence)
+<a id="organization-and-identity"></a>
+- [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#organization-and-identity)
+<a id="physical-design"></a>
+- [Continue to physical design](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#physical-design)
+<a id="read-and-use-the-records"></a>
+- [Continue to read and use the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#read-and-use-the-records)
+<a id="reading-guide"></a>
+- [Continue to reading guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#reading-guide)
+<a id="related-reading"></a>
+- [Continue to related reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#related-reading)
+<a id="source-enterprise-support-services-and-independence-doctrine"></a>
+- [Continue to source enterprise support services and independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#source-enterprise-support-services-and-independence-doctrine)
+<a id="substantive-reporting-and-professional-lines"></a>
+- [Continue to substantive reporting and professional lines](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#substantive-reporting-and-professional-lines)
+<a id="what-remains-unknown"></a>
+- [Continue to what remains unknown](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services#what-remains-unknown)
 
 </details>
-
-## In-depth reading
-
-### Source: ENTERPRISE SUPPORT SERVICES AND INDEPENDENCE DOCTRINE
-
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
-
-**Document ID:** `SH-GOV-ESS-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
-**Owner:** Enterprise Support Services | **Related:** OGC, Risk & Compliance, Finance, People & Culture, Technology Services, Internal Audit, Board Audit & Compliance Committee, J2
-**Controlling synthesis:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`
-
-### Enterprise Support Services
-
-**Enterprise Support Services (ESS)** is the administrative umbrella for Sable Harbor's enterprise support functions. The name is intentionally ordinary. ESS is not an enterprise command center, COO substitute, risk czardom, or shadow management layer.
-
-ESS administratively groups the principal support institutions, including:
-
-- Office of the General Counsel, including Corporate Secretary;
-- Risk & Compliance;
-- Finance;
-- People & Culture;
-- Enterprise Technology Services;
-- enterprise security/CISO capability;
-- procurement and vendor/supply-chain support;
-- enterprise safety/environmental governance where appropriate;
-- quality/technical standards stewardship where appropriate;
-- facilities/workplace services; and
-- continuity/crisis coordination as a standing Corporate Secretary/ESS responsibility rather than a separate resilience empire.
-
-Internal Audit may receive ESS administrative support and may be associated with the headquarters support environment, but it is **not** substantively part of Risk & Compliance, OGC, Finance, or another ESS operating function.
-
-### Chief of ESS
-
-The **Chief of ESS** is the administrative head of the umbrella, not the substantive superior of every corporate officer housed within it. The role coordinates shared administration, budget mechanics, facilities, staffing support, service quality, and cross-functional coherence.
-
-Membership in ESS does **not** imply that the CFO, General Counsel, senior People & Culture leader, technology leader, CISO, or other substantive officer loses direct standing with the CEO or Board where the office's responsibilities require it. The Chief of ESS cannot convert administrative coordination into generalized approval authority.
-
-### Substantive reporting and professional lines
-
-The General Counsel has direct standing with the Chief Executive Officer and Board when professional duties require it. OGC owns legal advice and Corporate Secretary mechanics; it does not become a substitute management chain.
-
-Risk & Compliance is a combined management challenge/co-ordination function. Management owns risks and controls. Risk & Compliance builds compliance architecture, risk visibility, policy/control co-ordination, CCF stewardship, and escalation, but does not acquire ordinary operating authority.
-
-Finance owns authoritative financial truth and enterprise financial standards while remaining bounded on business judgment as defined in controlling corporate doctrine.
-
-People & Culture owns the enterprise people-system profession and employee experience; it does not own every manager's human responsibilities.
-
-Technology Services owns shared technology capability and platforms while product/business engineering remains with the businesses.
-
-The CISO maintains an independent security authority boundary proportionate to material security obligations and does not become a generalized veto office.
-
-### Internal Audit independence
-
-Internal Audit is structurally separate from OGC, Risk & Compliance, Finance, Technology Services, J2, and management control ownership. Internal Audit reports **functionally to the Board Audit & Compliance Committee**. Administrative matters may flow through the CEO/ESS environment only where they do not impair audit independence.
-
-No ESS leader may suppress, pre-clear, edit for convenience, or condition an Internal Audit communication to the Audit & Compliance Committee. Internal Audit controls audit scope, methods, findings, and communications subject to its charter and committee oversight.
-
-### Independence doctrine
-
-Sable Harbor preserves separate challenge mechanisms because combining them would weaken all of them.
-
-1. **Management owns the business and its risks.** Operating leaders own controls, remediation, performance, and risk inside delegated authority.
-2. **OGC advises lawfully.** Legal identifies legal boundaries and lawful paths without substituting for management judgment.
-3. **Risk & Compliance challenges and co-ordinates.** It does not become the enterprise decision-maker.
-4. **Finance states financial truth.** Financial authority does not silently become operating command.
-5. **Internal Audit independently evaluates.** It does not own the activities it audits.
-6. **J2 remains separate.** J2 establishes Contact, forms Judgment, provides Orientation, and supports learning. It is not Internal Audit, Compliance, Legal, Finance, Security, or Risk.
-
-Internal Audit may audit J2 or ESS processes when within scope. J2 may surface facts or uncertainty relevant to Internal Audit. Neither supervises the other.
-
-### Physical design
-
-ESS functions may share buildings and service infrastructure for administrative efficiency. Internal Audit should remain physically distinct—such as a separate secured floor/suite—even where located in the same headquarters complex.
-
-J2 is physically separate from ESS. Future Sacramento headquarters floor plans must preserve these distinctions while allowing ordinary collaboration.
-
-### Anti-empire rule
-
-ESS exists to support the enterprise. It may not convert legal review, compliance/risk work, finance, people services, technology, security, procurement, safety, quality, or administrative convenience into generalized approval rights over ordinary business decisions unless a specific law, board-reserved matter, policy, or delegated authority expressly requires it.
-
-The governing principle is: **challenge and support must be strong; authority must remain explicit.**
-
-## Read and use the records
-
-- [ESS and independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE) — Controlling membership and authority boundaries.
-- [Corporate headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--canon--CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03) — Enterprise support, professional practices and physical separation requirements.
-- [Services inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--enterprise--services--README) — Find service recipients, responsible roles, suppliers and conditional cost/capacity requirements.
-- [Controlled ESS publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/governance/publications/SH-GOV-ESS-001_v1.1.0.pdf) — Download the reader edition.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--corporate-enterprise-support) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Enterprise Support Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-enterprise-support.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-## Boundaries and unresolved detail
-
-The Chief of ESS is not a super-executive. J2 remains outside ESS; Internal Audit retains independent functional accountability.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)

@@ -1,13 +1,17 @@
-# Advisory reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Advisory matters Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room)**.
 
-- [ATLAS MERIDIAN — COMMERCIAL PRODUCT STANDARD](records--docs--advisory--ATLAS_MERIDIAN_COMMERCIAL_PRODUCT_STANDARD)
-- [ATLAS MERIDIAN — PROFESSIONAL PLATFORM AND CLIENT SYSTEM](records--docs--advisory--ATLAS_MERIDIAN_PROFESSIONAL_PLATFORM)
-- [SABLE HARBOR ADVISORY — LEGAL AND CONTRACTING TERM SHEET](records--docs--advisory--LEGAL_AND_CONTRACTING_TERM_SHEET)
-- [SABLE HARBOR ADVISORY — MATTER DELIVERY PLAYBOOK](records--docs--advisory--MATTER_DELIVERY_PLAYBOOK)
-- [SABLE HARBOR ADVISORY — MATTER GOVERNANCE AND ECONOMICS](records--docs--advisory--MATTER_GOVERNANCE_AND_ECONOMICS)
-- [Sable Harbor Advisory](records--docs--advisory--README)
-- [SABLE HARBOR ADVISORY — INDEPENDENT REVIEW MEMORANDUM](records--docs--advisory--templates--INDEPENDENT_REVIEW_MEMO_TEMPLATE)
-- [SABLE HARBOR ADVISORY — MATTER ACCEPTANCE FORM](records--docs--advisory--templates--MATTER_ACCEPTANCE_FORM)
-- [SABLE HARBOR ADVISORY — TRANSFER CERTIFICATE](records--docs--advisory--templates--TRANSFER_CERTIFICATE_TEMPLATE)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="advisory-matters"></a>
+- [Continue to advisory matters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room#advisory-matters)
+<a id="advisory-reading-room"></a>
+- [Continue to advisory reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room#advisory-matters)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room#read-the-records)
+
+</details>

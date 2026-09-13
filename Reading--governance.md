@@ -1,24 +1,17 @@
-# Governance reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Governance and authority Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room)**.
 
-- [ASSUMPTION OF RISK DOCTRINE](records--docs--governance--ASSUMPTION_OF_RISK_DOCTRINE)
-- [SABLE HARBOR — BOARD AND CAPITAL GOVERNANCE](records--docs--governance--BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1)
-- [BOARD EVOLUTION, 2016–2026](records--docs--governance--BOARD_EVOLUTION_2016_2026)
-- [SABLE HARBOR — CCF ENTERPRISE OBJECTIVES AND RISK UNIVERSE v0.1](records--docs--governance--CCF_ENTERPRISE_OBJECTIVES_AND_RISK_UNIVERSE_v0.1)
-- [SABLE HARBOR — CORPORATE DOCUMENT STANDARD v0.1](records--docs--governance--CORPORATE_DOCUMENT_STANDARD_v0.1)
-- [DECISION QUALITY AND AFTER-ACTION LEARNING](records--docs--governance--DECISION_QUALITY_AND_AFTER_ACTION_LEARNING)
-- [SABLE HARBOR — ENTERPRISE AUTHORITY, CAPITAL, AND EXECUTIVE RHYTHM](records--docs--governance--ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM)
-- [ENTERPRISE SUPPORT SERVICES AND INDEPENDENCE DOCTRINE](records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE)
-- [SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE](records--docs--governance--ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE)
-- [SABLE HARBOR — PEOPLE & CULTURE DOCTRINE](records--docs--governance--PEOPLE_AND_CULTURE_DOCTRINE)
-- [SABLE HARBOR — PUBLIC REPOSITORY AND WIKI POLICY](records--docs--governance--PUBLIC_REPOSITORY_AND_WIKI_POLICY)
-- [RESERVED MATTERS, ESCALATION, AND SUBSIDIARY AUTONOMY](records--docs--governance--RESERVED_MATTERS_AND_SUBSIDIARY_AUTONOMY)
-- [SABLE HARBOR MANAGEMENT SYSTEM (SHMS)](records--docs--governance--SABLE_HARBOR_MANAGEMENT_SYSTEM)
-- [Board Approval Records](records--docs--governance--board-records--README)
-- [AUDIT & COMPLIANCE COMMITTEE CHARTER](records--docs--governance--committees--AUDIT_AND_COMPLIANCE_COMMITTEE_CHARTER)
-- [COMPENSATION & HUMAN CAPITAL COMMITTEE CHARTER](records--docs--governance--committees--COMPENSATION_AND_HUMAN_CAPITAL_COMMITTEE_CHARTER)
-- [FINANCE & INVESTMENT COMMITTEE CHARTER](records--docs--governance--committees--FINANCE_AND_INVESTMENT_COMMITTEE_CHARTER)
-- [GOVERNANCE & NOMINATING COMMITTEE CHARTER](records--docs--governance--committees--GOVERNANCE_AND_NOMINATING_COMMITTEE_CHARTER)
-- [Board Committee Charters](records--docs--governance--committees--README)
-- [TECHNOLOGY & OPERATIONS COMMITTEE CHARTER](records--docs--governance--committees--TECHNOLOGY_AND_OPERATIONS_COMMITTEE_CHARTER)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="governance-and-authority"></a>
+- [Continue to governance and authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room#governance-and-authority)
+<a id="governance-reading-room"></a>
+- [Continue to governance reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room#governance-and-authority)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room#read-the-records)
+
+</details>

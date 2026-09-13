@@ -1,30 +1,17 @@
-# Document library
+# This page has a new title
 
-[Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Use cases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--reader--USE_CASES) · [Source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--reader--SOURCES_AND_FORMATS)
+Continue to **[Document Library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library)**.
 
-Use the subject pages for a guided introduction. Use this complete file inventory to reach the underlying Markdown records, PDFs and Excel workbooks without parsing source data. Current and historical files remain visible; read each document's status and successor references.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-| Collection | Files |
-|---|---:|
-| [Businesses and professional practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--business) | 62 |
-| [People, governance and departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--people) | 228 |
-| [Finance, transactions and operating cases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--finance) | 217 |
-| [Controls, services and runtime](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--controls) | 70 |
-| [Geography and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--places) | 301 |
-| [Identity and collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--identity) | 15 |
-| [Canon, history and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--history) | 41 |
-| [Reader guides and subject pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--reader) | 72 |
-| [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--technical) | 84 |
+<details>
+<summary>Links to the original sections</summary>
 
-## Format coverage
+<a id="document-library"></a>
+- [Continue to document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library#document-library)
+<a id="format-coverage"></a>
+- [Continue to format coverage](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library#format-coverage)
+<a id="rebuild"></a>
+- [Continue to rebuild](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library#rebuild)
 
-The inventory contains 749 Markdown files, 337 PDFs and 4 Excel workbooks. The existing publication manifest verifies 131 Markdown/PDF pairs.
-
-Every inventoried file has a path, title, format, collection, size and SHA-256 in `reader_file` within the [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/internal/institutional_catalog.sqlite3). `reader_publication_pair` records verified source/PDF links; `reader_search` supports text search. `reader_evidence_link` separately connects validated evidence packets to their native accounting IDs and MD/PDF/XLSX files without declaring publication approval. These are discovery tables. Native accounting and operating databases retain their transaction records.
-`reader_evidence_package` preserves accounting/legal package registers and review states; `reader_counterpart_audit` records applicable dated counterpart evidence.
-
-The [format-review queue](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--format-review) lists every unpaired non-navigation Markdown record for reconciliation. Unpaired documents have not been certified against the new three-form requirement. Release-only records are reached through release guides; their archive contents are not silently counted as files in this checkout. Code, raw data, imagery and packaged binaries are reached through their domain guides and manifests. Generated library pages are excluded from their own inventory.
-
-## Rebuild
-
-Run `python tools/documents/build_institutional_catalog.py` from the repository root. The generator updates this library and the existing database together. It does not change source records or issue new publications.
+</details>

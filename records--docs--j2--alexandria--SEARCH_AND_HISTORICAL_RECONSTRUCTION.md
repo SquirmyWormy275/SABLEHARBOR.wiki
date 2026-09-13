@@ -1,40 +1,21 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--j2) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/j2/alexandria/SEARCH_AND_HISTORICAL_RECONSTRUCTION.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Alexandria Search and Historical Reconstruction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction)**.
 
-# ALEXANDRIA SEARCH AND HISTORICAL RECONSTRUCTION
-
-**Document ID:** `SH-J2-ALX-SEARCH-001` | **Version:** 1.0.0 | **Effective:** September 2, 2026 | **State:** LOCKED DIRECTION
-**Owner:** Orientation / Alexandria stewardship | **Related:** Pinakes, temporal integrity, provenance, Daedalus | **Cross-reference:** `PINAKES_PORTAL_AND_UX.md`; `TEMPORAL_INTEGRITY.md`; `PROVENANCE_AND_LINEAGE.md`
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Search as institutional navigation](#search-as-institutional-navigation)
-- [Historical reconstruction](#historical-reconstruction)
-- [Restricted results](#restricted-results)
-- [Quality](#quality)
+<a id="alexandria-search-and-historical-reconstruction"></a>
+- [Continue to alexandria search and historical reconstruction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction#alexandria-search-and-historical-reconstruction)
+<a id="historical-reconstruction"></a>
+- [Continue to historical reconstruction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction#historical-reconstruction)
+<a id="quality"></a>
+- [Continue to quality](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction#quality)
+<a id="restricted-results"></a>
+- [Continue to restricted results](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction#restricted-results)
+<a id="search-as-institutional-navigation"></a>
+- [Continue to search as institutional navigation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Search-and-Historical-Reconstruction#search-as-institutional-navigation)
 
 </details>
-
-## Search as institutional navigation
-
-Alexandria search is built for people who may not know the repository name, owning function, final terminology, or perfect query. A future employee searching `transportation scheduling` should be able to enter years of relevant questions, evidence, traffic, judgments, decisions, outcomes, JAG observations, finance assumptions, business-line material, and learning—subject to access.
-
-Search operates across full text and structured relationships: subject, topic, business line, entity/asset where applicable, related decision, Judgment Problem, collection requirement, author/origin, time dimensions, current state, supersession/correction, confidence, dissent, and reference thread. Results distinguish authoritative records, evidence, and Daedalus synthetic material.
-
-Rabbit holes are a feature when provenance and orientation remain visible. A user can hold an item, follow references, move backward to sources, move forward to reliance/outcomes, compare periods or businesses, and return to the original question without losing the investigative trail.
-
-## Historical reconstruction
-
-“Take me to what we knew on the morning of X” reconstructs the accessible institutional state then: records available, understanding formed, current Canon, live judgments and dissent, unresolved gaps, and decisions already made. It excludes later knowledge unless clearly shown as a later explanatory overlay.
-
-A separate knowability inquiry identifies information that existed or could reasonably have been accessed at the time even if Sable Harbor had not found, routed, or understood it. The system never collapses actual knowledge and possible knowledge into one hindsight narrative.
-
-## Restricted results
-
-Search does not become an entitlement bypass. Questions and existence notices may travel wider than evidence, but result counts, snippets, relationship graphs, comparisons, and Daedalus answers must not leak protected content or enable prohibited inference. The exact retrieval engine and authorization implementation remain OPEN; this doctrine defines acceptance behavior.
-
-## Quality
-
-Search quality is judged by relevant discovery, provenance preservation, temporal correctness, understandable status, and safe disclosure—not clicks, query volume, or the appearance of a single definitive answer.

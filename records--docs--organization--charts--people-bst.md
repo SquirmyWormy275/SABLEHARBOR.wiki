@@ -1,35 +1,17 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--organization) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/charts/people-bst.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Blood Sweat and Tears Railway](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blood-Sweat-and-Tears-Railway)**.
 
-# Blood, Sweat & Tears Railway
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**SH-ORG-PEOPLE-BST · 2026-09-10 · v1.1.0**
+<details>
+<summary>Links to the original sections</summary>
 
-Named role membership only; no person-to-person reporting relationship is inferred.
+<a id="blood-sweat--tears-railway"></a>
+- [Continue to blood sweat  tears railway](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blood-Sweat-and-Tears-Railway#blood-sweat--tears-railway)
+<a id="source-qualifications"></a>
+- [Continue to source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blood-Sweat-and-Tears-Railway#source-qualifications)
+<a id="sources"></a>
+- [Continue to sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blood-Sweat-and-Tears-Railway#sources)
 
-![Blood, Sweat & Tears Railway](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/people-bst.png)
-
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/people-bst.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
-
-Years identify service with the original employer; group acquisition was in 2026.
-
-| Name | Job title | Joined |
-| --- | --- | --- |
-| Seth Kettering | General Manager | Joined 1992 |
-| Anika Soren | Operations & Dispatch Manager | Joined 2008 |
-| Calvin Mott | Working Track Maintenance Foreman | Joined 1999 |
-| Paulina Dace | Mechanical Foreman | Joined 2007 |
-| Silas Wren | Safety & Compliance Manager | Joined 2010 |
-
-## Source qualifications
-
-- **Seth Kettering:** Show joined ARU/BS&T or state operating-company service in chart legend. Entered Sable Harbor group January 7, 2026 through acquisition. Year basis: Original operating-company service, not Sable Harbor group tenure Title status: SOURCE_SUPPORTED_PLAIN_EQUIVALENT
-- **Anika Soren:** Show joined ARU/BS&T or state operating-company service in chart legend. Entered Sable Harbor group January 7, 2026 through acquisition. Year basis: Original operating-company service, not Sable Harbor group tenure Title status: SOURCE_SUPPORTED_PLAIN_EQUIVALENT
-- **Calvin Mott:** Show joined ARU/BS&T or state operating-company service in chart legend. Entered Sable Harbor group January 7, 2026 through acquisition. Source title Working MOW Foreman; proposed expands MOW to Track Maintenance. Year basis: Original operating-company service, not Sable Harbor group tenure Title status: SOURCE_SUPPORTED_PLAIN_EQUIVALENT
-- **Paulina Dace:** Show joined ARU/BS&T or state operating-company service in chart legend. Entered Sable Harbor group January 7, 2026 through acquisition. Year basis: Original operating-company service, not Sable Harbor group tenure Title status: SOURCE_SUPPORTED_PLAIN_EQUIVALENT
-- **Silas Wren:** Show joined ARU/BS&T or state operating-company service in chart legend. Entered Sable Harbor group January 7, 2026 through acquisition. Year basis: Original operating-company service, not Sable Harbor group tenure Title status: SOURCE_SUPPORTED_PLAIN_EQUIVALENT
-
-## Sources
-
-- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)
+</details>

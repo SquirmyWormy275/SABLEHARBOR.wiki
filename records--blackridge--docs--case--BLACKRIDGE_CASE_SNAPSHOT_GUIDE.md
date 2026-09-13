@@ -1,10 +1,13 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--blackridge) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/blackridge/docs/case/BLACKRIDGE_CASE_SNAPSHOT_GUIDE.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Blackridge Case Snapshot Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide)**.
 
-# Blackridge Case Snapshot Guide
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-Run `python -m blackridge snapshot --cutoff YYYY-MM-DD`. Seven mandated cutoffs have been generated.
-Rows are copied only when `available_at` is on or before the cutoff; journals and statements are
-limited by fiscal period. The December snapshot alone contains year-end Phase 4 valuation results.
+<details>
+<summary>Links to the original sections</summary>
 
+<a id="blackridge-case-snapshot-guide"></a>
+- [Continue to blackridge case snapshot guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide#blackridge-case-snapshot-guide)
+
+</details>

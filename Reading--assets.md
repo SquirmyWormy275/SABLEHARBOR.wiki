@@ -1,5 +1,17 @@
-# Assets reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Identity and artwork Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Identity-and-artwork-Reading-Room)**.
 
-- [Sable Harbor Logo System — v0.1.0](records--assets--brand--README)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="assets-reading-room"></a>
+- [Continue to assets reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Identity-and-artwork-Reading-Room#identity-and-artwork)
+<a id="identity-and-artwork"></a>
+- [Continue to identity and artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Identity-and-artwork-Reading-Room#identity-and-artwork)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Identity-and-artwork-Reading-Room#read-the-records)
+
+</details>

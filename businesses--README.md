@@ -1,13 +1,13 @@
-# Current businesses
+# This page has a new title
 
-Open a business page for its accepted description, existing identity and organization chart, financial evidence, and places. The seven pages follow the existing business-line boundary; they are not seven newly formed legal entities.
+Continue to **[Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses)**.
 
-- [Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Foundry-Field)
-- [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Atlas-Meridian)
-- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Willow)
-- [Pale Sun and Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Pale-Sun-Red-Wash)
-- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Cradle)
-- [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--American-Resource-Utility)
-- [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--Advisory)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-[History and external relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--README) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--industrial-ownership) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="current-businesses"></a>
+- [Continue to current businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses#current-businesses)
+
+</details>

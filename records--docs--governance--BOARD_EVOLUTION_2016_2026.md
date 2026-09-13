@@ -1,63 +1,31 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--governance) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/governance/BOARD_EVOLUTION_2016_2026.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[Board Evolution 20162026](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026)**.
 
-# BOARD EVOLUTION, 2016–2026
-
-**Document ID:** `SH-GOV-BOARD-HIST-001` | **Version:** 1.0.0 | **Effective:** September 2, 2026 | **State:** LOCKED
-**Owner:** Corporate Governance | **Related:** Board governance, financing, committee charters | **Cross-reference:** `BOARD_AND_CAPITAL_GOVERNANCE.md`; `committees/README.md`
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [Purpose](#purpose)
-- [2016–2018 — founder board](#20162018--founder-board)
-- [2019 — first independent capital voice](#2019--first-independent-capital-voice)
-- [2020 — scientific and technical depth](#2020--scientific-and-technical-depth)
-- [2021 — growth financing and repeatability](#2021--growth-financing-and-repeatability)
-- [2022 — industrial capital and control discipline](#2022--industrial-capital-and-control-discipline)
-- [2023 — mature industrial governance](#2023--mature-industrial-governance)
-- [2024 — independent Chair](#2024--independent-chair)
-- [2025–2026 — committee architecture hardens](#20252026--committee-architecture-hardens)
+<a id="20162018--founder-board"></a>
+- [Continue to 20162018  founder board](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#20162018--founder-board)
+<a id="2019--first-independent-capital-voice"></a>
+- [Continue to 2019  first independent capital voice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2019--first-independent-capital-voice)
+<a id="2020--scientific-and-technical-depth"></a>
+- [Continue to 2020  scientific and technical depth](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2020--scientific-and-technical-depth)
+<a id="2021--growth-financing-and-repeatability"></a>
+- [Continue to 2021  growth financing and repeatability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2021--growth-financing-and-repeatability)
+<a id="2022--industrial-capital-and-control-discipline"></a>
+- [Continue to 2022  industrial capital and control discipline](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2022--industrial-capital-and-control-discipline)
+<a id="2023--mature-industrial-governance"></a>
+- [Continue to 2023  mature industrial governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2023--mature-industrial-governance)
+<a id="2024--independent-chair"></a>
+- [Continue to 2024  independent chair](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#2024--independent-chair)
+<a id="20252026--committee-architecture-hardens"></a>
+- [Continue to 20252026  committee architecture hardens](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#20252026--committee-architecture-hardens)
+<a id="board-evolution-20162026"></a>
+- [Continue to board evolution 20162026](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#board-evolution-20162026)
+<a id="purpose"></a>
+- [Continue to purpose](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026#purpose)
 
 </details>
-
-## Purpose
-
-The 2026 board is the result of earned institutional maturation. This record prevents present governance from being projected backward onto a smaller company whose exposures, capital, and operating complexity were different. Historical evidence—appointments, minutes, approvals, charters, and committee records—must reflect the authority system then in force.
-
-## 2016–2018 — founder board
-
-Daniel, Priya Raman, and Jon Bell form the board. Daniel serves as CEO and Chair. Governance is founder-dominated because the business is a small services-first company. Priya supplies product and technical-substrate judgment; Jon supplies recurrence and commercial challenge; Daniel integrates the enterprise. The later independent-chair and committee system does not yet exist.
-
-## 2019 — first independent capital voice
-
-Hendrik “Harry” van der Velde joins as the first substantial independent capital/industrial director. His agricultural and commodity-cycle formation introduces a long-memory question: can the company and its commitments survive the cycle? His presence begins independent challenge without displacing founder operating authority.
-
-## 2020 — scientific and technical depth
-
-Dr. Lilia Maratovna Galiullina joins. Her applied-mathematics and scientific-computing formation adds independent technical depth and an insistence that computation remain accountable to physical reality. Her appointment precedes the full formalization that follows institutional financing.
-
-## 2021 — growth financing and repeatability
-
-Harrison Vale Partners' approximately $48 million growth financing brings Evan Mercer to the board. The investment follows the Crossing-era product breakthrough; it does not rewrite the Crossing as investor rescue. Mercer introduces disciplined attention to repeatable deployment, software economics, margin quality, product focus, reliability/security investment, and the services/product boundary.
-
-## 2022 — industrial capital and control discipline
-
-Wolf Ridge Holdings' approximately $135 million financing brings Marianne Voss and the long-duration physical-asset/cycle perspective. Thomas “Tom” Calder joins independently with public-company CFO, reporting, audit, and control experience.
-
-The board intentionally distinguishes Harry's capital/cycle discipline from Calder's reporting/control/audit discipline. Voss asks whether a course survives the cycle; Mercer asks whether it scales. Neither investor speaks as a constituency sovereign.
-
-## 2023 — mature industrial governance
-
-Margaret “Maggie” Kincaid joins with mining and heavy-industrial operating/governance experience. The appointment adds board leadership capable of integrating software, physical operations, capital, and accountability without converting the board into management.
-
-## 2024 — independent Chair
-
-Daniel voluntarily separates CEO and Chair. Kincaid becomes independent Chair. The separation is an act of institutional maturity, not founder defeat. Daniel retains founder conviction, strategic runway, and a director's full voice, while accepting that conviction is not sovereignty.
-
-## 2025–2026 — committee architecture hardens
-
-Audit & Compliance, Compensation & Human Capital, Governance & Nominating, Finance & Investment, and Technology & Operations become the five standing committees as AI/model risk, physical operations, acquisitions, capital intensity, J2, and enterprise-control complexity become materially greater.
-
-The mature structure is not backdated. A future historical reconstruction must be able to show when each oversight practice actually became available, what the board then knew, and which authority owned each judgment.

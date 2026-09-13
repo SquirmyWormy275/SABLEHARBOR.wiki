@@ -1,16 +1,17 @@
-# Enterprise reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Enterprise models and services Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room)**.
 
-- [Business-driven enterprise finance successor](records--enterprise--business--README)
-- [CCF preparation procedures](records--enterprise--ccf--PROCEDURES)
-- [Native CCF preparation](records--enterprise--ccf--README)
-- [CCF assessment and framework delta workbench](records--enterprise--ccf--assurance--README)
-- [Reference source inventory](records--enterprise--ccf--assurance--reference_data--README)
-- [Business operations successor](records--enterprise--operations--README)
-- [Commercial operations and contract economics](records--enterprise--operations--docs--commercial)
-- [Runtime estate implementation](records--enterprise--runtime--README)
-- [Runtime architecture and operating procedures](records--enterprise--runtime--docs--ARCHITECTURE_AND_RUNBOOKS)
-- [Runtime assurance scope and evidence dependencies](records--enterprise--runtime--docs--ASSURANCE_SCOPE)
-- [Proposed colocation agreement and incorporated schedules](records--enterprise--runtime--docs--CONTRACT_DOSSIER)
-- [Enterprise services, infrastructure and external dependencies](records--enterprise--services--README)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="enterprise-models-and-services"></a>
+- [Continue to enterprise models and services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room#enterprise-models-and-services)
+<a id="enterprise-reading-room"></a>
+- [Continue to enterprise reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room#enterprise-models-and-services)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room#read-the-records)
+
+</details>

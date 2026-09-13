@@ -1,58 +1,29 @@
-# Identity and collateral
+# This page has a new title
 
-[Library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library) · [Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+Continue to **[Library Identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity)**.
 
-Generated file inventory. Includes current and historical records; open the source for its status. A folder or title does not establish approval. PDF companions below are verified through the controlled-publication manifest. Other files are listed independently; an absent companion link means unmapped, not proven nonexistent.
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
 <details>
-<summary>On this page</summary>
+<summary>Links to the original sections</summary>
 
-- [`assets/brand`](#assetsbrand)
-- [`assets/brand/collateral`](#assetsbrandcollateral)
-- [`assets/brand/collateral/guides`](#assetsbrandcollateralguides)
-- [`assets/brand/collateral/letterhead`](#assetsbrandcollateralletterhead)
-- [`assets/brand/collateral/letterhead/business-lines`](#assetsbrandcollateralletterheadbusiness-lines)
-- [`assets/brand/collateral/memo`](#assetsbrandcollateralmemo)
-- [`assets/brand/collateral/report`](#assetsbrandcollateralreport)
-- [`assets/brand/history/emberline/2026-09-07`](#assetsbrandhistoryemberline2026-09-07)
+<a id="assetsbrand"></a>
+- [Continue to assetsbrand](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrand)
+<a id="assetsbrandcollateral"></a>
+- [Continue to assetsbrandcollateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateral)
+<a id="assetsbrandcollateralguides"></a>
+- [Continue to assetsbrandcollateralguides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralguides)
+<a id="assetsbrandcollateralletterhead"></a>
+- [Continue to assetsbrandcollateralletterhead](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralletterhead)
+<a id="assetsbrandcollateralletterheadbusiness-lines"></a>
+- [Continue to assetsbrandcollateralletterheadbusiness lines](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralletterheadbusiness-lines)
+<a id="assetsbrandcollateralmemo"></a>
+- [Continue to assetsbrandcollateralmemo](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralmemo)
+<a id="assetsbrandcollateralreport"></a>
+- [Continue to assetsbrandcollateralreport](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralreport)
+<a id="assetsbrandhistoryemberline2026-09-07"></a>
+- [Continue to assetsbrandhistoryemberline2026 09 07](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandhistoryemberline2026-09-07)
+<a id="identity-and-collateral"></a>
+- [Continue to identity and collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#identity-and-collateral)
 
 </details>
-
-## `assets/brand`
-
-- [Sable Harbor Brand Standards](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/BRAND_STANDARDS.md) — MD
-- [Font Provenance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/FONT_PROVENANCE.md) — MD
-- [Klein — approved historical identity](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/KLEIN_IDENTITY.md) — MD
-- [Brand Manifest Scope](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/MANIFEST_SCOPE.md) — MD
-- [Sable Harbor Logo System — v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--assets--brand--README) — MD
-- [Logo Package Validation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/VALIDATION.md) — MD
-
-## `assets/brand/collateral`
-
-- [Sable Harbor Corporate Collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/README.md) — MD
-
-## `assets/brand/collateral/guides`
-
-- [sable-harbor-brand-standards-v0.2.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/guides/sable-harbor-brand-standards-v0.2.0.pdf) — PDF
-
-## `assets/brand/collateral/letterhead`
-
-- [sable-harbor-letterhead-a4](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/letterhead/sable-harbor-letterhead-a4.pdf) — PDF
-- [sable-harbor-letterhead-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/letterhead/sable-harbor-letterhead-us-letter.pdf) — PDF
-
-## `assets/brand/collateral/letterhead/business-lines`
-
-- [Business-line letterhead working templates](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/letterhead/business-lines/README.md) — MD
-
-## `assets/brand/collateral/memo`
-
-- [sable-harbor-memorandum-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/memo/sable-harbor-memorandum-us-letter.pdf) — PDF
-
-## `assets/brand/collateral/report`
-
-- [sable-harbor-report-cover-a4](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/report/sable-harbor-report-cover-a4.pdf) — PDF
-- [sable-harbor-report-cover-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/collateral/report/sable-harbor-report-cover-us-letter.pdf) — PDF
-
-## `assets/brand/history/emberline/2026-09-07`
-
-- [Emberline — superseded artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/history/emberline/2026-09-07/README.md) — MD

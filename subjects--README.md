@@ -1,19 +1,13 @@
-# History, counterparts and cross-cutting subjects
+# This page has a new title
 
-These pages extend the existing business and department directories. They are reading routes into accepted source records, not new entities, departments, appointments or source authority. They reuse existing artwork by direct link.
+Continue to **[History and Relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships)**.
 
-| Subject | What the route covers |
-|---|---|
-| [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--History) | Dated development of the business, product and governance, with successor boundaries. |
-| [Original Eight and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--People) | Existing people charts, joining-year qualifications and current versus historical roles. |
-| [Klein, Emberline and Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Research-History) | Historical outpost/program distinctions, successor work and preserved identities. |
-| [Glasshouse and Wallaby](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Project-History) | Failed projects and the procedures that survive them. |
-| [Cradle external hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--External-Hosts) | Kelly Gang Mining and Demotte interfaces, custody and operating boundaries. |
-| [Other counterparts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--External-Counterparties) | Quality Forest Communications, Northstar, external investors, personal activity and corporate providers. |
-| [Abandoned acquisitions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Historical-Opportunities) | Cedar Junction, Juniper Mesa/Mesa Lantern and Salt Rim. |
-| [Blackridge separate case](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Blackridge) | Its own workbook, database profiles, evidence and financial boundary. |
-| [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Continuity) | Existing governance, technology, facilities and independent-assurance routes. |
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-The [business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) covers all seven current business pages; the [department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) covers the 23 existing institution/function/capability pages. Subject groupings do not change either organizational count. No separate business is created for a host, historical prototype, personal activity, substrate, or provider.
+<details>
+<summary>Links to the original sections</summary>
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library) · [Source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--reader--SOURCES_AND_FORMATS)
+<a id="history-counterparts-and-cross-cutting-subjects"></a>
+- [Continue to history counterparts and cross cutting subjects](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships#history-counterparts-and-cross-cutting-subjects)
+
+</details>

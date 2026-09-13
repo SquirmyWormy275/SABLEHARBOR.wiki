@@ -1,50 +1,17 @@
-# Organization reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[People and organization Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room)**.
 
-- [SABLE HARBOR — FOUNDRY AND FOUNDRY FIELD ORGANIZATION MAP](records--docs--organization--FOUNDRY_AND_FOUNDRY_FIELD)
-- [Foundry and Foundry Field](records--docs--organization--FOUNDRY_FIELD_ORGANIZATION)
-- [SABLE HARBOR — ORGANIZATIONAL LINEAGE, 2015–2026](records--docs--organization--ORGANIZATIONAL_LINEAGE_2015_2026_v0.3.1)
-- [SABLE HARBOR — PROJECT CRADLE ORGANIZATION MAP](records--docs--organization--PROJECT_CRADLE)
-- [Sable Harbor organization charts](records--docs--organization--README)
-- [Willow / Klein — corporate and site record](records--docs--organization--WILLOW_KLEIN_CORPORATE_RECORD)
-- [Sable Harbor Advisory](records--docs--organization--charts--advisory)
-- [ARU operating facilities](records--docs--organization--charts--aru-facilities)
-- [ARU businesses and services](records--docs--organization--charts--aru-services)
-- [Atlas Meridian](records--docs--organization--charts--atlas-meridian)
-- [BS&T railway and facilities](records--docs--organization--charts--bst-network)
-- [Business lines](records--docs--organization--charts--business-lines)
-- [Alexandria systems and publications](records--docs--organization--charts--corporate-alexandria)
-- [Board committees](records--docs--organization--charts--corporate-board-committees)
-- [Contact collection disciplines](records--docs--organization--charts--corporate-contact-disciplines)
-- [J2 Education programs](records--docs--organization--charts--corporate-education-programs)
-- [Enterprise support services](records--docs--organization--charts--corporate-enterprise-support)
-- [Corporate headquarters](records--docs--organization--charts--corporate-headquarters)
-- [J2 organization](records--docs--organization--charts--corporate-j2)
-- [Pinakes portals](records--docs--organization--charts--corporate-pinakes-portals)
-- [Enterprise technology capabilities](records--docs--organization--charts--corporate-technology-capabilities)
-- [Business origins and former counterparties](records--docs--organization--charts--external-counterparties)
-- [Project Cradle — external hosts](records--docs--organization--charts--external-cradle-hosts)
-- [External investors](records--docs--organization--charts--external-investors)
-- [Foundry and Foundry Field](records--docs--organization--charts--foundry-field)
-- [Historical opportunities](records--docs--organization--charts--historical-opportunities)
-- [Industrial ownership](records--docs--organization--charts--industrial-ownership)
-- [Pale Sun and Red Wash](records--docs--organization--charts--pale-sun-red-wash)
-- [American Resource Utility Leadership](records--docs--organization--charts--people-aru-leadership)
-- [American Resource Utility Operations](records--docs--organization--charts--people-aru-operations)
-- [Atlas Meridian Product Leadership](records--docs--organization--charts--people-atlas-meridian)
-- [Board Committees](records--docs--organization--charts--people-board-committees)
-- [Board and Chief Executive](records--docs--organization--charts--people-board)
-- [Blood, Sweat & Tears Railway](records--docs--organization--charts--people-bst)
-- [Project Cradle Team](records--docs--organization--charts--people-cradle)
-- [Enterprise Leadership](records--docs--organization--charts--people-enterprise)
-- [Foundry and Customer Delivery](records--docs--organization--charts--people-foundry-field)
-- [J2 Leadership](records--docs--organization--charts--people-j2)
-- [The Original Eight](records--docs--organization--charts--people-original-eight)
-- [Pale Sun and Red Wash Leadership](records--docs--organization--charts--people-pale-sun-red-wash)
-- [Willow and Advanced Programs](records--docs--organization--charts--people-willow-leadership)
-- [Willow Research Team](records--docs--organization--charts--people-willow-team)
-- [Project Cradle](records--docs--organization--charts--project-cradle)
-- [Research artifacts](records--docs--organization--charts--research-artifacts)
-- [Research history](records--docs--organization--charts--research-history)
-- [Willow and the Fort](records--docs--organization--charts--willow-fort)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="organization-reading-room"></a>
+- [Continue to organization reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room#people-and-organization)
+<a id="people-and-organization"></a>
+- [Continue to people and organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room#people-and-organization)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room#read-the-records)
+
+</details>

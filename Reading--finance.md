@@ -1,13 +1,17 @@
-# Finance reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Finance and accounting Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room)**.
 
-- [Working accounting policies](records--docs--finance--ACCOUNTING_POLICIES)
-- [Database and accounting architecture](records--docs--finance--DATABASE_AND_ACCOUNTING_ARCHITECTURE)
-- [Excel model guide](records--docs--finance--EXCEL_MODEL_GUIDE)
-- [Known limitations](records--docs--finance--KNOWN_LIMITATIONS)
-- [Accounting, finance and audit practice](records--docs--finance--READER_EXERCISES)
-- [Sable Harbor finance platform](records--docs--finance--README)
-- [Transaction data-room index](records--docs--finance--TRANSACTION_DATA_ROOM_INDEX)
-- [Willow / Klein finance and corporate model](records--docs--finance--WILLOW_KLEIN_FINANCE_AND_CORPORATE_MODEL_2026-09-06)
-- [Finance evidence: scope and source access](records--docs--finance--evidence--coverage--README)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="finance-and-accounting"></a>
+- [Continue to finance and accounting](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room#finance-and-accounting)
+<a id="finance-reading-room"></a>
+- [Continue to finance reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room#finance-and-accounting)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room#read-the-records)
+
+</details>

@@ -1,9 +1,17 @@
-# Controls reading room
+# This page has a new title
 
-[All topics](Reading) · [Wiki home](Home)
+Continue to **[Controls and assurance Reading Room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room)**.
 
-- [SABLE HARBOR — CCF DOMAIN TAXONOMY](records--docs--controls--CCF_DOMAIN_TAXONOMY_v0.1)
-- [SABLE HARBOR — Enterprise Security & Identity Vendor Decisions](records--docs--controls--CCF_ENTERPRISE_SECURITY_VENDOR_DECISIONS_2026-09-11)
-- [SABLE HARBOR — COMMON CONTROLS FRAMEWORK FOUNDATION](records--docs--controls--COMMON_CONTROLS_FRAMEWORK_FOUNDATION_v0.1)
-- [SABLE HARBOR — COMMON CONTROL CATALOG v0.1](records--docs--controls--COMMON_CONTROL_CATALOG_v0.1)
-- [Runtime Control and Evidence Matrix — Reno / Boise / Northern Nevada](records--docs--controls--RUNTIME_CONTROL_AND_EVIDENCE_MATRIX_2026-09-11)
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
+
+<details>
+<summary>Links to the original sections</summary>
+
+<a id="controls-and-assurance"></a>
+- [Continue to controls and assurance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room#controls-and-assurance)
+<a id="controls-reading-room"></a>
+- [Continue to controls reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room#controls-and-assurance)
+<a id="read-the-records"></a>
+- [Continue to read the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room#read-the-records)
+
+</details>

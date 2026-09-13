@@ -1,0 +1,64 @@
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/README.md)
+
+**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+
+# Sable Harbor organization charts
+
+**40 chart families · 57 pages · Revision 1.1.0 · September 10, 2026**
+
+[![Business lines](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
+
+[Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf) · [All displayed wording](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/DISPLAY_INVENTORY.md) · [Unresolved and excluded records](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/UNRESOLVED_AND_EXCLUDED.md)
+
+Business and asset cards show name, location and actual work. People cards show name, title and joining year. Missing facts remain explicitly unrecorded. Board appointment years are identified separately from employment years.
+
+## Chart index
+
+| Chart | Type |
+| --- | --- |
+| [Business lines](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines) | entity |
+| [Industrial ownership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership) | entity |
+| [Board and Chief Executive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Chief-Executive) | people |
+| [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Record-Advisory) | entity |
+| [ARU operating facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Operating-Facilities) | entity |
+| [ARU businesses and services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services) | entity |
+| [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian-Record) | entity |
+| [BS&T railway and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bs-and-T-Railway-and-Facilities) | entity |
+| [Alexandria systems and publications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Systems-and-Publications) | entity |
+| [Board committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) | entity |
+| [Contact collection disciplines](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) | entity |
+| [J2 Education programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) | entity |
+| [Enterprise support services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) | entity |
+| [Corporate headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) | entity |
+| [J2 organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) | entity |
+| [Pinakes portals](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pinakes-Portals) | entity |
+| [Enterprise technology capabilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) | entity |
+| [Foundry and Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record) | entity |
+| [Pale Sun and Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record) | entity |
+| [American Resource Utility Leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-Leadership) | people |
+| [American Resource Utility Operations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-Operations) | people |
+| [Atlas Meridian Product Leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian-Product-Leadership) | people |
+| [Board Committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees-Record) | people |
+| [Blood, Sweat & Tears Railway](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blood-Sweat-and-Tears-Railway) | people |
+| [Project Cradle Team](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Team) | people |
+| [Enterprise Leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Leadership) | people |
+| [J2 Leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership) | people |
+| [Foundry and Customer Delivery](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery) | people |
+| [Pale Sun and Red Wash Leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Leadership) | people |
+| [Willow and Advanced Programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Advanced-Programs) | people |
+| [Willow Research Team](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Research-Team) | people |
+| [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record) | entity |
+| [Willow and the Fort](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort) | entity |
+| [Project Cradle — external hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts) | entity |
+| [External investors](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors) | entity |
+| [Historical opportunities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Opportunities) | historical |
+| [The Original Eight](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) | historical |
+| [Research artifacts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-Artifacts) | historical |
+| [Research history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History) | historical |
+| [Business origins and former counterparties](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Origins-and-Former-Counterparties) | historical |
+
+## Sources and maintenance
+
+[Display source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/source/chartbook.json) · [Chart register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/ORGANIZATION_MAP_REGISTER.json) · [Governance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/CHART_GOVERNANCE.md) · [Source traceability](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/CANON_TRACEABILITY_MATRIX.md) · [Migration and preserved history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/CHART_MIGRATION.md) · [Pinned-source exceptions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/SOURCE_LOCK_EXCEPTIONS.md)
+
+Install `tools/organization/requirements.txt`, then run `python scripts/build_organization_charts.py`. The exporter reproduces page artwork and supporting records from the approved vector PDF and validates every card against the display source. It leaves the visual master and historical publications unchanged. Changes to a chart require an updated visual master and matching sourced display data.

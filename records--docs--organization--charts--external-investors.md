@@ -1,27 +1,17 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading--organization) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/charts/external-investors.md)
+# This page has a new title
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Continue to **[External Investors](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors)**.
 
-# External investors
+This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
-**SH-ORG-EXTERNAL-INVESTORS · 2026-09-10 · v1.1.0**
+<details>
+<summary>Links to the original sections</summary>
 
-Grouped membership; no reporting line or legal ownership is asserted.
+<a id="external-investors"></a>
+- [Continue to external investors](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors#external-investors)
+<a id="source-qualifications"></a>
+- [Continue to source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors#source-qualifications)
+<a id="sources"></a>
+- [Continue to sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors#sources)
 
-![External investors](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/external-investors.png)
-
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/external-investors.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
-
-| Name | Location | Actual work |
-| --- | --- | --- |
-| Harrison Vale Partners | Chicago, Illinois | Invests growth capital in enterprise, data, and industrial software businesses. |
-| Wolf Ridge Holdings | Chicago / Midwest | Invests long-term capital in infrastructure, resources, manufacturing, and industrial technology. |
-
-## Source qualifications
-
-- **Harrison Vale Partners:** 2021 growth-financing lead; external shareholder, not Sable Harbor subsidiary.
-- **Wolf Ridge Holdings:** 2022 industrial-financing lead; external shareholder, not Sable Harbor subsidiary.
-
-## Sources
-
-- [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1)
+</details>

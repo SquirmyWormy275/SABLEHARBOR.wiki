@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/charts/people-foundry-field.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/charts/people-foundry-field.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![Foundry and Customer Delivery](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/people-foundry-field.png)
+![Foundry and Customer Delivery](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/people-foundry-field.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/people-foundry-field.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/people-foundry-field.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Joining years refer to the company. Unrecorded years remain explicit.
 
@@ -38,4 +38,4 @@ Joining years refer to the company. Unrecorded years remain explicit.
 
 - [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance)
 - [docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
-- [docs/canon/DECISION_REGISTER_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/canon/DECISION_REGISTER_v0.3.1.md)
+- [docs/canon/DECISION_REGISTER_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/canon/DECISION_REGISTER_v0.3.1.md)

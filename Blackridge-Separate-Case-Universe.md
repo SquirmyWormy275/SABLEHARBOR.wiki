@@ -4,14 +4,14 @@ Blackridge is a separate case, not a Sable Harbor subsidiary. Its 2015 mine/ente
 
 | Reader task | Open |
 |---|---|
-| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
-| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
+| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
+| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
 | Understand accounting and model scope | [Accounting policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies), [financial model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) |
-| Query the small committed starting database | [m00 SQLite](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
+| Query the small committed starting database | [m00 SQLite](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
 | Build the larger 2015 data population | [Blackridge build instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Enterprise-Data-Foundation-V0.1.0) |
 | Understand dated evidence access | [Snapshot guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide) |
 
-Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
+Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
 
 The workbook is a generated interface and the case database is its own structured source. A workbook row or preview is not an independently obtained mine record. Keep profile, seed, period and dataset version with any analysis. This page introduces no new distribution release and no new financial assumptions.
 
@@ -50,7 +50,7 @@ Related reading describes useful connections, not additional reporting lines.
 
 ### Source: Blackridge Financial Model Guide
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 

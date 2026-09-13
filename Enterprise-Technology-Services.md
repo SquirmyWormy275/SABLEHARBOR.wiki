@@ -1,6 +1,6 @@
 # Enterprise Technology Services
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/80dddec478b84b19e5664b86cb6b7e8998d330b6/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/5087a1180aa70db780625a9a2a7f9ef3299609c6/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -37,7 +37,7 @@ Technology Services provides the shared foundations on which businesses build an
 
 ### Source: SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -115,16 +115,16 @@ The right way should be the easy way. If technology governance creates persisten
 ## Read and use the records
 
 - [Technology doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
-- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
+- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
 - [Service register and requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
 - [Runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
 - [Architecture and procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/80dddec478b84b19e5664b86cb6b7e8998d330b6/docs/organization/assets/current/corporate-technology-capabilities.png)
+[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/5087a1180aa70db780625a9a2a7f9ef3299609c6/docs/organization/assets/current/corporate-technology-capabilities.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 

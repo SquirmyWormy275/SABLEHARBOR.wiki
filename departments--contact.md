@@ -1,25 +1,54 @@
 # Contact
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.<br>
 **Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
 
 Contact obtains records, interviews, field observations and external research in response to intelligence requirements. It chooses lawful collection methods and records provenance; Judgment Officers retain ownership of the resulting investigations.
 
+
+<details>
+<summary>On this page</summary>
+
+- [In-depth reading](#in-depth-reading)
+- [Source: CONTACT — COLLECTION DOCTRINE](#source-contact--collection-doctrine)
+- [Read and use the records](#read-and-use-the-records)
+- [Organization and identity](#organization-and-identity)
+- [Boundaries and unresolved detail](#boundaries-and-unresolved-detail)
+
+</details>
+
+## In-depth reading
+
+### Source: CONTACT — COLLECTION DOCTRINE
+
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--CONTACT) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/j2/CONTACT.md)
+
+Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+
+**Document ID:** `SH-J2-CONTACT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
+**Owner:** Contact | **Related:** collection management, Judgment Watch, JAG | **Cross-reference:** `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT.md`
+
+Contact is a collection apparatus, not a think tank and not self-directing. Orientation sets broad priority questions; Judgment Officers own problem-specific requirements/RFIs; HQ arbitrates scarce capacity; Contact selects lawful methods, sources, timing, and provenance and hands evidence onward without converting retrieval into institutional judgment.
+
+Six disciplines are controlled: **systems collection** (queries, extracts, logs, operational/finance/Foundry sources); **human collection** (structured elicitation and time-bounded directed asks); **JAG collection** (field artifacts, observation, interviews, context); **external collection** (requirement-driven lawful OSINT, regulatory, market, commercial, expert sources); **exploitation** (incidents, bids, maintenance, interventions, capital decisions, outages, and failures while memory/artifacts are fresh); and **directed observation/evidence creation** (controlled tests, new measurement, structured observation/data capture/interview programs).
+
+Collection management tracks active requirements, methods, clocks, gaps, status, and evidentiary handoff. Flash/Current/Active/Standing labels remain PROVISIONAL. Success means gaps closed, relevance, provenance, timeliness, and discriminating value—not report volume. Universal surveillance, fishing expeditions, and raw-event hoarding violate doctrine.
+
 ## Read and use the records
 
-- [Contact doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/CONTACT.md) — Collection scope and boundaries.
-- [Collection management](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/CONTACT_COLLECTION_MANAGEMENT.md) — Requirements, capacity allocation, methods and evidentiary handoff.
-- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
-- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/j2/J2_ESTABLISHMENT.md) — 78 authorized Contact billets.
-- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
+- [Contact doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--CONTACT) — Collection scope and boundaries.
+- [Collection management](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--CONTACT_COLLECTION_MANAGEMENT) — Requirements, capacity allocation, methods and evidentiary handoff.
+- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
+- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--j2--J2_ESTABLISHMENT) — 78 authorized Contact billets.
+- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--canon--J2_LEADERSHIP_APPOINTMENTS_2026-09-10) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/charts/corporate-contact-disciplines.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--charts--corporate-contact-disciplines) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/assets/current/corporate-contact-disciplines.png)
+[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/659a56747fe76522d18645ff115888c13fa8d2b0/docs/organization/assets/current/corporate-contact-disciplines.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 

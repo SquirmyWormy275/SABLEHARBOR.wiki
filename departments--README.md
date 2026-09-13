@@ -30,6 +30,6 @@ Pages below describe institutions, offices, capabilities and systems as identifi
 - [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--jag)
 - [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--alexandria)
 
-[Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Current organization charts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/organization/README.md) · [ESS and independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Current organization charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--organization--README) · [ESS and independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--governance--ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
 
 [History and cross-cutting subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--README) · [Continuity responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/subjects--Continuity)

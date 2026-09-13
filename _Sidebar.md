@@ -6,6 +6,7 @@
 - [Department directory](departments--README)
 - [History and subjects](subjects--README)
 - [Document library](Library)
+- [Full-text reading room](Reading)
 
 ## Businesses
 

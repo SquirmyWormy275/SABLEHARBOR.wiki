@@ -16,4 +16,4 @@ These pages extend the existing business and department directories. They are re
 
 The [business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) covers all seven current business pages; the [department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) covers the 23 existing institution/function/capability pages. Subject groupings do not change either organizational count. No separate business is created for a host, historical prototype, personal activity, substrate, or provider.
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library) · [Source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/2363838ad49eca35e614f18db4719f19a8cfbd70/docs/reader/SOURCES_AND_FORMATS.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library) · [Source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/records--docs--reader--SOURCES_AND_FORMATS)

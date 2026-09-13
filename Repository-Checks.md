@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/5087a1180aa70db780625a9a2a7f9ef3299609c6/tools/ci/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/19e92a08438dbc3e03dc18862750bf38577a602a/tools/ci/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -6,7 +6,7 @@
 
 From a clean checkout, run `make bootstrap`, then `make ci`. Bootstrap uses the committed
 lockfile and includes the PDF and Markdown libraries imported by repository tests.
-It does not install browsers. The finance guide's database steps remain optional for
+The root pytest configuration adds the repository root to Python’s import path, so both `uv run pytest` (used by `make ci`) and `uv run python -m pytest` collect the tools-based tests correctly. It does not install browsers. The finance guide's database steps remain optional for
 SQLite tests; PostgreSQL integration tests require their documented test database.
 
 Finance CI runs the complete collected root test suite in three isolated checkouts.

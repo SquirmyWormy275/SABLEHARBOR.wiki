@@ -1,8 +1,8 @@
 # Willow
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/README.md) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/README.md) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/README.md)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/assets/brand/logos/willow__reverse-horizontal.png" alt="Approved Willow logo" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/assets/brand/logos/willow__reverse-horizontal.png" alt="Approved Willow logo" width="360">
 
 Willow builds and tests industrial prototypes, sensors, software and experimental processes at the Pittsburgh-area Fort. Its outputs include experiments, failed-test records, prototypes and qualified transfers to operating owners.
 
@@ -10,44 +10,44 @@ Willow builds and tests industrial prototypes, sensors, software and experimenta
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/WILLOW.md) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/WILLOW.md) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
 
 Willow is an internal parent-book program and cost center, not a subsidiary or a product-sales business. Klein is its historical Pittsburgh lineage. The Fort’s three sheds and outdoor Museum have distinct functions.
 
 ## Organization and people
 
-[![Willow existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/willow-fort.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/willow-fort.md)
+[![Willow existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/willow-fort.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/willow-fort.md)
 
-Open the chart to read its relationship key and any additional pages. Grouped functions are not automatically reporting lines, separate companies or additional employees.
+[Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/willow-fort.md). Grouped functions are not automatically reporting lines, separate companies or additional employees.
 
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/people-willow-team.md) — the current chart preserves unknown joining years rather than inventing them.
+[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/people-willow-team.md) — the current chart preserves unknown joining years rather than inventing them.
 
 ## Operating, legal and control records
 
 | Open | What you will find |
 |---|---|
-| [Accepted Willow/Klein record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md) | Read the laboratory’s remit, history, authority and physical concept. |
-| [Corporate history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/WILLOW_KLEIN_CORPORATE_RECORD.md) | Trace the historical program without treating it as a separate current company. |
-| [Research finance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/finance/WILLOW_KLEIN_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md) | Distinguish research expense, reusable equipment and internal transfer accounting. |
+| [Accepted Willow/Klein record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md) | Read the laboratory’s remit, history, authority and physical concept. |
+| [Corporate history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/WILLOW_KLEIN_CORPORATE_RECORD.md) | Trace the historical program without treating it as a separate current company. |
+| [Research finance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/finance/WILLOW_KLEIN_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md) | Distinguish research expense, reusable equipment and internal transfer accounting. |
 
 ## Finance and accounting practice
 
 Follow an experiment from authorization through materials and equipment to a continue/change/kill/transfer decision. Compare reusable-asset depreciation and transfers with project costs. An internal transfer within SHI creates no external profit.
 
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/releases/BUSINESS_FINANCE_RELEASES.md) and download its indexed ZIP.
+1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/releases/BUSINESS_FINANCE_RELEASES.md) and download its indexed ZIP.
 2. Open `units/willow/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts provide the same scoped evidence; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/audit/UNIT_EXPORT_SPECIFICATION.md) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/audit/UNIT_EXPORT_SPECIFICATION.md) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
 
-The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/enterprise/business/README.md) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
+The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/business/README.md) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
 
 ## Places and plans
 
 | Open | What you will find |
 |---|---|
-| [Fort and Bedford programs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/facilities/RESEARCH_CAMPUSES.md) | Read the Fort’s building purposes, visitor/service separation and explicit planning assumptions. |
-| [Fort master plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
+| [Fort and Bedford programs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/facilities/RESEARCH_CAMPUSES.md) | Read the Fort’s building purposes, visitor/service separation and explicit planning assumptions. |
+| [Fort master plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/maps/facilities/ARTIFACT_INDEX.md) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/maps/facilities/ARTIFACT_INDEX.md) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 ## Limits to keep visible
 

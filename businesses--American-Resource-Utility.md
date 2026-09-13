@@ -1,8 +1,8 @@
 # American Resource Utility / BS&T
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/README.md) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/README.md) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/README.md)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
 
 American Resource Utility provides railway, terminal, trucking and warehouse services for industrial customers. Blood, Sweat & Tears Railway Company is its separately incorporated railway subsidiary. Taylor, Wamsutter and Rawlins records describe different parts of the operating network.
 
@@ -10,48 +10,48 @@ American Resource Utility provides railway, terminal, trucking and warehouse ser
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
 
 The legal chain is Sable Harbor → Sable Harbor Industrial Holdings → ARU → BS&T. Nonrail services are operating businesses within ARU, not additional subsidiaries. The accepted network has 40 unique route miles; route miles and track miles are different measures.
 
 ## Organization and people
 
-[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/aru-services.md)
+[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/aru-services.md)
 
-Open the chart to read its relationship key and any additional pages. Grouped functions are not automatically reporting lines, separate companies or additional employees.
+[Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/aru-services.md). Grouped functions are not automatically reporting lines, separate companies or additional employees.
 
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/people-aru-leadership.md) — the current chart preserves unknown joining years rather than inventing them.
+[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/people-aru-leadership.md) — the current chart preserves unknown joining years rather than inventing them.
 
 ## Operating, legal and control records
 
 | Open | What you will find |
 |---|---|
-| [Industrial reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/CASE_GUIDE.md) | Choose transaction diligence, accounting, operating analysis or capital planning. |
-| [Legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/corporate/LEGAL_STRUCTURE_AND_FORMATION.md) | Read the legal entities and formation/acquisition history. |
-| [Purchase agreement record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/transaction/04_ARU_APPROVAL_AND_PURCHASE_AGREEMENT.md) | Inspect the approval and transaction terms. |
-| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
-| [Operating and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/operations/OPERATING_AND_SERVICE_PLAN.md) | Read the rail and nonrail service model and capacity boundaries. |
-| [Labor and safety](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/operations/LABOR_SAFETY_AND_CONTROLS.md) | Follow qualifications, workforce and operating controls. |
-| [Capital review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/industrial/planning/docs/CAPITAL_INVESTMENT_REVIEW.md) | Compare logistics choices on consistent demand and investment scope. |
+| [Industrial reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/CASE_GUIDE.md) | Choose transaction diligence, accounting, operating analysis or capital planning. |
+| [Legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/corporate/LEGAL_STRUCTURE_AND_FORMATION.md) | Read the legal entities and formation/acquisition history. |
+| [Purchase agreement record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/transaction/04_ARU_APPROVAL_AND_PURCHASE_AGREEMENT.md) | Inspect the approval and transaction terms. |
+| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
+| [Operating and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/operations/OPERATING_AND_SERVICE_PLAN.md) | Read the rail and nonrail service model and capacity boundaries. |
+| [Labor and safety](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/operations/LABOR_SAFETY_AND_CONTROLS.md) | Follow qualifications, workforce and operating controls. |
+| [Capital review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/industrial/planning/docs/CAPITAL_INVESTMENT_REVIEW.md) | Compare logistics choices on consistent demand and investment scope. |
 
 ## Finance and accounting practice
 
 Reconcile service volumes and allocated service manifests to revenue and capacity, then examine procurement, payroll, fixed assets and debt. Separate the acquisition enterprise value, stock price, refinancing and parent funding. Monthly reconstructed allocations are not individually observed waybills.
 
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/releases/BUSINESS_FINANCE_RELEASES.md) and download its indexed ZIP.
+1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/releases/BUSINESS_FINANCE_RELEASES.md) and download its indexed ZIP.
 2. Open `units/american-resource-utility/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts provide the same scoped evidence; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/audit/UNIT_EXPORT_SPECIFICATION.md) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/audit/UNIT_EXPORT_SPECIFICATION.md) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
 
-The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/enterprise/business/README.md) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
+The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/business/README.md) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
 
 ## Places and plans
 
 | Open | What you will find |
 |---|---|
-| [Network organization](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/bst-network.md) | Open the railway/facility grouping and both existing chart pages. |
-| [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/facilities/INDUSTRIAL_FACILITIES.md) | Find Taylor, Rawlins and Wamsutter plan scope and structure limitations. |
+| [Network organization](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/bst-network.md) | Open the railway/facility grouping and both existing chart pages. |
+| [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/facilities/INDUSTRIAL_FACILITIES.md) | Find Taylor, Rawlins and Wamsutter plan scope and structure limitations. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/maps/facilities/ARTIFACT_INDEX.md) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/maps/facilities/ARTIFACT_INDEX.md) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 ## Limits to keep visible
 

@@ -1,6 +1,6 @@
 # Risk & Compliance
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
@@ -9,20 +9,20 @@ Risk & Compliance maintains enterprise risk visibility, coordinates policy and c
 
 ## Read and use the records
 
-- [Assessment and framework delta workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/enterprise/ccf/assurance/README.md) — Build local Excel/HTML workpapers, evidence requests and a scoped comparison; distinguish fictional demonstrations from the unresolved reference assessment.
-- [Reference source inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/enterprise/ccf/assurance/reference_data/README.md) — Inspect source fingerprints and the SOC, HIPAA and C5 review boundaries.
-- [ESS independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md) — Separates management challenge from independent audit.
-- [CCF foundation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/controls/COMMON_CONTROLS_FRAMEWORK_FOUNDATION_v0.1.md) — Read the framework’s scope and foundation.
-- [Common control catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/controls/COMMON_CONTROL_CATALOG_v0.1.md) — Browse control statements.
-- [Control preparation and examples](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/enterprise/ccf/README.md) — Query normalized records and run bounded finance, identity and recovery examples.
-- [Enterprise objectives and risk universe](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/CCF_ENTERPRISE_OBJECTIVES_AND_RISK_UNIVERSE_v0.1.md) — Trace objectives and enterprise risk coverage.
-- [Assumption of risk](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/ASSUMPTION_OF_RISK_DOCTRINE.md) — Read escalation and risk-acceptance doctrine.
+- [Assessment and framework delta workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/ccf/assurance/README.md) — Build local Excel/HTML workpapers, evidence requests and a scoped comparison; distinguish fictional demonstrations from the unresolved reference assessment.
+- [Reference source inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/ccf/assurance/reference_data/README.md) — Inspect source fingerprints and the SOC, HIPAA and C5 review boundaries.
+- [ESS independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md) — Separates management challenge from independent audit.
+- [CCF foundation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/controls/COMMON_CONTROLS_FRAMEWORK_FOUNDATION_v0.1.md) — Read the framework’s scope and foundation.
+- [Common control catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/controls/COMMON_CONTROL_CATALOG_v0.1.md) — Browse control statements.
+- [Control preparation and examples](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/enterprise/ccf/README.md) — Query normalized records and run bounded finance, identity and recovery examples.
+- [Enterprise objectives and risk universe](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/CCF_ENTERPRISE_OBJECTIVES_AND_RISK_UNIVERSE_v0.1.md) — Trace objectives and enterprise risk coverage.
+- [Assumption of risk](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/ASSUMPTION_OF_RISK_DOCTRINE.md) — Read escalation and risk-acceptance doctrine.
 
 ## Organization and identity
 
-[Current chart and all of its pages](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/corporate-enterprise-support.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/corporate-enterprise-support.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Risk & Compliance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Risk & Compliance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-enterprise-support.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 
@@ -30,4 +30,4 @@ The shared chart retains its original scope; it is not a new reporting chart for
 
 The CCF preparation is not a fully implemented framework or an operating-effectiveness opinion. Applicability and unresolved control fields retain their recorded status.
 
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)

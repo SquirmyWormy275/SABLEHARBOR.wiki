@@ -1,6 +1,6 @@
 # Document library
 
-[Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Use cases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/reader/USE_CASES.md) · [Source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/reader/SOURCES_AND_FORMATS.md)
+[Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Use cases](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/reader/USE_CASES.md) · [Source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/reader/SOURCES_AND_FORMATS.md)
 
 Use the subject pages for a guided introduction. Use this complete file inventory to reach the underlying Markdown records, PDFs and Excel workbooks without parsing source data. Current and historical files remain visible; read each document's status and successor references.
 
@@ -20,7 +20,7 @@ Use the subject pages for a guided introduction. Use this complete file inventor
 
 The inventory contains 742 Markdown files, 337 PDFs and 4 Excel workbooks. The existing publication manifest verifies 131 Markdown/PDF pairs.
 
-Every inventoried file has a path, title, format, collection, size and SHA-256 in `reader_file` within the [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/internal/institutional_catalog.sqlite3). `reader_publication_pair` records verified source/PDF links; `reader_search` supports text search. `reader_evidence_link` separately connects validated evidence packets to their native accounting IDs and MD/PDF/XLSX files without declaring publication approval. These are discovery tables. Native accounting and operating databases retain their transaction records.
+Every inventoried file has a path, title, format, collection, size and SHA-256 in `reader_file` within the [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/internal/institutional_catalog.sqlite3). `reader_publication_pair` records verified source/PDF links; `reader_search` supports text search. `reader_evidence_link` separately connects validated evidence packets to their native accounting IDs and MD/PDF/XLSX files without declaring publication approval. These are discovery tables. Native accounting and operating databases retain their transaction records.
 `reader_evidence_package` preserves accounting/legal package registers and review states; `reader_counterpart_audit` records applicable dated counterpart evidence.
 
 The [format-review queue](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/library--format-review) lists every unpaired non-navigation Markdown record for reconciliation. Unpaired documents have not been certified against the new three-form requirement. Release-only records are reached through release guides; their archive contents are not silently counted as files in this checkout. Code, raw data, imagery and packaged binaries are reached through their domain guides and manifests. Generated library pages are excluded from their own inventory.

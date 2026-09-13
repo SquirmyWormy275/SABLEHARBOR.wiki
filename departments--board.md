@@ -1,6 +1,6 @@
 # Board and committees
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Last substantive review:** September 11, 2026. This page is secondary navigation; the linked source records control.
@@ -9,18 +9,18 @@ The Board oversees management, appoints senior leadership and approves reserved 
 
 ## Read and use the records
 
-- [Current Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md) — Read the current membership and governance rules before older financing proposals.
-- [Five committee charters](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/committees/README.md) — Find each committee’s remit and authority.
-- [Board minutes and written consents](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/board-records/README.md) — Read the dated financing, committee and institutional ratification records.
-- [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/BOARD_EVOLUTION_2016_2026.md) — Follow changes between 2016 and 2026.
-- [Board publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
-- [Board and committee register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
+- [Current Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md) — Read the current membership and governance rules before older financing proposals.
+- [Five committee charters](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/committees/README.md) — Find each committee’s remit and authority.
+- [Board minutes and written consents](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/board-records/README.md) — Read the dated financing, committee and institutional ratification records.
+- [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/BOARD_EVOLUTION_2016_2026.md) — Follow changes between 2016 and 2026.
+- [Board publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
+- [Board and committee register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
 
 ## Organization and identity
 
-[Current chart and all of its pages](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/charts/corporate-board-committees.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/charts/corporate-board-committees.md) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f7c9da881176da19901fe5ec6e776f0fd8719a39/docs/organization/assets/current/corporate-board-committees.png)
+[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/205f0626ac8c1902d8b3da13c53c3885ecb95b81/docs/organization/assets/current/corporate-board-committees.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 
@@ -28,4 +28,4 @@ The shared chart retains its original scope; it is not a new reporting chart for
 
 Internal Audit reports functionally to the Audit & Compliance Committee. Board membership and employee status are different populations.
 
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/departments--README) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/businesses--README) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)

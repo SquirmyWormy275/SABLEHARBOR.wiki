@@ -48,4 +48,4 @@ The [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 
 Read Markdown in the browser. Open PDFs for formatted publications and download spreadsheets for calculations. Complete exercise packages live in the indexed [release guides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools).
 
-Readers who want to build or query the archive can follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/db1c3b8d76d9c169c703d7af643d8dcc44ad4519/CONTRIBUTING.md). Source control, package manifests and reproducible checks support the reading experience; they are not prerequisites for exploring the company.
+Readers who want to build or query the archive can follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/321354190005c17bd91fa15ce15bb1c57be56f88/CONTRIBUTING.md). Source control, package manifests and reproducible checks support the reading experience; they are not prerequisites for exploring the company.

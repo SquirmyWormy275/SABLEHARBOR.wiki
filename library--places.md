@@ -23,6 +23,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialchronology](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialchronology)
 <a id="geospatialcloseout"></a>
 - [Continue to geospatialcloseout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialcloseout)
+<a id="geospatialcompletion"></a>
+- [Continue to geospatialcompletion](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialcompletion)
 <a id="geospatialdocs"></a>
 - [Continue to geospatialdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialdocs)
 <a id="geospatialfacilities"></a>

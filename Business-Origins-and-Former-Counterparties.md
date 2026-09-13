@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/charts/external-counterparties.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/charts/external-counterparties.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -10,9 +10,9 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![Business origins and former counterparties](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/external-counterparties.png)
+![Business origins and former counterparties](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/external-counterparties.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/external-counterparties.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/external-counterparties.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ Historical/reference view. Inclusion does not establish a current subsidiary or 
 
 ## Sources
 
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/source/entities.json)
+- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/source/entities.json)
 - [docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout)
 - [docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
 - [industrial/corporate/LEGAL_STRUCTURE_AND_FORMATION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record)

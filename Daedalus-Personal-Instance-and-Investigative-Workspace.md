@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/j2/alexandria/DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/j2/alexandria/DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -7,7 +7,7 @@
 **Document ID:** `SH-J2-DAEDALUS-PERSONAL-001` | **Version:** 1.0.1 | **Effective:** September 2, 2026 | **Revised:** September 6, 2026 | **State:** LOCKED ARCHITECTURAL DIRECTION
 **Owner:** J2 Headquarters / Daedalus doctrine | **Related:** AI authorship, access/disclosure, search, visualization | **Cross-reference:** `DAEDALUS_OPERATING_DOCTRINE.md`; `INFORMATION_ACCESS_AND_DISCLOSURE.md`; `VISUALIZATION_AND_BRANCHING_HISTORY.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) replaces tentative spatial/AR wording with Alexandria's planned future AR and VR direction. It does not alter Daedalus's authority, access, or personal-memory boundaries or rewrite earlier approvals.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) replaces tentative spatial/AR wording with Alexandria's planned future AR and VR direction. It does not alter Daedalus's authority, access, or personal-memory boundaries or rewrite earlier approvals.
 
 Each user receives credentials, an individual Daedalus instance/context, and persistent segregated memory. Years of lawful use should create an exceptionally refined assistant for that person without cross-pollinating conversations, working sets, copied material, private synthesis, or user-specific memory.
 

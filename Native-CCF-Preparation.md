@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/ccf/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/ccf/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
 # Native CCF preparation
 
-This package normalizes the accepted CCF and local designs into a versioned, queryable preparation register, then executes public synthetic finance, identity and recovery examples. It implements the first preparatory tranche from the [September 11 audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/internal/development/CCF_PREBUILD_REPOSITORY_AUDIT_2026-09-11.md). It is not a complete implemented CCF or an operating-effectiveness conclusion.
+This package normalizes the accepted CCF and local designs into a versioned, queryable preparation register, then executes public synthetic finance, identity and recovery examples. It implements the first preparatory tranche from the [September 11 audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/internal/development/CCF_PREBUILD_REPOSITORY_AUDIT_2026-09-11.md). It is not a complete implemented CCF or an operating-effectiveness conclusion.
 
 <details>
 <summary>On this page</summary>

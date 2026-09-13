@@ -2,7 +2,7 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
 
 American Resource Utility provides railway, terminal, trucking and warehouse services for industrial customers. Blood, Sweat & Tears Railway Company is its separately incorporated railway subsidiary. Taylor, Wamsutter and Rawlins records describe different parts of the operating network.
 
@@ -38,7 +38,7 @@ Follow freight through railway, truck, terminal and warehouse services, then rec
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
 
 The legal chain is Sable Harbor → Sable Harbor Industrial Holdings → ARU → BS&T. Nonrail services are operating businesses within ARU, not additional subsidiaries. The accepted network has 40 unique route miles; route miles and track miles are different measures.
 
@@ -47,7 +47,7 @@ The legal chain is Sable Harbor → Sable Harbor Industrial Holdings → ARU →
 
 ### Source: American Resource Utility / BS&T — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -87,7 +87,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -97,14 +97,14 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/source/entities.json)
-- [OPERATING_SCENARIOS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/docs/OPERATING_SCENARIOS.md)
+- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/source/entities.json)
+- [OPERATING_SCENARIOS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/docs/OPERATING_SCENARIOS.md)
 - [CAPITAL_INVESTMENT_REVIEW.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review)
 
 ## Organization and people
 
-[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services)
+[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services)
 
 [Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services). Grouped functions are not automatically reporting lines, separate companies or additional employees.
 
@@ -117,7 +117,7 @@ Numerical successor assumptions remain publicly synthetic and separately version
 | [Industrial reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Choose transaction diligence, accounting, operating analysis or capital planning. |
 | [Legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record) | Read the legal entities and formation/acquisition history. |
 | [Purchase agreement record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Investment-Approval-and-Stock-Purchase-Agreement-Summary) | Inspect the approval and transaction terms. |
-| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
+| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
 | [Operating and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Operating-Material-and-Service-Plan) | Read the rail and nonrail service model and capacity boundaries. |
 | [Labor and safety](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Labor-Safety-and-Controlled-Operating-Authority) | Follow qualifications, workforce and operating controls. |
 | [Capital review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review) | Compare logistics choices on consistent demand and investment scope. |
@@ -139,7 +139,7 @@ The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 | [Network organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bs-and-T-Railway-and-Facilities) | Open the railway/facility grouping and both existing chart pages. |
 | [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Facility-Planning-Source) | Find Taylor, Rawlins and Wamsutter plan scope and structure limitations. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 ## What remains unknown
 

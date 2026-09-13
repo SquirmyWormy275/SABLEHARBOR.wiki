@@ -1,6 +1,6 @@
 # Explore Sable Harbor
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
 
 **Reviewed:** September 12, 2026 · **Status:** repository reading layer; linked source records control.
 
@@ -39,7 +39,7 @@ The [three practical exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/w
 | Prepare a SOC-oriented evidence request or framework comparison | [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) | Local Excel/HTML workpapers, source inventory and unresolved review tasks; these are preparation records, not an assurance opinion. |
 | Review a purchase or an operating investment | [Industrial case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Transaction instruments, operating constraints and the selected scenario's financial schedules. |
 | Understand who decides and who reviews | [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) | Existing organization charts, authority documents and dated Board records. |
-| Visit or inspect the campus concept | [Selected V08 visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview; [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for individual site, building and floor plans. |
+| Visit or inspect the campus concept | [Selected V08 visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview; [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for individual site, building and floor plans. |
 
 For additional exercises and expected deliverables, use the [full use-case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe). For files by subject or format, use the [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library).
 
@@ -55,7 +55,7 @@ For additional exercises and expected deliverables, use the [full use-case guide
 | [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) | Rail, truck, terminal, and warehouse services for industrial customers. |
 | [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory) | Investigates business problems, builds client intelligence teams, and improves operations. |
 
-[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
+[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
 
 These are business-line relationships. Use the [legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership) when studying legal entities and consolidation.
 
@@ -92,4 +92,4 @@ Markdown opens directly in GitHub. PDFs provide formatted documents. Download Ex
 
 The [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) indexes the underlying files without moving them or creating duplicate source documents. It includes history; current subject pages and each source's status explain what controls. Some figures are conditional scenarios or reconstructions, not observed history. The [source guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) explains these distinctions and the three-form document requirement.
 
-[Wiki coverage](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/reader/WIKI_COVERAGE.json) records seven business pages, 23 department/institution/capability pages and nine historical, external or cross-cutting subject pages.
+[Wiki coverage](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/reader/WIKI_COVERAGE.json) records seven business pages, 23 department/institution/capability pages and nine historical, external or cross-cutting subject pages.

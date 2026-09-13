@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -49,17 +49,17 @@ normal export. Scope permissions are never inferred dynamically by a release bui
 
 | Workstream | Guide |
 |---|---|
-| Collections and Treasury | [Credit, receipts and cash obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/credit.md) |
+| Collections and Treasury | [Credit, receipts and cash obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/credit.md) |
 | Foundry Field / Atlas | [Customers, contracts, support and ARR](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Commercial-Operations-and-Contract-Economics) |
-| Advisory | [Matter gates and client handovers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/matters.md) |
-| Advisory policy | [Tier 1 pricing and carry-status integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/advisory-policy.md) |
-| Willow / Cradle / industrial | [Research, recovery, custody and service detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/research.md) |
-| Workforce / management | [Staffing, service costs and forecast revisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/management.md) |
-| Controls | [Scheduled evidence, exceptions and independent retests](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/controls.md) |
+| Advisory | [Matter gates and client handovers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/matters.md) |
+| Advisory policy | [Tier 1 pricing and carry-status integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/advisory-policy.md) |
+| Willow / Cradle / industrial | [Research, recovery, custody and service detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/research.md) |
+| Workforce / management | [Staffing, service costs and forecast revisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/management.md) |
+| Controls | [Scheduled evidence, exceptions and independent retests](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/controls.md) |
 
-See the [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md),
-[export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md)
-and [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/releases/BUSINESS_OPERATIONS_RELEASES.md).
+See the [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md),
+[export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md)
+and [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/releases/BUSINESS_OPERATIONS_RELEASES.md).
 
 ## Tier 1 compatibility
 

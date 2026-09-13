@@ -1,7 +1,7 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/j2/publications/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/j2/publications/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
 # J2 controlled publications
 
-These PDFs are generated from canonical J2/Alexandria Markdown under Sable Harbor document standard `SH-GOV-DOC-001`. They are U.S. Letter, use approved J2 identity geometry, and must not be edited manually. The shared [`../../governance/publication_manifest.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/governance/publication_manifest.json) reconciles source and publication hashes.
+These PDFs are generated from canonical J2/Alexandria Markdown under Sable Harbor document standard `SH-GOV-DOC-001`. They are U.S. Letter, use approved J2 identity geometry, and must not be edited manually. The shared [`../../governance/publication_manifest.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/governance/publication_manifest.json) reconciles source and publication hashes.

@@ -78,12 +78,12 @@ Generated file inventory. Includes current and historical records; open the sour
 
 ## `blackridge/data/public/workbooks`
 
-- [BLACKRIDGE MASTER TRACKER v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) — XLSX
+- [BLACKRIDGE MASTER TRACKER v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) — XLSX
 
 ## `blackridge/docs`
 
-- [Blackridge Build Report v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/BLACKRIDGE_BUILD_REPORT_v0.1.0.md) — MD
-- [Blackridge Data Foundation v0.1.0 Release Notes](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/BLACKRIDGE_RELEASE_NOTES_v0.1.0.md) — MD
+- [Blackridge Build Report v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/BLACKRIDGE_BUILD_REPORT_v0.1.0.md) — MD
+- [Blackridge Data Foundation v0.1.0 Release Notes](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/BLACKRIDGE_RELEASE_NOTES_v0.1.0.md) — MD
 
 ## `blackridge/docs/accounting`
 
@@ -92,150 +92,150 @@ Generated file inventory. Includes current and historical records; open the sour
 
 ## `blackridge/docs/architecture`
 
-- [Blackridge Data Architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/architecture/BLACKRIDGE_DATA_ARCHITECTURE.md) — MD
-- [Blackridge Entity Relationship Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/architecture/BLACKRIDGE_ENTITY_RELATIONSHIP_MODEL.md) — MD
+- [Blackridge Data Architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/architecture/BLACKRIDGE_DATA_ARCHITECTURE.md) — MD
+- [Blackridge Entity Relationship Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/architecture/BLACKRIDGE_ENTITY_RELATIONSHIP_MODEL.md) — MD
 
 ## `blackridge/docs/canon`
 
-- [Blackridge Canon Implementation Specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/canon/BLACKRIDGE_CANON_IMPLEMENTATION_SPEC.md) — MD
+- [Blackridge Canon Implementation Specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/canon/BLACKRIDGE_CANON_IMPLEMENTATION_SPEC.md) — MD
 
 ## `blackridge/docs/case`
 
 - [Blackridge Case Snapshot Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide) — MD
-- [Blackridge Public/Private Data Boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/case/BLACKRIDGE_PUBLIC_PRIVATE_DATA_BOUNDARY.md) — MD
+- [Blackridge Public/Private Data Boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/case/BLACKRIDGE_PUBLIC_PRIVATE_DATA_BOUNDARY.md) — MD
 
 ## `blackridge/docs/data_dictionary`
 
-- [Blackridge Data Dictionary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/data_dictionary/BLACKRIDGE_DATA_DICTIONARY.md) — MD
+- [Blackridge Data Dictionary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/data_dictionary/BLACKRIDGE_DATA_DICTIONARY.md) — MD
 
 ## `blackridge/docs/decisions`
 
-- [Blackridge Implementation Decision Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/decisions/BLACKRIDGE_DECISION_REGISTER.md) — MD
-- [Limitations and Open Decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/decisions/BLACKRIDGE_LIMITATIONS_AND_OPEN_DECISIONS.md) — MD
+- [Blackridge Implementation Decision Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/decisions/BLACKRIDGE_DECISION_REGISTER.md) — MD
+- [Limitations and Open Decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/decisions/BLACKRIDGE_LIMITATIONS_AND_OPEN_DECISIONS.md) — MD
 
 ## `blackridge/docs/generation`
 
-- [Blackridge Generation Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/generation/BLACKRIDGE_GENERATION_GUIDE.md) — MD
+- [Blackridge Generation Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/generation/BLACKRIDGE_GENERATION_GUIDE.md) — MD
 
 ## `blackridge/docs/governance`
 
-- [PART II — BLACKRIDGE ULTIMATE SANDBOX CLOSEOUT GOVERNANCE PLAN](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/governance/BLACKRIDGE_ULTIMATE_SANDBOX_CLOSEOUT_MASTER_PLAN_v1.0.md) — MD
+- [PART II — BLACKRIDGE ULTIMATE SANDBOX CLOSEOUT GOVERNANCE PLAN](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/governance/BLACKRIDGE_ULTIMATE_SANDBOX_CLOSEOUT_MASTER_PLAN_v1.0.md) — MD
 
 ## `blackridge/docs/inventory`
 
-- [Blackridge Inventory and Costing Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/inventory/BLACKRIDGE_INVENTORY_AND_COSTING_GUIDE.md) — MD
+- [Blackridge Inventory and Costing Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/inventory/BLACKRIDGE_INVENTORY_AND_COSTING_GUIDE.md) — MD
 
 ## `blackridge/docs/maintenance`
 
-- [Blackridge Maintenance Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/maintenance/BLACKRIDGE_MAINTENANCE_MODEL.md) — MD
+- [Blackridge Maintenance Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/maintenance/BLACKRIDGE_MAINTENANCE_MODEL.md) — MD
 
 ## `blackridge/docs/operations`
 
-- [Blackridge Mine and Process Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/operations/BLACKRIDGE_MINE_AND_PROCESS_MODEL.md) — MD
+- [Blackridge Mine and Process Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/operations/BLACKRIDGE_MINE_AND_PROCESS_MODEL.md) — MD
 
 ## `blackridge/docs/repository`
 
-- [Blackridge Repository Recovery Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/repository/BLACKRIDGE_REPOSITORY_RECOVERY_AUDIT.md) — MD
-- [Blackridge Controlling Source Map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/repository/controlling_source_map.md) — MD
+- [Blackridge Repository Recovery Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/repository/BLACKRIDGE_REPOSITORY_RECOVERY_AUDIT.md) — MD
+- [Blackridge Controlling Source Map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/repository/controlling_source_map.md) — MD
 
 ## `blackridge/docs/sql`
 
-- [Blackridge SQL Query Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/sql/BLACKRIDGE_SQL_QUERY_GUIDE.md) — MD
+- [Blackridge SQL Query Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/sql/BLACKRIDGE_SQL_QUERY_GUIDE.md) — MD
 
 ## `blackridge/docs/systems`
 
-- [Blackridge Systems and Shadow-IT Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/systems/BLACKRIDGE_SYSTEMS_AND_SHADOW_IT_MODEL.md) — MD
+- [Blackridge Systems and Shadow-IT Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/systems/BLACKRIDGE_SYSTEMS_AND_SHADOW_IT_MODEL.md) — MD
 
 ## `blackridge/docs/validation`
 
-- [Blackridge Validation and Reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/validation/BLACKRIDGE_VALIDATION_AND_RECONCILIATION.md) — MD
+- [Blackridge Validation and Reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/validation/BLACKRIDGE_VALIDATION_AND_RECONCILIATION.md) — MD
 
 ## `blackridge/docs/workbook`
 
-- [Blackridge Excel Workbook Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/workbook/BLACKRIDGE_EXCEL_WORKBOOK_GUIDE.md) — MD
+- [Blackridge Excel Workbook Guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/workbook/BLACKRIDGE_EXCEL_WORKBOOK_GUIDE.md) — MD
 
 ## `blackridge/docs/workforce`
 
-- [Blackridge Workforce Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/docs/workforce/BLACKRIDGE_WORKFORCE_MODEL.md) — MD
+- [Blackridge Workforce Model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/docs/workforce/BLACKRIDGE_WORKFORCE_MODEL.md) — MD
 
 ## `blackridge/reports`
 
-- [Corruption Test Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/CORRUPTION_TEST_REPORT.md) — MD
-- [Blackridge Data Profile](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/DATA_PROFILE.md) — MD
-- [Financial Reconciliation Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/FINANCIAL_RECONCILIATION_REPORT.md) — MD
-- [Physical Conservation Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/PHYSICAL_CONSERVATION_REPORT.md) — MD
-- [PostgreSQL Compatibility Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/POSTGRESQL_COMPATIBILITY_REPORT.md) — MD
+- [Corruption Test Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/CORRUPTION_TEST_REPORT.md) — MD
+- [Blackridge Data Profile](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/DATA_PROFILE.md) — MD
+- [Financial Reconciliation Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/FINANCIAL_RECONCILIATION_REPORT.md) — MD
+- [Physical Conservation Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/PHYSICAL_CONSERVATION_REPORT.md) — MD
+- [PostgreSQL Compatibility Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/POSTGRESQL_COMPATIBILITY_REPORT.md) — MD
 - [Workbook QA Report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) — MD
 
 ## `blackridge/reports/workbook_previews`
 
-- [BLACKRIDGE WORKBOOK RENDER PREVIEWS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf) — PDF
+- [BLACKRIDGE WORKBOOK RENDER PREVIEWS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf) — PDF
 
 ## `docs/audit`
 
-- [Branch and Pull Request Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/BRANCH_AND_PR_REGISTER.md) — MD
-- [Repository completion batch — September 13, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/COMPLETION_BATCH_2026-09-13.md) — MD
-- [Repository Hygiene Backlog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/HYGIENE_BACKLOG.md) — MD
-- [Outstanding issue review — September 12, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/ISSUE_CLOSEOUT_2026-09-12.md) — MD
-- [Operating-depth evidence export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md) — MD
-- [Current business-unit evidence export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/publications/SH-AUDIT-UNIT-EXPORT-001_v1.0.0.pdf)
+- [Branch and Pull Request Register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/BRANCH_AND_PR_REGISTER.md) — MD
+- [Repository completion batch — September 13, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/COMPLETION_BATCH_2026-09-13.md) — MD
+- [Repository Hygiene Backlog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/HYGIENE_BACKLOG.md) — MD
+- [Outstanding issue review — September 12, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/ISSUE_CLOSEOUT_2026-09-12.md) — MD
+- [Operating-depth evidence export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md) — MD
+- [Current business-unit evidence export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/publications/SH-AUDIT-UNIT-EXPORT-001_v1.0.0.pdf)
 
 ## `docs/finance`
 
 - [Working accounting policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Working-Accounting-Policies) — MD
-- [Architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/ARCHITECTURE.md) — MD
-- [Assumption register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/ASSUMPTION_REGISTER.md) — MD
-- [Backlog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/BACKLOG.md) — MD
-- [Business-driven enterprise financial model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/publications/SH-FIN-BUSINESS-001_v1.0.0.pdf)
-- [Canon collision register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/CANON_COLLISION_REGISTER.md) — MD
-- [Canon–finance crosswalk](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/CANON_FINANCE_CROSSWALK.md) — MD
-- [Sable Harbor finance canon source lock](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/CANON_SOURCE_LOCK.md) — MD
-- [Chart of accounts v0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/CHART_OF_ACCOUNTS.md) — MD
+- [Architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/ARCHITECTURE.md) — MD
+- [Assumption register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/ASSUMPTION_REGISTER.md) — MD
+- [Backlog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/BACKLOG.md) — MD
+- [Business-driven enterprise financial model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/publications/SH-FIN-BUSINESS-001_v1.0.0.pdf)
+- [Canon collision register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/CANON_COLLISION_REGISTER.md) — MD
+- [Canon–finance crosswalk](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/CANON_FINANCE_CROSSWALK.md) — MD
+- [Sable Harbor finance canon source lock](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/CANON_SOURCE_LOCK.md) — MD
+- [Chart of accounts v0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/CHART_OF_ACCOUNTS.md) — MD
 - [Database and accounting architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Database-and-Accounting-Architecture) — MD
-- [Data model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/DATA_MODEL.md) — MD
+- [Data model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/DATA_MODEL.md) — MD
 - [Excel model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Excel-Model-Guide) — MD
-- [Finance execution plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/EXECUTION_PLAN.md) — MD
-- [Financial decision queue](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/FINANCIAL_DECISION_QUEUE.md) — MD
-- [Generation method](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/GENERATION_METHOD.md) — MD
-- [Generation-run and scenario architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/GENERATION_RUN_ARCHITECTURE.md) — MD
-- [Handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/HANDOFF.md) — MD
-- [Industrial finance bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/INDUSTRIAL_FINANCE_BRIDGE_v1.0.md) — MD
+- [Finance execution plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/EXECUTION_PLAN.md) — MD
+- [Financial decision queue](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/FINANCIAL_DECISION_QUEUE.md) — MD
+- [Generation method](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/GENERATION_METHOD.md) — MD
+- [Generation-run and scenario architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/GENERATION_RUN_ARCHITECTURE.md) — MD
+- [Handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/HANDOFF.md) — MD
+- [Industrial finance bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/INDUSTRIAL_FINANCE_BRIDGE_v1.0.md) — MD
 - [Known limitations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Known-Limitations) — MD
-- [Legacy operating-model reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/LEGACY_OPERATING_MODEL_RECONCILIATION.md) — MD
-- [Business operating-depth financial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md) — MD
-- [Overnight run state](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/OVERNIGHT_RUN_STATE.md) — MD
-- [Enterprise platform v0.1 acceptance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) — MD
-- [Posting rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/POSTING_RULES.md) — MD
-- [Quantitative baseline proposal](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/QUANTITATIVE_BASELINE_PROPOSAL.md) — MD
-- [Quantitative baseline reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/QUANTITATIVE_BASELINE_RECONCILIATION.md) — MD
-- [Query cookbook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/QUERY_COOKBOOK.md) — MD
+- [Legacy operating-model reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/LEGACY_OPERATING_MODEL_RECONCILIATION.md) — MD
+- [Business operating-depth financial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md) — MD
+- [Overnight run state](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/OVERNIGHT_RUN_STATE.md) — MD
+- [Enterprise platform v0.1 acceptance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) — MD
+- [Posting rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/POSTING_RULES.md) — MD
+- [Quantitative baseline proposal](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/QUANTITATIVE_BASELINE_PROPOSAL.md) — MD
+- [Quantitative baseline reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/QUANTITATIVE_BASELINE_RECONCILIATION.md) — MD
+- [Query cookbook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/QUERY_COOKBOOK.md) — MD
 - [Accounting, finance and audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) — MD
 - [Sable Harbor finance platform](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Finance-Platform) — MD
-- [Red Wash Finance-Platform Bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/RED_WASH_FINANCE_PLATFORM_BRIDGE.md) — MD
-- [Reporting method](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/REPORTING_METHOD.md) — MD
-- [Runtime Infrastructure Finance and Headcount Reconciliation — 2026-09-11](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/RUNTIME_INFRASTRUCTURE_FINANCE_RECONCILIATION_2026-09-11.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/runtime/publications/SH-RT-FINANCE-001_v1.0.0.pdf)
-- [Sable Harbor corporate fundamentals and 2026 operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/SABLE_HARBOR_CORPORATE_FUNDAMENTALS_AND_2026_OPERATING_MODEL_v0.1.md) — MD
+- [Red Wash Finance-Platform Bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/RED_WASH_FINANCE_PLATFORM_BRIDGE.md) — MD
+- [Reporting method](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/REPORTING_METHOD.md) — MD
+- [Runtime Infrastructure Finance and Headcount Reconciliation — 2026-09-11](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/RUNTIME_INFRASTRUCTURE_FINANCE_RECONCILIATION_2026-09-11.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/runtime/publications/SH-RT-FINANCE-001_v1.0.0.pdf)
+- [Sable Harbor corporate fundamentals and 2026 operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/SABLE_HARBOR_CORPORATE_FUNDAMENTALS_AND_2026_OPERATING_MODEL_v0.1.md) — MD
 - [Transaction data-room index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-Data-Room-Index) — MD
-- [Finance unit-package contract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/UNIT_PACKAGE_CONTRACT.md) — MD
-- [Validation and reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/VALIDATION_AND_RECONCILIATION.md) — MD
-- [Superseded filename](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/WILLOW_EVALON_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md) — MD
+- [Finance unit-package contract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/UNIT_PACKAGE_CONTRACT.md) — MD
+- [Validation and reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/VALIDATION_AND_RECONCILIATION.md) — MD
+- [Superseded filename](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/WILLOW_EVALON_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md) — MD
 - [Willow / Klein finance and corporate model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) — MD
-- [Worklog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/WORKLOG.md) — MD
+- [Worklog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/WORKLOG.md) — MD
 
 ## `docs/finance/evidence/SH-FIN-HUMAN-001`
 
-- [Foundry Field: invoice evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) — MD
-- [Foundry Field invoice evidence — accepted packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/SH-FIN-HUMAN-001/README.md) — MD
-- [packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) — PDF
-- [reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx) — XLSX
+- [Foundry Field: invoice evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) — MD
+- [Foundry Field invoice evidence — accepted packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/SH-FIN-HUMAN-001/README.md) — MD
+- [packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) — PDF
+- [reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx) — XLSX
 
 ## `docs/finance/evidence/SH-FIN-HUMAN-001/qa`
 
-- [Draft visual and numerical review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/SH-FIN-HUMAN-001/qa/REVIEW.md) — MD
+- [Draft visual and numerical review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/SH-FIN-HUMAN-001/qa/REVIEW.md) — MD
 
 ## `docs/finance/evidence/close`
 
-- [Close, allowance and legal-book reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/close/README.md) — MD
+- [Close, allowance and legal-book reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/close/README.md) — MD
 
 ## `docs/finance/evidence/coverage`
 
@@ -243,60 +243,60 @@ Generated file inventory. Includes current and historical records; open the sour
 
 ## `docs/finance/evidence/customer`
 
-- [Billing, collections and deferred revenue](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/customer/README.md) — MD
+- [Billing, collections and deferred revenue](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/customer/README.md) — MD
 
 ## `docs/finance/evidence/supporting-schedules`
 
-- [Workforce, inventory, fixed assets and debt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/supporting-schedules/README.md) — MD
+- [Workforce, inventory, fixed assets and debt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/supporting-schedules/README.md) — MD
 
 ## `docs/finance/evidence/tax-transaction`
 
-- [Transaction cash and conditional tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/tax-transaction/README.md) — MD
-- [Current industrial transaction and tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) — MD
+- [Transaction cash and conditional tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/tax-transaction/README.md) — MD
+- [Current industrial transaction and tax support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) — MD
 
 ## `docs/finance/evidence/treasury`
 
-- [Procurement, payables and Treasury](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/evidence/treasury/README.md) — MD
+- [Procurement, payables and Treasury](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/evidence/treasury/README.md) — MD
 
 ## `docs/finance/publications`
 
-- [Current business-unit evidence export contract — SH-AUDIT-UNIT-EXPORT-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/publications/SH-AUDIT-UNIT-EXPORT-001_v1.0.0.pdf) — PDF
-- [Business-driven enterprise financial model — SH-FIN-BUSINESS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/finance/publications/SH-FIN-BUSINESS-001_v1.0.0.pdf) — PDF
+- [Current business-unit evidence export contract — SH-AUDIT-UNIT-EXPORT-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/publications/SH-AUDIT-UNIT-EXPORT-001_v1.0.0.pdf) — PDF
+- [Business-driven enterprise financial model — SH-FIN-BUSINESS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/finance/publications/SH-FIN-BUSINESS-001_v1.0.0.pdf) — PDF
 
 ## `docs/legal`
 
-- [SABLE HARBOR ADVISORY — OPERATING NAME AND EXTERNAL CLEARANCE STATUS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/ADVISORY_NAME_AND_EXTERNAL_CLEARANCE_STATUS_2026-09-09.md) — MD
-- [MOCK DEED — SABLE HARBOR NORTHERN NEVADA DATA CENTER](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/MOCK_DEED_NORTHERN_NEVADA_DATA_CENTER_2026-09-04.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/runtime/publications/SH-RT-DEED-001_v1.0.0.pdf)
-- [Preliminary Name and Mark Screen](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/PRELIMINARY_NAME_AND_MARK_SCREEN.md) — MD
+- [SABLE HARBOR ADVISORY — OPERATING NAME AND EXTERNAL CLEARANCE STATUS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/ADVISORY_NAME_AND_EXTERNAL_CLEARANCE_STATUS_2026-09-09.md) — MD
+- [MOCK DEED — SABLE HARBOR NORTHERN NEVADA DATA CENTER](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/MOCK_DEED_NORTHERN_NEVADA_DATA_CENTER_2026-09-04.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/runtime/publications/SH-RT-DEED-001_v1.0.0.pdf)
+- [Preliminary Name and Mark Screen](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/PRELIMINARY_NAME_AND_MARK_SCREEN.md) — MD
 
 ## `docs/legal/evidence/assets-rights`
 
-- [Acquisitions, assets, hosts and tenure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/README.md) — MD
-- [ARU share purchase, closing and tax bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-ARU-001.md) — MD
-- [Cradle host rights and material title](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-HOST-001.md) — MD
-- [Northern Nevada planning deed and cost boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-NV-001.md) — MD
-- [Red Wash purchase and closing-rights schedule](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-RW-001.md) — MD
-- [Campus and operating-site tenure review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/assets-rights/SH-LEGAL-READ-TENURE-001.md) — MD
+- [Acquisitions, assets, hosts and tenure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/README.md) — MD
+- [ARU share purchase, closing and tax bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/SH-LEGAL-READ-ARU-001.md) — MD
+- [Cradle host rights and material title](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/SH-LEGAL-READ-HOST-001.md) — MD
+- [Northern Nevada planning deed and cost boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/SH-LEGAL-READ-NV-001.md) — MD
+- [Red Wash purchase and closing-rights schedule](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/SH-LEGAL-READ-RW-001.md) — MD
+- [Campus and operating-site tenure review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/assets-rights/SH-LEGAL-READ-TENURE-001.md) — MD
 
 ## `docs/legal/evidence/commercial`
 
-- [Commercial contracts and service obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/README.md) — MD
-- [Advisory engagement and outcome terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-ADV-001.md) — MD
-- [Atlas licensing and amendment evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-ATL-001.md) — MD
-- [Colocation orders and SLA review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-COLO-001.md) — MD
-- [Taylor–Red Wash service terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) — MD
+- [Commercial contracts and service obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/commercial/README.md) — MD
+- [Advisory engagement and outcome terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/commercial/SH-LEGAL-READ-ADV-001.md) — MD
+- [Atlas licensing and amendment evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/commercial/SH-LEGAL-READ-ATL-001.md) — MD
+- [Colocation orders and SLA review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/commercial/SH-LEGAL-READ-COLO-001.md) — MD
+- [Taylor–Red Wash service terms](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) — MD
 
 ## `docs/legal/evidence/corporate`
 
-- [Corporate, capital and workforce records](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/README.md) — MD
-- [Financing approvals and capital boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-CAPITAL-001.md) — MD
-- [Advisory carry and workforce instrument boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-CARRY-001.md) — MD
-- [Legal entities and separate books](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-ENTITY-001.md) — MD
-- [ARU transition and retention obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/corporate/SH-LEGAL-READ-HR-001.md) — MD
+- [Corporate, capital and workforce records](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/corporate/README.md) — MD
+- [Financing approvals and capital boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/corporate/SH-LEGAL-READ-CAPITAL-001.md) — MD
+- [Advisory carry and workforce instrument boundaries](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/corporate/SH-LEGAL-READ-CARRY-001.md) — MD
+- [Legal entities and separate books](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/corporate/SH-LEGAL-READ-ENTITY-001.md) — MD
+- [ARU transition and retention obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/corporate/SH-LEGAL-READ-HR-001.md) — MD
 
 ## `docs/legal/evidence/proposals`
 
-- [Legal and billing fields awaiting evidence or review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/legal/evidence/proposals/README.md) — MD
+- [Legal and billing fields awaiting evidence or review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/legal/evidence/proposals/README.md) — MD
 
 ## `enterprise/business`
 
@@ -308,131 +308,131 @@ Generated file inventory. Includes current and historical records; open the sour
 
 ## `enterprise/operations/docs`
 
-- [Tier 1 Advisory policy integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/advisory-policy.md) — MD
+- [Tier 1 Advisory policy integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/advisory-policy.md) — MD
 - [Commercial operations and contract economics](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Commercial-Operations-and-Contract-Economics) — MD
-- [Synthetic control execution and evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/controls.md) — MD
-- [Credit and Treasury operating histories](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/credit.md) — MD
-- [Workforce and management development](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/management.md) — MD
-- [Advisory matter operating histories](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/matters.md) — MD
-- [Research, captured material and industrial operating detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/docs/research.md) — MD
+- [Synthetic control execution and evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/controls.md) — MD
+- [Credit and Treasury operating histories](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/credit.md) — MD
+- [Workforce and management development](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/management.md) — MD
+- [Advisory matter operating histories](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/matters.md) — MD
+- [Research, captured material and industrial operating detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/docs/research.md) — MD
 
 ## `enterprise/operations/publications`
 
-- [operating-review-v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/enterprise/operations/publications/operating-review-v1.0.0.xlsx) — XLSX
+- [operating-review-v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/enterprise/operations/publications/operating-review-v1.0.0.xlsx) — XLSX
 
 ## `industrial`
 
-- [Industrial acquisition and operating case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-CASE-001_v1.0.0.pdf)
-- [Industrial model decisions and reconciliations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/IMPLEMENTATION_DECISIONS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-DEC-001_v1.0.0.pdf)
-- [Sable Harbor industrial case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/README.md) — MD
+- [Industrial acquisition and operating case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-CASE-001_v1.0.0.pdf)
+- [Industrial model decisions and reconciliations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/IMPLEMENTATION_DECISIONS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-DEC-001_v1.0.0.pdf)
+- [Sable Harbor industrial case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/README.md) — MD
 
 ## `industrial/corporate`
 
-- [Industrial leadership, careers and decision authority](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-HR-001_v1.0.0.pdf)
-- [Industrial ownership and internal formation record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-COR-001_v1.0.0.pdf)
+- [Industrial leadership, careers and decision authority](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-HR-001_v1.0.0.pdf)
+- [Industrial ownership and internal formation record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-COR-001_v1.0.0.pdf)
 
 ## `industrial/finance`
 
-- [Assumptions, reporting periods and evidence limits](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/finance/ASSUMPTIONS_AND_TEMPORAL_CONTROLS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-ASM-001_v1.0.0.pdf)
-- [Physical drivers, contracts and operating cost support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/finance/DRIVERS_AND_COST_SUPPORT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-DRV-001_v1.0.0.pdf)
-- [Industrial financial case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/finance/README.md) — MD
-- [Selected mine case, changed interface scenario and funding](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/finance/RED_WASH_AND_FUNDING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-RWF-001_v1.0.0.pdf)
-- [ARU transaction and accounting model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/finance/TRANSACTION_ACCOUNTING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf)
+- [Assumptions, reporting periods and evidence limits](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/finance/ASSUMPTIONS_AND_TEMPORAL_CONTROLS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-ASM-001_v1.0.0.pdf)
+- [Physical drivers, contracts and operating cost support](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/finance/DRIVERS_AND_COST_SUPPORT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-DRV-001_v1.0.0.pdf)
+- [Industrial financial case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/finance/README.md) — MD
+- [Selected mine case, changed interface scenario and funding](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/finance/RED_WASH_AND_FUNDING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-RWF-001_v1.0.0.pdf)
+- [ARU transaction and accounting model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/finance/TRANSACTION_ACCOUNTING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf)
 
 ## `industrial/operations`
 
-- [Wyoming operating geography and engineering derivation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/operations/GEOGRAPHY_AND_ENGINEERING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-GEO-001_v1.0.0.pdf)
-- [Labor, safety and controlled operating authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Labor-Safety-and-Controlled-Operating-Authority) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-SAF-001_v1.0.0.pdf)
-- [Operating, material and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Operating-Material-and-Service-Plan) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-OPS-002_v1.0.0.pdf)
-- [Rate, cost-to-serve and capital memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/operations/RATE_AND_CAPITAL_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-COM-001_v1.0.0.pdf)
+- [Wyoming operating geography and engineering derivation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/operations/GEOGRAPHY_AND_ENGINEERING.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-GEO-001_v1.0.0.pdf)
+- [Labor, safety and controlled operating authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Labor-Safety-and-Controlled-Operating-Authority) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-SAF-001_v1.0.0.pdf)
+- [Operating, material and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Operating-Material-and-Service-Plan) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-OPS-002_v1.0.0.pdf)
+- [Rate, cost-to-serve and capital memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/operations/RATE_AND_CAPITAL_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-COM-001_v1.0.0.pdf)
 - [ARU / BS&T operating evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Operating-Evidence) — MD
 
 ## `industrial/pale_sun`
 
-- [Evan Vilander: biography and service chronology](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/01_VILANDER_BIOGRAPHY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-EV-001_v1.0.0.pdf)
-- [BTC background, recruitment and Judgment Officer assessment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/02_BTC_RECRUITMENT_AND_ASSESSMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-EV-002_v1.0.0.pdf)
-- [Uranium thread: the original Problem Book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-JO-001_v1.0.0.pdf)
-- [Alexandria provenance, escalation and institutional ownership](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/04_ALEXANDRIA_AND_ESCALATION_RECORD.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-ALX-001_v1.0.0.pdf)
-- [False start 1 — Cedar Junction processing asset](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-001_v1.0.0.pdf)
-- [False start 2 — Juniper Mesa uranium property](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-002_v1.0.0.pdf)
-- [False start 3 — Salt Rim and the expert-deference failure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/07_FALSE_START_SALT_RIM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-003_v1.0.0.pdf)
-- [Pale Sun founding memorandum and presidency appointment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/08_FOUNDING_AND_APPOINTMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-COR-001_v1.0.0.pdf)
-- [Red Wash after-action review: what the false starts changed](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-AAR-001_v1.0.0.pdf)
-- [Pale Sun federal and downstream market-interface brief](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/pale_sun/10_FEDERAL_AND_DOWNSTREAM_BRIEF.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FED-001_v1.0.0.pdf)
+- [Evan Vilander: biography and service chronology](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/01_VILANDER_BIOGRAPHY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-EV-001_v1.0.0.pdf)
+- [BTC background, recruitment and Judgment Officer assessment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/02_BTC_RECRUITMENT_AND_ASSESSMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-EV-002_v1.0.0.pdf)
+- [Uranium thread: the original Problem Book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-JO-001_v1.0.0.pdf)
+- [Alexandria provenance, escalation and institutional ownership](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/04_ALEXANDRIA_AND_ESCALATION_RECORD.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-ALX-001_v1.0.0.pdf)
+- [False start 1 — Cedar Junction processing asset](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-001_v1.0.0.pdf)
+- [False start 2 — Juniper Mesa uranium property](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-002_v1.0.0.pdf)
+- [False start 3 — Salt Rim and the expert-deference failure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/07_FALSE_START_SALT_RIM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-003_v1.0.0.pdf)
+- [Pale Sun founding memorandum and presidency appointment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/08_FOUNDING_AND_APPOINTMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-COR-001_v1.0.0.pdf)
+- [Red Wash after-action review: what the false starts changed](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-AAR-001_v1.0.0.pdf)
+- [Pale Sun federal and downstream market-interface brief](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/pale_sun/10_FEDERAL_AND_DOWNSTREAM_BRIEF.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FED-001_v1.0.0.pdf)
 
 ## `industrial/planning`
 
-- [Industrial planning and enterprise successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/README.md) — MD
+- [Industrial planning and enterprise successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/README.md) — MD
 
 ## `industrial/planning/docs`
 
-- [Prospective logistics investment review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-CAP-001_v1.0.0.pdf)
-- [Enterprise planning successor v2](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/docs/ENTERPRISE_INTEGRATION.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.1.pdf)
-- [Five-year industrial financial plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-FIN-001_v2.0.0.pdf)
-- [Monthly physical operating scenarios, 2027–2031](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/docs/OPERATING_SCENARIOS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-OPS-001_v1.0.0.pdf)
-- [Procurement, transaction evidence and cash reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/docs/TRANSACTION_EVIDENCE.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-EVIDENCE-002_v2.0.0.pdf)
+- [Prospective logistics investment review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-CAP-001_v1.0.0.pdf)
+- [Enterprise planning successor v2](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/docs/ENTERPRISE_INTEGRATION.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.1.pdf)
+- [Five-year industrial financial plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-FIN-001_v2.0.0.pdf)
+- [Monthly physical operating scenarios, 2027–2031](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/docs/OPERATING_SCENARIOS.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-OPS-001_v1.0.0.pdf)
+- [Procurement, transaction evidence and cash reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/docs/TRANSACTION_EVIDENCE.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-EVIDENCE-002_v2.0.0.pdf)
 
 ## `industrial/planning/publications`
 
-- [Industrial planning and enterprise successor authority — SH-IND-PLAN-DEC-002_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-IND-PLAN-DEC-002_v2.0.0.pdf) — PDF
-- [Prospective logistics investment review — SH-PLAN-CAP-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-CAP-001_v1.0.0.pdf) — PDF
-- [SH-PLAN-ENTERPRISE-002 v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.0.pdf) — PDF
-- [Enterprise planning successor v2 — SH-PLAN-ENTERPRISE-002_v2.0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.1.pdf) — PDF
-- [Procurement, transaction evidence and cash reconciliation — SH-PLAN-EVIDENCE-002_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-EVIDENCE-002_v2.0.0.pdf) — PDF
-- [Five-year industrial financial plan — SH-PLAN-FIN-001_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-FIN-001_v2.0.0.pdf) — PDF
-- [Monthly physical operating scenarios, 2027–2031 — SH-PLAN-OPS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/planning/publications/SH-PLAN-OPS-001_v1.0.0.pdf) — PDF
+- [Industrial planning and enterprise successor authority — SH-IND-PLAN-DEC-002_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-IND-PLAN-DEC-002_v2.0.0.pdf) — PDF
+- [Prospective logistics investment review — SH-PLAN-CAP-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-CAP-001_v1.0.0.pdf) — PDF
+- [SH-PLAN-ENTERPRISE-002 v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.0.pdf) — PDF
+- [Enterprise planning successor v2 — SH-PLAN-ENTERPRISE-002_v2.0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-ENTERPRISE-002_v2.0.1.pdf) — PDF
+- [Procurement, transaction evidence and cash reconciliation — SH-PLAN-EVIDENCE-002_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-EVIDENCE-002_v2.0.0.pdf) — PDF
+- [Five-year industrial financial plan — SH-PLAN-FIN-001_v2.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-FIN-001_v2.0.0.pdf) — PDF
+- [Monthly physical operating scenarios, 2027–2031 — SH-PLAN-OPS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/planning/publications/SH-PLAN-OPS-001_v1.0.0.pdf) — PDF
 
 ## `industrial/publications`
 
-- [ARU closing statement and delivery register — SH-IND-ARU-CLOSE-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf) — PDF
-- [ARU diligence memorandum — findings, disagreement and disposition — SH-IND-ARU-DD-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-DD-001_v1.0.0.pdf) — PDF
-- [ARU transition, retained management and retention instruments — SH-IND-ARU-HR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-HR-001_v1.0.0.pdf) — PDF
-- [ARU seller file and letter of intent — SH-IND-ARU-LOI-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-LOI-001_v1.0.0.pdf) — PDF
-- [ARU investment approval and stock-purchase agreement summary — SH-IND-ARU-SPA-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) — PDF
-- [ARU stock acquisition and §338(h)(10) tax structure — SH-IND-ARU-TAX-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-TAX-001_v1.0.0.pdf) — PDF
-- [Industrial acquisition and operating case guide — SH-IND-CASE-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-CASE-001_v1.0.0.pdf) — PDF
-- [Rate, cost-to-serve and capital memorandum — SH-IND-COM-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-COM-001_v1.0.0.pdf) — PDF
-- [Industrial ownership and internal formation record — SH-IND-COR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-COR-001_v1.0.0.pdf) — PDF
-- [Industrial model decisions and reconciliations — SH-IND-DEC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-DEC-001_v1.0.0.pdf) — PDF
-- [Assumptions, reporting periods and evidence limits — SH-IND-FIN-ASM-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-ASM-001_v1.0.0.pdf) — PDF
-- [Physical drivers, contracts and operating cost support — SH-IND-FIN-DRV-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-DRV-001_v1.0.0.pdf) — PDF
-- [Selected mine case, changed interface scenario and funding — SH-IND-FIN-RWF-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-RWF-001_v1.0.0.pdf) — PDF
-- [ARU transaction and accounting model — SH-IND-FIN-TXN-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf) — PDF
-- [Wyoming operating geography and engineering derivation — SH-IND-GEO-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-GEO-001_v1.0.0.pdf) — PDF
-- [Industrial leadership, careers and decision authority — SH-IND-HR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-HR-001_v1.0.0.pdf) — PDF
-- [Taylor–Red Wash logistics services agreement summary — SH-IND-IC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-IC-001_v1.0.0.pdf) — PDF
-- [Taylor–Red Wash service pricing: published tariff comparison — SH-IND-IC-PRC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-IC-PRC-001_v1.0.0.pdf) — PDF
-- [Operating, material and service plan — SH-IND-OPS-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-OPS-002_v1.0.0.pdf) — PDF
-- [Red Wash acquisition — transaction and authority file — SH-IND-RW-TXN-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf) — PDF
-- [Labor, safety and controlled operating authority — SH-IND-SAF-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-SAF-001_v1.0.0.pdf) — PDF
-- [Red Wash after-action review: what the false starts changed — SH-PS-AAR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-AAR-001_v1.0.0.pdf) — PDF
-- [Alexandria provenance, escalation and institutional ownership — SH-PS-ALX-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-ALX-001_v1.0.0.pdf) — PDF
-- [Pale Sun founding memorandum and presidency appointment — SH-PS-COR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-COR-001_v1.0.0.pdf) — PDF
-- [Evan Vilander: biography and service chronology — SH-PS-EV-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-EV-001_v1.0.0.pdf) — PDF
-- [BTC background, recruitment and Judgment Officer assessment — SH-PS-EV-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-EV-002_v1.0.0.pdf) — PDF
-- [Pale Sun federal and downstream market-interface brief — SH-PS-FED-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FED-001_v1.0.0.pdf) — PDF
-- [False start 1 — Cedar Junction processing asset — SH-PS-FS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-001_v1.0.0.pdf) — PDF
-- [False start 2 — Juniper Mesa uranium property — SH-PS-FS-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-002_v1.0.0.pdf) — PDF
-- [False start 3 — Salt Rim and the expert-deference failure — SH-PS-FS-003_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-FS-003_v1.0.0.pdf) — PDF
-- [Uranium thread: the original Problem Book — SH-PS-JO-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-PS-JO-001_v1.0.0.pdf) — PDF
+- [ARU closing statement and delivery register — SH-IND-ARU-CLOSE-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf) — PDF
+- [ARU diligence memorandum — findings, disagreement and disposition — SH-IND-ARU-DD-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-DD-001_v1.0.0.pdf) — PDF
+- [ARU transition, retained management and retention instruments — SH-IND-ARU-HR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-HR-001_v1.0.0.pdf) — PDF
+- [ARU seller file and letter of intent — SH-IND-ARU-LOI-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-LOI-001_v1.0.0.pdf) — PDF
+- [ARU investment approval and stock-purchase agreement summary — SH-IND-ARU-SPA-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) — PDF
+- [ARU stock acquisition and §338(h)(10) tax structure — SH-IND-ARU-TAX-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-TAX-001_v1.0.0.pdf) — PDF
+- [Industrial acquisition and operating case guide — SH-IND-CASE-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-CASE-001_v1.0.0.pdf) — PDF
+- [Rate, cost-to-serve and capital memorandum — SH-IND-COM-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-COM-001_v1.0.0.pdf) — PDF
+- [Industrial ownership and internal formation record — SH-IND-COR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-COR-001_v1.0.0.pdf) — PDF
+- [Industrial model decisions and reconciliations — SH-IND-DEC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-DEC-001_v1.0.0.pdf) — PDF
+- [Assumptions, reporting periods and evidence limits — SH-IND-FIN-ASM-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-ASM-001_v1.0.0.pdf) — PDF
+- [Physical drivers, contracts and operating cost support — SH-IND-FIN-DRV-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-DRV-001_v1.0.0.pdf) — PDF
+- [Selected mine case, changed interface scenario and funding — SH-IND-FIN-RWF-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-RWF-001_v1.0.0.pdf) — PDF
+- [ARU transaction and accounting model — SH-IND-FIN-TXN-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf) — PDF
+- [Wyoming operating geography and engineering derivation — SH-IND-GEO-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-GEO-001_v1.0.0.pdf) — PDF
+- [Industrial leadership, careers and decision authority — SH-IND-HR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-HR-001_v1.0.0.pdf) — PDF
+- [Taylor–Red Wash logistics services agreement summary — SH-IND-IC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-IC-001_v1.0.0.pdf) — PDF
+- [Taylor–Red Wash service pricing: published tariff comparison — SH-IND-IC-PRC-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-IC-PRC-001_v1.0.0.pdf) — PDF
+- [Operating, material and service plan — SH-IND-OPS-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-OPS-002_v1.0.0.pdf) — PDF
+- [Red Wash acquisition — transaction and authority file — SH-IND-RW-TXN-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf) — PDF
+- [Labor, safety and controlled operating authority — SH-IND-SAF-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-SAF-001_v1.0.0.pdf) — PDF
+- [Red Wash after-action review: what the false starts changed — SH-PS-AAR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-AAR-001_v1.0.0.pdf) — PDF
+- [Alexandria provenance, escalation and institutional ownership — SH-PS-ALX-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-ALX-001_v1.0.0.pdf) — PDF
+- [Pale Sun founding memorandum and presidency appointment — SH-PS-COR-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-COR-001_v1.0.0.pdf) — PDF
+- [Evan Vilander: biography and service chronology — SH-PS-EV-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-EV-001_v1.0.0.pdf) — PDF
+- [BTC background, recruitment and Judgment Officer assessment — SH-PS-EV-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-EV-002_v1.0.0.pdf) — PDF
+- [Pale Sun federal and downstream market-interface brief — SH-PS-FED-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FED-001_v1.0.0.pdf) — PDF
+- [False start 1 — Cedar Junction processing asset — SH-PS-FS-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-001_v1.0.0.pdf) — PDF
+- [False start 2 — Juniper Mesa uranium property — SH-PS-FS-002_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-002_v1.0.0.pdf) — PDF
+- [False start 3 — Salt Rim and the expert-deference failure — SH-PS-FS-003_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-FS-003_v1.0.0.pdf) — PDF
+- [Uranium thread: the original Problem Book — SH-PS-JO-001_v1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-PS-JO-001_v1.0.0.pdf) — PDF
 
 ## `industrial/transaction`
 
-- [Red Wash acquisition — transaction and authority file](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf)
-- [ARU seller file and letter of intent](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/02_ARU_LOI_AND_SELLER_FILE.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-LOI-001_v1.0.0.pdf)
-- [ARU diligence memorandum — findings, disagreement and disposition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/03_ARU_DILIGENCE_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-DD-001_v1.0.0.pdf)
-- [ARU investment approval and stock-purchase agreement summary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Investment-Approval-and-Stock-Purchase-Agreement-Summary) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf)
-- [ARU closing statement and delivery register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/05_ARU_CLOSING_AND_TAX_DELIVERY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf)
-- [ARU transition, retained management and retention instruments](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/06_ARU_TRANSITION_AND_RETENTION.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-HR-001_v1.0.0.pdf)
-- [ARU stock acquisition and §338(h)(10) tax structure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/07_ARU_TAX_STRUCTURE_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-ARU-TAX-001_v1.0.0.pdf)
-- [Taylor–Red Wash logistics services agreement summary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/08_INTERCOMPANY_LOGISTICS_AGREEMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-IC-001_v1.0.0.pdf)
-- [Taylor–Red Wash service pricing: published tariff comparison](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/transaction/09_SERVICE_PRICING_COMPARISON.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/industrial/publications/SH-IND-IC-PRC-001_v1.0.0.pdf)
+- [Red Wash acquisition — transaction and authority file](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf)
+- [ARU seller file and letter of intent](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/02_ARU_LOI_AND_SELLER_FILE.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-LOI-001_v1.0.0.pdf)
+- [ARU diligence memorandum — findings, disagreement and disposition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/03_ARU_DILIGENCE_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-DD-001_v1.0.0.pdf)
+- [ARU investment approval and stock-purchase agreement summary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Investment-Approval-and-Stock-Purchase-Agreement-Summary) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf)
+- [ARU closing statement and delivery register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/05_ARU_CLOSING_AND_TAX_DELIVERY.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf)
+- [ARU transition, retained management and retention instruments](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/06_ARU_TRANSITION_AND_RETENTION.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-HR-001_v1.0.0.pdf)
+- [ARU stock acquisition and §338(h)(10) tax structure](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/07_ARU_TAX_STRUCTURE_MEMORANDUM.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-ARU-TAX-001_v1.0.0.pdf)
+- [Taylor–Red Wash logistics services agreement summary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/08_INTERCOMPANY_LOGISTICS_AGREEMENT.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-IC-001_v1.0.0.pdf)
+- [Taylor–Red Wash service pricing: published tariff comparison](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/transaction/09_SERVICE_PRICING_COMPARISON.md) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/industrial/publications/SH-IND-IC-PRC-001_v1.0.0.pdf)
 
 ## `red_wash`
 
 - [Red Wash transaction and operating evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Evidence) — MD
-- [Red Wash Transaction and Operating Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/RED_WASH_CASEBOOK.md) — MD
-- [RED WASH TRANSACTION AND OPERATING RECORD — CONSOLIDATED SOURCE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/TRANSACTION_OPERATING_RECORD.md) — MD
+- [Red Wash Transaction and Operating Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/RED_WASH_CASEBOOK.md) — MD
+- [RED WASH TRANSACTION AND OPERATING RECORD — CONSOLIDATED SOURCE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/TRANSACTION_OPERATING_RECORD.md) — MD
 
 ## `red_wash/agreements`
 
@@ -440,38 +440,38 @@ Generated file inventory. Includes current and historical records; open the sour
 
 ## `red_wash/docs`
 
-- [Geological and Technical Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/docs/02_GEOLOGICAL_TECHNICAL_REPORT.md) — MD
+- [Geological and Technical Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/docs/02_GEOLOGICAL_TECHNICAL_REPORT.md) — MD
 - [Mine Plan and Operating System](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Mine-Plan-and-Operating-System) — MD
 - [Processing, Metallurgy and Uranium Product](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Processing-Metallurgy-and-Uranium-Product) — MD
 
 ## `red_wash/history/v1.0.0/documents`
 
-- [Red Wash Transaction and Operating Record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/README.md) — MD
-- [Red Wash Transaction and Operating Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/RED_WASH_CASEBOOK.md) — MD
-- [RED WASH TRANSACTION AND OPERATING RECORD — CONSOLIDATED SOURCE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/TRANSACTION_OPERATING_RECORD.md) — MD
+- [Red Wash Transaction and Operating Record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/README.md) — MD
+- [Red Wash Transaction and Operating Casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/RED_WASH_CASEBOOK.md) — MD
+- [RED WASH TRANSACTION AND OPERATING RECORD — CONSOLIDATED SOURCE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/TRANSACTION_OPERATING_RECORD.md) — MD
 
 ## `red_wash/history/v1.0.0/documents/agreements`
 
-- [RED WASH TRANSACTION AND COMMERCIAL INSTRUMENTS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/agreements/TRANSACTION_AND_COMMERCIAL_INSTRUMENTS.md) — MD
+- [RED WASH TRANSACTION AND COMMERCIAL INSTRUMENTS](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/agreements/TRANSACTION_AND_COMMERCIAL_INSTRUMENTS.md) — MD
 
 ## `red_wash/history/v1.0.0/documents/docs`
 
-- [Geological and Technical Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/docs/02_GEOLOGICAL_TECHNICAL_REPORT.md) — MD
-- [Mine Plan and Operating System](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/docs/03_MINE_PLAN_AND_OPERATING_SYSTEM.md) — MD
-- [Processing, Metallurgy and Uranium Product](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/docs/04_PROCESSING_METALLURGY_AND_PRODUCT.md) — MD
+- [Geological and Technical Report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/docs/02_GEOLOGICAL_TECHNICAL_REPORT.md) — MD
+- [Mine Plan and Operating System](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/docs/03_MINE_PLAN_AND_OPERATING_SYSTEM.md) — MD
+- [Processing, Metallurgy and Uranium Product](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/docs/04_PROCESSING_METALLURGY_AND_PRODUCT.md) — MD
 
 ## `red_wash/history/v1.0.0/documents/logistics`
 
-- [ARU/BS&T Interface and Dependency Record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/logistics/ARU_BST_INTERFACE_AND_DEPENDENCY_RECORD.md) — MD
+- [ARU/BS&T Interface and Dependency Record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/logistics/ARU_BST_INTERFACE_AND_DEPENDENCY_RECORD.md) — MD
 
 ## `red_wash/history/v1.0.0/documents/regulatory`
 
-- [RED WASH REGULATORY, PERMIT, ENVIRONMENTAL, SAFETY, AND CLOSURE FILE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/history/v1.0.0/documents/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) — MD
+- [RED WASH REGULATORY, PERMIT, ENVIRONMENTAL, SAFETY, AND CLOSURE FILE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/history/v1.0.0/documents/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) — MD
 
 ## `red_wash/logistics`
 
-- [ARU/BS&T interface and dependency record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Interface-and-Dependency-Record) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/docs/governance/publications/SH-PS-RW-LOG-001_v1.1.0.pdf)
+- [ARU/BS&T interface and dependency record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Interface-and-Dependency-Record) — MD · [formatted PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/docs/governance/publications/SH-PS-RW-LOG-001_v1.1.0.pdf)
 
 ## `red_wash/regulatory`
 
-- [RED WASH REGULATORY, PERMIT, ENVIRONMENTAL, SAFETY, AND CLOSURE FILE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/325fdc8a25ab8ba8d74bf4b62d6853e703cfecd8/red_wash/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) — MD
+- [RED WASH REGULATORY, PERMIT, ENVIRONMENTAL, SAFETY, AND CLOSURE FILE](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a8e6dd99c113e0470bdc4fcc63bab616949186d0/red_wash/regulatory/REGULATORY_PERMIT_AND_ENVIRONMENTAL_FILE.md) — MD

@@ -1,6 +1,6 @@
 # Contact
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -29,7 +29,7 @@ Contact turns intelligence requirements into lawful collection and a traceable e
 
 ### Source: CONTACT — COLLECTION DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/j2/CONTACT.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/CONTACT.md)
 
 Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
 
@@ -46,15 +46,15 @@ Collection management tracks active requirements, methods, clocks, gaps, status,
 
 - [Contact doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) — Collection scope and boundaries.
 - [Collection management](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Management) — Requirements, capacity allocation, methods and evidentiary handoff.
-- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
+- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 78 authorized Contact billets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/corporate-contact-disciplines.png)
+[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/corporate-contact-disciplines.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 

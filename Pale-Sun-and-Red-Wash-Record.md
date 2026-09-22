@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/charts/pale-sun-red-wash.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/charts/pale-sun-red-wash.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![Pale Sun and Red Wash](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/pale-sun-red-wash.png)
+![Pale Sun and Red Wash](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/pale-sun-red-wash.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/pale-sun-red-wash.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/pale-sun-red-wash.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -30,6 +30,6 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 ## Sources
 
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/industrial/source/entities.json)
-- [geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md)
-- [industrial/source/operations.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/industrial/source/operations.json)
+- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/industrial/source/entities.json)
+- [geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/geospatial/sources/GOVERNING_CANON_ADDENDUM_2026-09-05.md)
+- [industrial/source/operations.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/industrial/source/operations.json)

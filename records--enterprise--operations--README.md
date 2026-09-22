@@ -9,6 +9,8 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="business-operations-successor"></a>
 - [Continue to business operations successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Operations-Successor#business-operations-successor)
+<a id="completed-period-company-input"></a>
+- [Continue to completed period company input](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Operations-Successor#completed-period-company-input)
 <a id="implementation-guides"></a>
 - [Continue to implementation guides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Operations-Successor#implementation-guides)
 <a id="limits-that-remain-explicit"></a>

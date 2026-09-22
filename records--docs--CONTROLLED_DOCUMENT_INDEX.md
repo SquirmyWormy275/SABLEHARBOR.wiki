@@ -33,6 +33,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to selected industrial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#selected-industrial-successor)
 <a id="september-10-j2-named-leadership"></a>
 - [Continue to september 10 j2 named leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#september-10-j2-named-leadership)
+<a id="september-15-company-closeout-successor"></a>
+- [Continue to september 15 company closeout successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#september-15-company-closeout-successor)
 <a id="september-3-headquarters-closeout"></a>
 - [Continue to september 3 headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#september-3-headquarters-closeout)
 <a id="september-5-red-wash-closeout--predecessor-snapshot"></a>

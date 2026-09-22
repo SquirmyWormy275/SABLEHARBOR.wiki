@@ -61,32 +61,60 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to docsfinanceevidencebillingff 003 v1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencebillingff-003-v1)
 <a id="docsfinanceevidenceclose"></a>
 - [Continue to docsfinanceevidenceclose](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidenceclose)
+<a id="docsfinanceevidenceclosedraft"></a>
+- [Continue to docsfinanceevidenceclosedraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidenceclosedraft)
+<a id="docsfinanceevidencecompany-closeout"></a>
+- [Continue to docsfinanceevidencecompany closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecompany-closeout)
 <a id="docsfinanceevidencecoverage"></a>
 - [Continue to docsfinanceevidencecoverage](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecoverage)
 <a id="docsfinanceevidencecustomer"></a>
 - [Continue to docsfinanceevidencecustomer](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecustomer)
+<a id="docsfinanceevidencecustomerdraft"></a>
+- [Continue to docsfinanceevidencecustomerdraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecustomerdraft)
 <a id="docsfinanceevidencesh-fin-human-001"></a>
 - [Continue to docsfinanceevidencesh fin human 001](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencesh-fin-human-001)
 <a id="docsfinanceevidencesh-fin-human-001qa"></a>
 - [Continue to docsfinanceevidencesh fin human 001qa](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencesh-fin-human-001qa)
 <a id="docsfinanceevidencesupporting-schedules"></a>
 - [Continue to docsfinanceevidencesupporting schedules](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencesupporting-schedules)
+<a id="docsfinanceevidencesupporting-schedulesdraft"></a>
+- [Continue to docsfinanceevidencesupporting schedulesdraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencesupporting-schedulesdraft)
 <a id="docsfinanceevidencetax-transaction"></a>
 - [Continue to docsfinanceevidencetax transaction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetax-transaction)
+<a id="docsfinanceevidencetax-transactiondraft"></a>
+- [Continue to docsfinanceevidencetax transactiondraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetax-transactiondraft)
 <a id="docsfinanceevidencetreasury"></a>
 - [Continue to docsfinanceevidencetreasury](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetreasury)
+<a id="docsfinanceevidencetreasurydraft"></a>
+- [Continue to docsfinanceevidencetreasurydraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetreasurydraft)
 <a id="docsfinancepublications"></a>
 - [Continue to docsfinancepublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancepublications)
 <a id="docslegal"></a>
 - [Continue to docslegal](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegal)
 <a id="docslegalevidenceassets-rights"></a>
 - [Continue to docslegalevidenceassets rights](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidenceassets-rights)
+<a id="docslegalevidenceassets-rightsdrafts"></a>
+- [Continue to docslegalevidenceassets rightsdrafts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidenceassets-rightsdrafts)
+<a id="docslegalevidenceassets-rightsdraftsqa"></a>
+- [Continue to docslegalevidenceassets rightsdraftsqa](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidenceassets-rightsdraftsqa)
 <a id="docslegalevidencecommercial"></a>
 - [Continue to docslegalevidencecommercial](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidencecommercial)
+<a id="docslegalevidencecommercialdrafts"></a>
+- [Continue to docslegalevidencecommercialdrafts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidencecommercialdrafts)
 <a id="docslegalevidencecorporate"></a>
 - [Continue to docslegalevidencecorporate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidencecorporate)
+<a id="docslegalevidencecorporatedrafts"></a>
+- [Continue to docslegalevidencecorporatedrafts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidencecorporatedrafts)
 <a id="docslegalevidenceproposals"></a>
 - [Continue to docslegalevidenceproposals](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalevidenceproposals)
+<a id="docslegalfull-text"></a>
+- [Continue to docslegalfull text](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalfull-text)
+<a id="docslegalfull-texteditions"></a>
+- [Continue to docslegalfull texteditions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalfull-texteditions)
+<a id="docslegalfull-textqacommercial-tax"></a>
+- [Continue to docslegalfull textqacommercial tax](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalfull-textqacommercial-tax)
+<a id="docslegalfull-textqacorporate-workforce"></a>
+- [Continue to docslegalfull textqacorporate workforce](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalfull-textqacorporate-workforce)
 <a id="docslegalgap-instruments"></a>
 - [Continue to docslegalgap instruments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalgap-instruments)
 <a id="docslegalgap-instrumentsaccounting"></a>
@@ -147,6 +175,12 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to docslegalgap instrumentssource impactsample audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalgap-instrumentssource-impactsample-audit)
 <a id="docslegalgap-instrumentswalkthroughs"></a>
 - [Continue to docslegalgap instrumentswalkthroughs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalgap-instrumentswalkthroughs)
+<a id="docslegalhost-successor"></a>
+- [Continue to docslegalhost successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalhost-successor)
+<a id="docslegalhost-successorpublications"></a>
+- [Continue to docslegalhost successorpublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalhost-successorpublications)
+<a id="docslegalpublications"></a>
+- [Continue to docslegalpublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docslegalpublications)
 <a id="enterprisebusiness"></a>
 - [Continue to enterprisebusiness](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterprisebusiness)
 <a id="enterpriseoperations"></a>

@@ -2,52 +2,48 @@
 
 [Start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Start-Here) · [Reading glossary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glossary) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
 
-The archive deliberately preserves the difference between a complete presentation and complete evidence. These are the 11 outstanding issues reviewed on September 12, 2026. Follow the linked GitHub issues for subsequent decisions.
+The [edition 1.2.0 register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/internal/company-closeout/REGISTER_v1.2.0.json) gives the current finite company-completion scope, subject to its actual accepted merge and published receipt. Editions [1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.0.0) and [1.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.1.0) are delivered and retain their original bytes. Issue states may change after this dated source snapshot; the final release receipt records their actual disposition. Earlier September snapshots remain in Git history.
 
-<details>
-<summary>On this page</summary>
+## Company closeout and remaining scope
 
-- [Evidence and decisions still needed](#evidence-and-decisions-still-needed)
-- [Executed reference evidence](#executed-reference-evidence)
-- [What this review changes](#what-this-review-changes)
-- [Concurrent work](#concurrent-work)
-
-</details>
-
-## Evidence and decisions still needed
-
-| Issue | What remains unresolved | Accepted source to read |
+| Issue | Current disposition | Evidence route |
 |---|---|---|
-| [#11](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/11) | Wiki publication is complete. Main protection and branch retirement remain administrative work; shared branches stay with their owners. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki) |
-| [#18](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/18) | Parent tax decisions, executed carry instruments and commercial name clearance still require their specified evidence. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Register-Addendum-Advisory-Tier-1-Operating-System) |
-| [#19](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/19) | Six occupants and the 237-billet establishment are accepted. Remaining occupants and exact appointment histories are not supplied. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) |
-| [#21](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/21) | Accepted runtime design and reference implementation do not establish integrated deployment qualification; preserve the runtime/CCF owner boundary. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/enterprise/runtime/DISPOSITION.md) |
-| [#22](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/22) | Reference authorization logic does not establish production source rights or integrated entitlement enforcement. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) |
-| [#24](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/24) | Generated-artifact retention does not settle Alexandria class-based retention, hold, deletion and enforcement requirements. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/governance/GENERATED_RECORDS_LIFECYCLE.md) |
-| [#34](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/34) | Reference tests do not establish deployed Daedalus disclosure controls and inference-leakage enforcement. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
-| [#88](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/88) | The exact approved September 3 headquarters image remains missing; a similar image cannot satisfy its hash requirement. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) |
-| [#106](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/106) | Precise geometry, source-backed access and historical occupancy remain incomplete for identified sites. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) |
-| [#107](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/107) | Early railway alignments and remaining detailed engineering are not established by the accepted present-day synthetic network. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) |
-| [#108](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/108) | Three batches classify 69,184 occurrence carriers; 8,961 remain outside those batches. Source-level semantic, OCR and temporal-history work remains. | [Source record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/adjudication/README.md) |
+| [#11](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/11) | PR #165 is merged; main protection is applied and verified. Required source checks/PRs, force-push and deletion protection are active. Thirty-five merged remote branches were retired after exact-tip/ownership checks; 67 remain explicitly retained. The required integrity job now includes organization, brand, finance and export reconciliation; hosted success is required before acceptance. | [Administration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/internal/company-closeout/MAIN_PROTECTION.md) |
+| [#18](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/18) | Owner chose corporate taxation from formation for the existing Delaware LLC. Corporate-from-formation history and the statutory successor were accepted through PR #166 and published in edition 1.0.0; separate external execution limits remain. The C-corporation preference is settled. | [Owner directions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md), [tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) |
+| [#19](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/19) | Six leaders and 237 billets remain accepted. PR #169 accepted ten administrative office histories and 18 Orientation commission chains. The final successor completes four missing names and ten bounded personnel profiles; no additional employees or fabricated biographies for every billet. | [Completed-period workforce](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/enterprise/operations/docs/completed-period.md) |
+| [#21](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/21) | Existing portal remains active. Company-source import/restore rehearsals have bounded evidence; external deployment readiness is separate. | [Portal input contract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/internal/company-closeout/PORTAL_CONTRACT.md) |
+| [#22](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/22) | Malformed tenant identity fix and direct authorization tests do not establish all production or indirect disclosure boundaries. | [Reference policy](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/enterprise/runtime/security.py) |
+| [#24](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/24) | Reference restore evidence distinguishes held/deleted content and revoked access; the final successor actually restores an older working-copy backup against current native disposal, hold and grant state. Live deployments and authoritative-original disposal remain separately scoped. | [Controls and restore](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/enterprise/ccf/company_closeout/README.md) |
+| [#34](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/34) | Deterministic derived-output provenance, nonauthoritative marking and no-promotion enforcement are tested separately from actual model-specific inference. | [Assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
+| [#88](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/88) | Exact approved September 3 HQ image recovery remains open. A lookalike cannot establish recovered identity. | [HQ source](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) |
+| [#107](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/107) | Early railway alignment and detailed engineering remainder survive; they block the affected engineering claims. | [Geographic matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) |
+| [#108](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/108) | All original geographic carriers are dispositioned. Broader engineering and source-domain limits remain; the old carrier backlog is obsolete. | [Completion decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) |
 
-## Executed reference evidence
+The owner also adopted the exact fictional five-holder register and voluntary
+proportional contributions without new units. The [dated direction](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md)
+settles that choice; capital-account implementation is accepted and published in edition 1.0.0. The subsequently approved designation, ARU secured and host B terms have separate dated successors; the final successor completes expressly synthetic filing/title/fixture and old-facility-release administration. Real perfection/priority, historical rights outside the adopted schedule and live runtime limits remain explicit.
 
-The [closeout evidence dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/evidence/closeout/README.md) supplies runtime observations, retained validation logs and the exact remaining geographic occurrence population. Version 1.1 adds an offline review interface, complete baseline source verification, site records, raster text candidates and portable draft notes. The [completion audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/audit/COMPLETION_BATCH_2026-09-13.md) accounts for the full remaining scope and owner boundaries. Its [release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/releases/CLOSEOUT_EVIDENCE_RELEASES.md) provides the versioned workbook and machine-readable records. These are executed reference tests and source reconciliation; the open acceptance requirements above remain explicit.
+## Accepted successors to older status claims
 
-The [portable geographic evidence package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/closeout/README.md) connects the accepted map layers to site/source review tables in QGIS. Its [release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/releases/GEOGRAPHIC_EVIDENCE_RELEASES.md) records native validation and downloads. Exact occupancy and historical continuity remain explicit source gaps.
+PR #164 dispositioned all **78,145 original carriers** in six batches over the
+reviewed 919-file boundary, with 79 dated events and 34 site/component dispositions.
+Issue #106 is closed at accepted precision. This does not close every engineering
+extension in #107/#108 or supply missing original artwork.
 
-## What this review changes
+[PR #138 billing adoption](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/canon/FOUNDRY_FIELD_BILLING_ADOPTION_2026-09-13.md) is
+accepted. FF-003 is a January 2027 base conditional forecast, not September 2026
+actual revenue. PR #145 merged September 15 as
+`c8d628aa84140d63f6b8da8e2cba173c26c9a3b1` after 16 successful validation contexts
+and two intentionally skipped publication jobs. [Its integration receipt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/internal/company-closeout/PR145_INTEGRATION.md)
+records the numerical/source reconciliation and preserved approved designs.
+Earlier unapproved-design notices retain their historical dates.
 
-The Wiki has been built, published and verified. The earlier reports that its Git endpoint was unavailable are historical. That completes the publication portion of issue #11; it does not complete main-branch protection or the retirement of other sessions’ branches.
+The [financial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/finance/evidence/company-closeout/README.md) separately
+composes goodwill removal and billing tax. Immutable historical workbooks remain
+available; do not combine old and successor journals as additional transactions.
+The [treasury/investor route](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/finance/evidence/company-closeout/TREASURY_AND_INVESTOR_ROUTE.md)
+shows funding capacity, modeled receipts, shortfalls and evidence limits separately.
 
-None of the 11 issues meets every remaining acceptance criterion in the inspected source. They stay open. A polished article, a selected design or a passing synthetic test does not supply the missing evidence.
-
-## Concurrent work
-
-[PR #145](https://github.com/SquirmyWormy275/SABLEHARBOR/pull/145) owns the full legal-publication review. [PR #138](https://github.com/SquirmyWormy275/SABLEHARBOR/pull/138) remains an unapproved billing proposal. Their pending work is not presented as accepted by this Wiki.
-
-Runtime and CCF implementation boundaries remain with their owning work. The [dated issue review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/audit/PROFESSIONAL_PRESENTATION_ISSUE_REVIEW.json) records the inspected baseline, source hashes and each disposition. It is a snapshot, not a live issue tracker.
-
-The [geographic history edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/geospatial/chronology/README.md) adds dated events, site histories and an interactive railway chronology. The [Klein/Fort continuity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md) now accepts separate premises and staged relocation in 2024; the history edition includes its year-bounded occupancy.
-
-The owner has now [approved Klein/Fort continuity](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/78d4fcdf1df5b8ffc0775b9af22cae1002d456d7/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md): separate premises, continued use after recharter, and a staged 2024 relocation. GEO-C002 is resolved. Exact days, parcels and other site/history requirements remain separate.
+A company edition passes only when its declared population and material claims are
+substantiated. Software tests, retrospective fictional records and reference deployment
+are identified separately from real external evidence and professional conclusions.

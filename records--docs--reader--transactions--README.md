@@ -11,6 +11,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to complete scoped source inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records#complete-scoped-source-inventory)
 <a id="query-without-losing-source-identity"></a>
 - [Continue to query without losing source identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records#query-without-losing-source-identity)
+<a id="read-complete-documents"></a>
+- [Continue to read complete documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records#read-complete-documents)
 <a id="reading-packages"></a>
 - [Continue to reading packages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records#reading-packages)
 <a id="transaction-and-legal-records"></a>

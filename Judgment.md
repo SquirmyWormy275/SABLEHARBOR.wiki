@@ -1,6 +1,6 @@
 # Judgment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -27,15 +27,15 @@ Judgment investigates a defined problem, records evidence and alternatives, and 
 
 - [Judgment doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) — Commissions, Problem Books, challenge, dissent and closure.
 - [Judgment Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Officer-Profession) — Professional responsibilities and working practice.
-- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
+- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 42 authorized Judgment billets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Anika Trish is Head of Judgment; joined in 2021.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)
+[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-j2.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 
@@ -64,7 +64,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: JUDGMENT — PROBLEM OWNERSHIP DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/JUDGMENT.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/j2/JUDGMENT.md)
 
 **Document ID:** `SH-J2-JUDGMENT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Judgment | **Related:** Judgment Officers, Contact, Orientation | **Cross-reference:** `JUDGMENT_OFFICER_PROFESSION.md`; `CONTACT.md`

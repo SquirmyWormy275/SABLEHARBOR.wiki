@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/charts/bst-network.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/charts/bst-network.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,13 +8,13 @@
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![BS&T railway and facilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/bst-network.png)
+![BS&T railway and facilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/bst-network.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/bst-network.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/bst-network.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![BS&T railway and facilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/bst-network-02.png)
+![BS&T railway and facilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/bst-network-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/bst-network-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/bst-network-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -40,5 +40,5 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 ## Sources
 
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/source/entities.json)
-- [industrial/source/operations.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/source/operations.json)
+- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/industrial/source/entities.json)
+- [industrial/source/operations.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/industrial/source/operations.json)

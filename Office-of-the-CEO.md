@@ -1,6 +1,6 @@
 # Office of the CEO
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -30,13 +30,13 @@ Start with the owner of a decision, then read the capital and planning rhythm ar
 - [Management system](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) — Read the accepted management doctrine.
 - [Decision quality and after-action learning](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Quality-and-After-Action-Learning) — Distinguish information available at the time from later outcomes.
 - [Current named enterprise leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Leadership) — Read approved names, offices and company joining years.
-- [Controlled authority publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
+- [Controlled authority publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-headquarters.png)
+[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-headquarters.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 
@@ -65,7 +65,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — ENTERPRISE AUTHORITY, CAPITAL, AND EXECUTIVE RHYTHM
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
 
 **Document ID:** `SH-GOV-AUTH-002` | **Version:** 1.0.1 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Office of the CEO | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`

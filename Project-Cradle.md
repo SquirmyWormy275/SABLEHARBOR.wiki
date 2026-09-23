@@ -2,7 +2,7 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/project-cradle__reverse-horizontal.png" alt="Approved Project Cradle logo" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/assets/brand/logos/project-cradle__reverse-horizontal.png" alt="Approved Project Cradle logo" width="360">
 
 Cradle recovers rare-earth materials from designated industrial side streams and mine water for specialist downstream sale. Its work connects external host deployments with the separate Bedford development, refurbishment, analytical and upgrading facility.
 
@@ -27,13 +27,13 @@ Follow a material stream from the host site through recovery and onward processi
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/business-lines/publications/SH-BIZ-PROJECT-CRADLE-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/business-lines/publications/SH-BIZ-PROJECT-CRADLE-001_v1.1.0.pdf)
 
 Cradle is an early commercial parent-book business. Kelly Gang Mining and Demotte Reclamation Services are external hosts, not subsidiaries. Bedford is a fictional Fairmont-area facility concept; it is not the Demotte treatment plant.
 
 ## Organization and people
 
-[![Project Cradle existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/project-cradle.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record)
+[![Project Cradle existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/project-cradle.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record)
 
 [Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record).
 
@@ -64,7 +64,7 @@ The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 | [Bedford program](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the four modelled building functions and host/site separation. |
 | [Facility maps](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) | Find the SH-MAP-CRD Bedford and host context assets, each with its own status. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 [Kelly Gang Mining and Demotte host interfaces](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) · [Wallaby history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
 
@@ -91,7 +91,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: Cradle — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/business-lines/PROJECT_CRADLE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/business-lines/PROJECT_CRADLE.md)
 
 **Document ID:** `SH-BIZ-PROJECT-CRADLE-001`
 **Version:** 1.1.0
@@ -129,7 +129,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 

@@ -9,8 +9,6 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="assetsheadquarters"></a>
 - [Continue to assetsheadquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#assetsheadquarters)
-<a id="assetsheadquartersexterior2026-09-22"></a>
-- [Continue to assetsheadquartersexterior2026 09 22](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#assetsheadquartersexterior2026-09-22)
 <a id="docsfacilities"></a>
 - [Continue to docsfacilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#docsfacilities)
 <a id="docsfacilitiesreferencessacramento-hqr01-approved"></a>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -10,7 +10,7 @@
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.

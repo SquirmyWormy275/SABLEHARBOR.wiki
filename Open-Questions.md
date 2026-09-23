@@ -2,7 +2,7 @@
 
 [Start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Start-Here) · [Reading glossary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glossary) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
 
-The [company edition 1.2.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.2.0) is accepted and published; its [register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/internal/company-closeout/REGISTER_v1.2.0.json) states the finite synthetic-company scope. Earlier editions [1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.0.0) and [1.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.1.0) retain their original bytes. The issue list below reflects GitHub state checked September 22, 2026, America/Los_Angeles; follow the issue links for later changes. Earlier snapshots remain in Git history.
+The [company edition 1.2.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.2.0) is accepted and published; its [register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/internal/company-closeout/REGISTER_v1.2.0.json) states the finite synthetic-company scope. Earlier editions [1.0.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.0.0) and [1.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-company-edition-v1.1.0) retain their original bytes. The issue list below reflects GitHub state checked September 22, 2026, America/Los_Angeles; follow the issue links for later changes. Earlier snapshots remain in Git history.
 
 <details>
 <summary>On this page</summary>
@@ -17,17 +17,17 @@ The [company edition 1.2.0](https://github.com/SquirmyWormy275/SABLEHARBOR/relea
 
 | Issue | Current disposition | Evidence route |
 |---|---|---|
-| [#18](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/18) | Owner chose corporate taxation from formation for the existing Delaware LLC. Corporate-from-formation history and the statutory successor were accepted through PR #166 and published in edition 1.0.0; separate external execution limits remain. The C-corporation preference is settled. | [Owner directions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md), [tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) |
+| [#18](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/18) | Owner chose corporate taxation from formation for the existing Delaware LLC. Corporate-from-formation history and the statutory successor were accepted through PR #166 and published in edition 1.0.0; separate external execution limits remain. The C-corporation preference is settled. | [Owner directions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md), [tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) |
 | [#34](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/34) | Deterministic derived-output provenance, nonauthoritative marking and no-promotion enforcement are tested separately from actual model-specific inference. | [Assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
-| [#107](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/107) | Early railway alignment and detailed engineering remainder survive; they block the affected engineering claims. | [Geographic matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) |
-| [#108](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/108) | All original geographic carriers are dispositioned. Broader engineering and source-domain limits remain; the old carrier backlog is obsolete. | [Completion decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) |
+| [#107](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/107) | Early railway alignment and detailed engineering remainder survive; they block the affected engineering claims. | [Geographic matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) |
+| [#108](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/108) | All original geographic carriers are dispositioned. Broader engineering and source-domain limits remain; the old carrier backlog is obsolete. | [Completion decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) |
 
 ## Recently closed boundaries
 
-[#11](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/11) is closed after main protection, required checks, reviewed branch retirement and verified automatic merged-branch deletion. Unique and active unmerged branches remain intentionally retained. Issues [#19](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/19), [#21](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/21), [#22](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/22) and [#24](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/24) are closed at their documented workforce, portal-input, reference-authorization and restore scopes. Their receipts preserve external-deployment and broader runtime limits. [#88](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/88) is closed: the [current Sacramento HQ PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/headquarters/exterior/2026-09-22/sacramento-hq-exterior.png) and controlled PDF are accepted and [released](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/sable-harbor-hq-image-v1.0.0). The September 3 original binary remains unrecovered historical evidence; the new image does not claim identical bytes.
+[#11](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/11) is closed after main protection, required checks, reviewed branch retirement and verified automatic merged-branch deletion. Unique and active unmerged branches remain intentionally retained. Issues [#19](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/19), [#21](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/21), [#22](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/22) and [#24](https://github.com/SquirmyWormy275/SABLEHARBOR/issues/24) are closed at their documented workforce, portal-input, reference-authorization and restore scopes. Their receipts preserve external-deployment and broader runtime limits.
 
 The owner also adopted the exact fictional five-holder register and voluntary
-proportional contributions without new units. The [dated direction](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md)
+proportional contributions without new units. The [dated direction](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/COMPANY_CLOSEOUT_DIRECTIONS_2026-09-15.md)
 settles that choice; capital-account implementation is accepted and published in edition 1.0.0. The subsequently approved designation, ARU secured and host B terms have separate dated successors; the final successor completes expressly synthetic filing/title/fixture and old-facility-release administration. Real perfection/priority, historical rights outside the adopted schedule and live runtime limits remain explicit.
 
 ## Accepted successors to older status claims
@@ -35,21 +35,20 @@ settles that choice; capital-account implementation is accepted and published in
 PR #164 dispositioned all **78,145 original carriers** in six batches over the
 reviewed 919-file boundary, with 79 dated events and 34 site/component dispositions.
 Issue #106 is closed at accepted precision. This does not close every engineering
-extension in #107/#108. The current HQ visual has a separate accepted successor;
-the older exact binary remains unrecovered.
+extension in #107/#108.
 
-[PR #138 billing adoption](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/FOUNDRY_FIELD_BILLING_ADOPTION_2026-09-13.md) is
+[PR #138 billing adoption](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/FOUNDRY_FIELD_BILLING_ADOPTION_2026-09-13.md) is
 accepted. FF-003 is a January 2027 base conditional forecast, not September 2026
 actual revenue. PR #145 merged September 15 as
 `c8d628aa84140d63f6b8da8e2cba173c26c9a3b1` after 16 successful validation contexts
-and two intentionally skipped publication jobs. [Its integration receipt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/internal/company-closeout/PR145_INTEGRATION.md)
+and two intentionally skipped publication jobs. [Its integration receipt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/internal/company-closeout/PR145_INTEGRATION.md)
 records the numerical/source reconciliation and preserved approved designs.
 Earlier unapproved-design notices retain their historical dates.
 
-The [financial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/finance/evidence/company-closeout/README.md) separately
+The [financial successor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/finance/evidence/company-closeout/README.md) separately
 composes goodwill removal and billing tax. Immutable historical workbooks remain
 available; do not combine old and successor journals as additional transactions.
-The [treasury/investor route](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/finance/evidence/company-closeout/TREASURY_AND_INVESTOR_ROUTE.md)
+The [treasury/investor route](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/finance/evidence/company-closeout/TREASURY_AND_INVESTOR_ROUTE.md)
 shows funding capacity, modeled receipts, shortfalls and evidence limits separately.
 
 A company edition passes only when its declared population and material claims are

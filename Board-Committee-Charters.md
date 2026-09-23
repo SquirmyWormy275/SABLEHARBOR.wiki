@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/committees/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/committees/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -12,4 +12,4 @@ These five separately controlled charters reconcile to `SH-GOV-BOARD-001` and th
 - [Compensation & Human Capital](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Compensation-and-Human-Capital-Committee-Charter)
 - [Governance & Nominating](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)
 
-Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/structured/board_and_committees.json).
+Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/structured/board_and_committees.json).

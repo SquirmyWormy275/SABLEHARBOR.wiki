@@ -1,6 +1,6 @@
 # Alexandria institutional environment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION institutional environment; runtime design has separate accepted scope.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,16 +11,11 @@ Alexandria preserves institutional records and their history and connects questi
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: ALEXANDRIA CHARTER: TEMPORAL INTEGRITY, PROVENANCE, AND LINEAGE](#source-alexandria-charter-temporal-integrity-provenance-and-lineage)
-- [Time](#time)
-- [Provenance](#provenance)
-- [Access and retention boundary](#access-and-retention-boundary)
-- [Desktop usability and planned AR/VR integration](#desktop-usability-and-planned-arvr-integration)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -28,19 +23,56 @@ Alexandria preserves institutional records and their history and connects questi
 
 Alexandria preserves records, provenance and the history of what the institution knew. Pinakes is the human entry point; Daedalus assists within disclosure and authorship limits rather than becoming the institution itself.
 
+## Read and use the records
+
+- [Alexandria source library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Foundation) — Start with the charter and navigate all foundation doctrines.
+- [Charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) — Temporal integrity, provenance and desktop-first access.
+- [Pinakes portal doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pinakes-Portal-and-Human-UX) — Human navigation and portal responsibilities.
+- [Temporal integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Temporal-Integrity) — Separate event, record, access and institutional knowledge dates.
+- [Institutional catalog query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Institutional-Catalog-Query-Guide) — Use the existing generated database without treating it as new canon.
+- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
+- [Current runtime design](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Later accepted hosting and runtime implementation records.
+- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Systems-and-Publications) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-alexandria.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+
+## What remains unknown
+
+Runtime qualification, raw-source entitlements, retention/deletion schedules and Daedalus leakage enforcement remain open under issues #21, #22, #24 and #34. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
+- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
+- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: ALEXANDRIA CHARTER: TEMPORAL INTEGRITY, PROVENANCE, AND LINEAGE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
 
 **Document ID:** `SH-J2-ALX-001` | **Version:** 1.0.1 | **Revised:** September 6, 2026 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** temporal integrity, provenance, connection, search | **Cross-reference:** `TEMPORAL_INTEGRITY.md`; `PROVENANCE_AND_LINEAGE.md`; `INSTITUTIONAL_MEMORY_AND_CONNECTION.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
 
 Alexandria **preserves** what Sable Harbor believed, when, why, and what changed; **connects** questions, evidence, judgments, decisions, outcomes, finance, business lines, JAG, and learning; and **orients** users to what is current, disputed, unresolved, historical, or superseded. Machine suggestions never silently become facts.
 
@@ -64,36 +96,5 @@ These are interfaces to the same institutional environment, not new institutions
 
 Specific devices, vendors, interface implementations, and delivery dates remain OPEN. This planned direction makes no claim that AR or VR capability already exists. See [visualization and branching history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Visualization-and-Branching-History).
 
-## Read and use the records
-
-- [Alexandria source library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Foundation) — Start with the charter and navigate all foundation doctrines.
-- [Charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) — Temporal integrity, provenance and desktop-first access.
-- [Pinakes portal doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pinakes-Portal-and-Human-UX) — Human navigation and portal responsibilities.
-- [Temporal integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Temporal-Integrity) — Separate event, record, access and institutional knowledge dates.
-- [Institutional catalog query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Institutional-Catalog-Query-Guide) — Use the existing generated database without treating it as new canon.
-- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
-- [Current runtime design](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Later accepted hosting and runtime implementation records.
-- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Systems-and-Publications) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-alexandria.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Runtime qualification, raw-source entitlements, retention/deletion schedules and Daedalus leakage enforcement remain open under issues #21, #22, #24 and #34. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
-- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

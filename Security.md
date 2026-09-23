@@ -1,6 +1,6 @@
 # Enterprise security capability
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,13 +11,11 @@ The enterprise security capability protects systems and data and manages cyberse
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT](#source-sable-harbor--corporate-headquarters-closeout)
-- [7. Technology Services doctrine](#7-technology-services-doctrine)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -25,14 +23,50 @@ The enterprise security capability protects systems and data and manages cyberse
 
 Security provides a distinct authority boundary alongside enterprise technology services. The doctrine favors controls built into systems, proportionate restrictions and practical secure ways to do the work.
 
+## Read and use the records
+
+- [Reference assurance preparation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench#approved-reference-assessment-preparation) — Find the corporate/Reno/Boise design scope and unexecuted SOC/HIPAA test plans, with optional C5 continuity workpapers.
+- [Technology and security doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Security authority, engineered controls and monitoring boundaries.
+- [Accepted security/vendor direction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Security-and-Identity-Vendor-Decisions) — Read the current enterprise security and sourcing decisions.
+- [Runtime controls and evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Control-and-Evidence-Matrix-Reno-and-Boise-and-Northern-Nevada) — Follow local runtime controls and their evidence expectations.
+- [CCF preparation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Native-CCF-Preparation) — Synthetic identity and recovery checks.
+- [Runtime assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Actual implementation and evidence limits.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Enterprise security capability — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Continuity and crisis responsibilities across the existing institutions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities).
+
+## What remains unknown
+
+Security doctrine and deterministic reference checks do not establish deployed enforcement, supplier assurance or complete inference-leakage protection. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Risk-and-Compliance)
+- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
+- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 7. Technology Services doctrine
 
@@ -90,35 +124,5 @@ Every human, service, device, and consequential AI agent has an identity. Agents
 
 Detailed control/evidence mechanics belong in the Common Controls Framework and NAILEX/assessment work, not in this constitutional doctrine.
 
-## Read and use the records
-
-- [Reference assurance preparation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench#approved-reference-assessment-preparation) — Find the corporate/Reno/Boise design scope and unexecuted SOC/HIPAA test plans, with optional C5 continuity workpapers.
-- [Technology and security doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Security authority, engineered controls and monitoring boundaries.
-- [Accepted security/vendor direction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Security-and-Identity-Vendor-Decisions) — Read the current enterprise security and sourcing decisions.
-- [Runtime controls and evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Control-and-Evidence-Matrix-Reno-and-Boise-and-Northern-Nevada) — Follow local runtime controls and their evidence expectations.
-- [CCF preparation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Native-CCF-Preparation) — Synthetic identity and recovery checks.
-- [Runtime assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Actual implementation and evidence limits.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Enterprise security capability — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-[Continuity and crisis responsibilities across the existing institutions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities).
-
-## What remains unknown
-
-Security doctrine and deterministic reference checks do not establish deployed enforcement, supplier assurance or complete inference-leakage protection. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-- [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Risk-and-Compliance)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
-- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

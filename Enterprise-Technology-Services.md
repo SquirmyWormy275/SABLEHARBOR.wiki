@@ -1,6 +1,6 @@
 # Enterprise Technology Services
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,20 +11,11 @@ Technology Services runs employee technology, shared platforms, developer system
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE](#source-sable-harbor--enterprise-technology-services-doctrine)
-- [Purpose](#purpose)
-- [Product lines](#product-lines)
-- [Operating principles](#operating-principles)
-- [Security](#security)
-- [Resilience](#resilience)
-- [AI and data](#ai-and-data)
-- [Employee dignity and surveillance boundary](#employee-dignity-and-surveillance-boundary)
-- [Anti-bureaucracy rule](#anti-bureaucracy-rule)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -32,14 +23,49 @@ Technology Services runs employee technology, shared platforms, developer system
 
 Technology Services provides the shared foundations on which businesses build and operate. Read autonomy alongside identity, security and consequential delegation, and distinguish the accepted runtime design from an operating deployment.
 
+## Read and use the records
+
+- [Technology doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
+- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
+- [Service register and requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
+- [Runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
+- [Architecture and procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-technology-capabilities.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Continuity and crisis responsibilities across the existing institutions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities).
+
+## What remains unknown
+
+The runtime estate is an accepted synthetic design. Supplier acceptance, installed service and production qualification remain separate readiness gates. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
+- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
+- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
+- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
 
 **Document ID:** `SH-ITS-001` | **Version:** 1.0.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Enterprise Technology Services | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`
@@ -112,34 +138,5 @@ Technology Services and Security do not maintain a generalized employee panoptic
 
 The right way should be the easy way. If technology governance creates persistent workarounds, high-volume manual approvals, or employee-facing friction, Technology Services must ask whether the architecture is wrong before creating another rule.
 
-## Read and use the records
-
-- [Technology doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
-- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
-- [Service register and requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
-- [Runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
-- [Architecture and procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-technology-capabilities.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-[Continuity and crisis responsibilities across the existing institutions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities).
-
-## What remains unknown
-
-The runtime estate is an accepted synthetic design. Supplier acceptance, installed service and production qualification remain separate readiness gates. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
-- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
-- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

@@ -8,7 +8,9 @@
 - [Business directory](Businesses)
 - [Department directory](Departments)
 - [History and subjects](History-and-Relationships)
+- [Locations and facilities](Locations)
 - [Document library](Document-Library)
+- [Records and decisions](Records-and-Decisions)
 - [Full-text reading room](Reading)
 
 ## Businesses

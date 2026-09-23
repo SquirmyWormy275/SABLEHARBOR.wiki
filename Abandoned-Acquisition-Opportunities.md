@@ -21,16 +21,6 @@ For failed research and recovery projects rather than acquisition opportunities,
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: False start 1 — Cedar Junction processing asset](#source-false-start-1--cedar-junction-processing-asset)
-- [Initial thesis — November 6, 2023](#initial-thesis--november-6-2023)
-- [Evidence excerpts and changes in belief](#evidence-excerpts-and-changes-in-belief)
-- [Kill criteria, dissent and decision](#kill-criteria-dissent-and-decision)
-- [After-action note](#after-action-note)
-- [Source: False start 2 — Juniper Mesa uranium property](#source-false-start-2--juniper-mesa-uranium-property)
-- [Initial proposition — March 4, 2024](#initial-proposition--march-4-2024)
-- [Evidence register](#evidence-register)
-- [Decision and preserved disagreement](#decision-and-preserved-disagreement)
-- [After-action lesson](#after-action-lesson)
 
 </details>
 
@@ -50,15 +40,19 @@ An abandoned opportunity is not a current operating business, an acquired proper
 - [Glasshouse, Wallaby and failed experiments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
 - [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: False start 1 — Cedar Junction processing asset
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/05_FALSE_START_CEDAR_JUNCTION.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/05_FALSE_START_CEDAR_JUNCTION.md)
 
 **Document ID:** SH-PS-FS-001 | **Version:** 1.0.0
 **Event/effective date:** 2024-02-16 | **Available to case company:** 2024-02-16
@@ -98,13 +92,11 @@ The commercial sponsor's February 12 dissent favored buying an option while pric
 
 Vilander wrote that he had mistaken strategic position for transferable capability. Management remembered the willingness to kill his own proposal. The remaining uncertainty was whether another owner with an existing qualified team could succeed; the evidence did not prove the property worthless to everyone. The consequence for later diligence was concrete: separate asset price, liability exposure, capability, customer qualification and time to cash before declaring a bottleneck investable.
 
-Related records: [original Problem Book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md), [Juniper Mesa](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
+Related records: [original Problem Book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md), [Juniper Mesa](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
 
 ### Source: False start 2 — Juniper Mesa uranium property
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/06_FALSE_START_JUNIPER_MESA.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/06_FALSE_START_JUNIPER_MESA.md)
 
 **Document ID:** SH-PS-FS-002 | **Version:** 1.0.0
 **Event/effective date:** 2024-06-14 | **Available to case company:** 2024-06-14
@@ -144,5 +136,7 @@ Kill criteria were: no purchase on a production date dependent on unheld rights;
 
 The positive change was earlier specialist involvement. The remaining weakness was treating entry price as the whole economic exposure. The next case had to show a path through permissions, representative processing evidence, construction/rehabilitation scope and a funded schedule. For Red Wash, existing infrastructure would count only if condition and operating access survived inspection. “Brownfield” became a question about usable capability, not a shortcut to low risk.
 
-Related records: [Cedar Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset), [Salt Rim](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/07_FALSE_START_SALT_RIM.md), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
+Related records: [Cedar Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset), [Salt Rim](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/07_FALSE_START_SALT_RIM.md), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
 
+</details>
+<!-- supporting-records:end -->

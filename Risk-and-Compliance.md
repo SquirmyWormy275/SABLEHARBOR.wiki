@@ -1,6 +1,6 @@
 # Risk & Compliance
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,32 +11,17 @@ Risk & Compliance maintains enterprise risk visibility, coordinates policy and c
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT](#source-sable-harbor--corporate-headquarters-closeout)
-- [4. Risk & Compliance](#4-risk--compliance)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
 ## Reading guide
 
 Risk & Compliance helps management see exposure, coordinate policies and maintain workable controls. The assessment material is useful when its requested evidence, actual evidence and unresolved review tasks are kept distinct.
-
-
-## In-depth reading
-
-### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
-
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
-
-### 4. Risk & Compliance
-
-Risk and Compliance are one combined management function under the mundane name **Risk & Compliance**. It maintains workable compliance architecture, enterprise risk visibility, policy/control coordination, CCF stewardship, and escalation where exposure exceeds accepted boundaries. Management owns risk and controls. Risk & Compliance does not become Internal Audit, J2, or an internal police force.
 
 ## Read and use the records
 
@@ -51,9 +36,9 @@ Risk and Compliance are one combined management function under the mundane name 
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Risk & Compliance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Risk & Compliance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
 
@@ -70,4 +55,23 @@ Reference assessments retain unexecuted procedures and evidence gaps. Control ma
 - [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
 - [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
 
-Related reading describes useful connections, not additional reporting lines.
+## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
+### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
+
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+
+### 4. Risk & Compliance
+
+Risk and Compliance are one combined management function under the mundane name **Risk & Compliance**. It maintains workable compliance architecture, enterprise risk visibility, policy/control coordination, CCF stewardship, and escalation where exposure exceeds accepted boundaries. Management owns risk and controls. Risk & Compliance does not become Internal Audit, J2, or an internal police force.
+
+</details>
+<!-- supporting-records:end -->

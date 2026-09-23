@@ -4,14 +4,14 @@ Blackridge is a separate case, not a Sable Harbor subsidiary. Its 2015 mine/ente
 
 | Reader task | Open |
 |---|---|
-| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
-| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
+| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
+| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
 | Understand accounting and model scope | [Accounting policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies), [financial model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) |
-| Query the small committed starting database | [m00 SQLite](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
+| Query the small committed starting database | [m00 SQLite](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
 | Build the larger 2015 data population | [Blackridge build instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Enterprise-Data-Foundation-V0.1.0) |
 | Understand dated evidence access | [Snapshot guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide) |
 
-Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
+Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
 
 The workbook is a generated interface and the case database is its own structured source. A workbook row or preview is not an independently obtained mine record. Keep profile, seed, period and dataset version with any analysis. This page introduces no new distribution release and no new financial assumptions.
 
@@ -24,7 +24,6 @@ The workbook is a generated interface and the case database is its own structure
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: Blackridge Financial Model Guide](#source-blackridge-financial-model-guide)
 
 </details>
 
@@ -44,18 +43,24 @@ Blackridge is not a Sable Harbor subsidiary. The committed m00 database is not t
 - [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
 - [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Blackridge Financial Model Guide
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
 
 Monthly revenue and operating costs arise from deterministic activity drivers and post as balanced
 double-entry journals. Four statement surfaces are populated for all twelve months. Phase 4's
 year-end impairment is calculated as the positive difference between a $312.40 million carrying
 amount and $260.35 million recoverable amount, producing $52.05 million and its balanced journal.
 
+</details>
+<!-- supporting-records:end -->

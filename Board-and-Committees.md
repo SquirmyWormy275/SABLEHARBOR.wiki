@@ -1,6 +1,6 @@
 # Board and committees
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,19 +11,11 @@ The Board oversees management, appoints senior leadership and approves reserved 
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — BOARD AND CAPITAL GOVERNANCE](#source-sable-harbor--board-and-capital-governance)
-- [2026 board](#2026-board)
-- [Director biographies](#director-biographies)
-- [Evolution](#evolution)
-- [Financing record](#financing-record)
-- [Standing committees and charters](#standing-committees-and-charters)
-- [Conflict integrity](#conflict-integrity)
-- [Supersession](#supersession)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -31,14 +23,49 @@ The Board oversees management, appoints senior leadership and approves reserved 
 
 Use this page to distinguish oversight from day-to-day operating authority. The committee charters explain which questions go to which committee; dated minutes and consents explain what was actually ratified.
 
+## Read and use the records
+
+- [Current Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) — Read the current membership and governance rules before older financing proposals.
+- [Five committee charters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committee-Charters) — Find each committee’s remit and authority.
+- [Board minutes and written consents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records) — Read the dated financing, committee and institutional ratification records.
+- [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026) — Follow changes between 2016 and 2026.
+- [Board publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
+- [Board and committee register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-board-committees.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+
+## What remains unknown
+
+Board membership is not an employee census. An oversight remit does not prove that a particular transaction or commitment has been approved. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)
+- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary)
+- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
+- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: SABLE HARBOR — BOARD AND CAPITAL GOVERNANCE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
 **Document ID:** `SH-GOV-BOARD-001`
 **Version:** 1.0.1 | **Effective:** September 2, 2026 | **Revised:** September 6, 2026 | **State:** LOCKED
@@ -46,7 +73,7 @@ Source wording follows. Its dates, qualifications and supersession scope apply; 
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.
@@ -134,34 +161,5 @@ Directors steward Sable Harbor, not appointing capital. Actual or apparent confl
 
 The earlier PROVISIONAL financing/director proposal is retained as historical intellectual record and marked SUPERSEDED. It must not be used as current governance.
 
-## Read and use the records
-
-- [Current Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) — Read the current membership and governance rules before older financing proposals.
-- [Five committee charters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committee-Charters) — Find each committee’s remit and authority.
-- [Board minutes and written consents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records) — Read the dated financing, committee and institutional ratification records.
-- [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026) — Follow changes between 2016 and 2026.
-- [Board publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
-- [Board and committee register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-board-committees.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Board membership is not an employee census. An oversight remit does not prove that a particular transaction or commitment has been approved. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)
-- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary)
-- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

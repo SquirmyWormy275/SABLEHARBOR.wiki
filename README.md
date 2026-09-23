@@ -15,5 +15,7 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to review locally](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki#review-locally)
 <a id="wiki-reading-layer"></a>
 - [Continue to wiki reading layer](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki#wiki-reading-layer)
+<a id="wiki-source-and-publishing"></a>
+- [Continue to wiki source and publishing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki#wiki-source-and-publishing)
 
 </details>

@@ -1,6 +1,6 @@
 # Orientation
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,14 +11,11 @@ Orientation maintains enterprise questions, the Enterprise Intelligence Brief an
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: ORIENTATION — INSTITUTIONAL MENTAL MODEL](#source-orientation--institutional-mental-model)
-- [Vocation and anti-court bargain](#vocation-and-anti-court-bargain)
-- [Coverage](#coverage)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -26,14 +23,49 @@ Orientation maintains enterprise questions, the Enterprise Intelligence Brief an
 
 Orientation helps leaders maintain a shared picture of what is known, what changed and where uncertainty remains. Enterprise questions and briefings provide context for decisions rather than a second chain of command.
 
+## Read and use the records
+
+- [Orientation doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) — Responsibilities, executive/Board proximity and authority limits.
+- [Orientation Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Officer-Profession) — Commissioning, standards and professional constraints.
+- [EIB and enterprise questions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard) — Read the briefing and question-management doctrine.
+- [Orientation reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/publications/SH-J2-ORIENT-001_v1.0.0.pdf) — Controlled PDF.
+- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 24 authorized Orientation billets; distinguish this from earlier approximate commissioned-officer targets.
+- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Grant Kohrs is Head of Orientation; joined in 2020.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Orientation — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+
+## What remains unknown
+
+Board and executive proximity do not confer executive authority. Unnamed appointments and the runtime disclosure boundary retain their explicit limits. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)
+- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
+- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
+- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: ORIENTATION — INSTITUTIONAL MENTAL MODEL
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/ORIENTATION.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/ORIENTATION.md)
 
 **Document ID:** `SH-J2-ORIENT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** EIB, Canon, executive/board/finance placement | **Cross-reference:** `ORIENTATION_OFFICER_PROFESSION.md`; `EIB_AND_ENTERPRISE_QUESTIONS.md`
@@ -58,34 +90,5 @@ Finance embeds observe beliefs becoming numbers while models are built, test own
 
 Orientation orients itself through a named Head/Director and professional challenge, not a steering committee. The Head is first among rigor, not czar of truth.
 
-## Read and use the records
-
-- [Orientation doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) — Responsibilities, executive/Board proximity and authority limits.
-- [Orientation Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Officer-Profession) — Commissioning, standards and professional constraints.
-- [EIB and enterprise questions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard) — Read the briefing and question-management doctrine.
-- [Orientation reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/publications/SH-J2-ORIENT-001_v1.0.0.pdf) — Controlled PDF.
-- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 24 authorized Orientation billets; distinguish this from earlier approximate commissioned-officer targets.
-- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Grant Kohrs is Head of Orientation; joined in 2020.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Orientation — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-j2.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Board and executive proximity do not confer executive authority. Unnamed appointments and the runtime disclosure boundary retain their explicit limits. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)
-- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
-- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
-- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

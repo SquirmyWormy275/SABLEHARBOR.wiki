@@ -1,6 +1,6 @@
 # Quality and technical standards
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 **Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,14 +11,11 @@ This ESS capability maintains common quality requirements and technical standard
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT](#source-sable-harbor--corporate-headquarters-closeout)
-- [2. Enterprise Support Services](#2-enterprise-support-services)
-- [13. Federated professional practices](#13-federated-professional-practices)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -26,14 +23,47 @@ This ESS capability maintains common quality requirements and technical standard
 
 Professional practices steward methods and standards while businesses own their work. Use this distinction when reading technical requirements, qualification evidence and a proposed transfer from research into operations.
 
+## Read and use the records
+
+- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 2 and 13 establish scope and professional-practice boundaries.
+- [ESS doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Quality stewardship within shared support.
+- [Industrial operating material](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Operating-Evidence) — Find business-specific technical constraints and outputs.
+- [Control catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Common-Control-Catalog-V0.1) — Browse accepted framework statements and qualification limits.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Quality and technical standards — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-enterprise-support.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+
+## What remains unknown
+
+Standards stewardship does not establish a separate reporting chain or qualify a prototype for deployment. Business-specific evidence and unresolved technical detail still govern. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow)
+- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle)
+- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
+- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 2. Enterprise Support Services
 
@@ -76,32 +106,5 @@ A business CFO, P&C lead, technologist, or other professional belongs simultaneo
 
 Practice leaders are conveners/stewards, not shadow executives.
 
-## Read and use the records
-
-- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 2 and 13 establish scope and professional-practice boundaries.
-- [ESS doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Quality stewardship within shared support.
-- [Industrial operating material](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Operating-Evidence) — Find business-specific technical constraints and outputs.
-- [Control catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Common-Control-Catalog-V0.1) — Browse accepted framework statements and qualification limits.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Quality and technical standards — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-enterprise-support.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Standards stewardship does not establish a separate reporting chain or qualify a prototype for deployment. Business-specific evidence and unresolved technical detail still govern. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow)
-- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle)
-- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

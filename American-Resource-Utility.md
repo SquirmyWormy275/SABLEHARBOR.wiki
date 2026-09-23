@@ -2,33 +2,22 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/industrial_sources/aru/aru_primary_centered_chat_asset.png" alt="Approved American Resource Utility / BS&T logo" width="280">
 
 American Resource Utility provides railway, terminal, trucking and warehouse services for industrial customers. Blood, Sweat & Tears Railway Company is its separately incorporated railway subsidiary. Taylor, Wamsutter and Rawlins records describe different parts of the operating network.
-
-**Reviewed:** September 12, 2026 · Fictional enterprise; source records control.
 
 <details>
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
 - [Start here](#start-here)
-- [In-depth reading](#in-depth-reading)
-- [Source: American Resource Utility / BS&T — current business dossier](#source-american-resource-utility--bst--current-business-dossier)
-- [Business and output](#business-and-output)
-- [Operating lifecycle](#operating-lifecycle)
-- [Organization and authority](#organization-and-authority)
-- [Financial architecture](#financial-architecture)
-- [Natural records and controls](#natural-records-and-controls)
-- [Executable financial evidence](#executable-financial-evidence)
-- [Remaining boundaries](#remaining-boundaries)
-- [Controlling sources](#controlling-sources)
 - [Organization and people](#organization-and-people)
 - [Operating, legal and control records](#operating-legal-and-control-records)
 - [Finance and accounting practice](#finance-and-accounting-practice)
 - [Places and plans](#places-and-plans)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -38,18 +27,73 @@ Follow freight through railway, truck, terminal and warehouse services, then rec
 
 ## Start here
 
-[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
+[Current business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Letterhead dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/business-lines/publications/SH-BIZ-AMERICAN-RESOURCE-UTILITY-001_v1.1.0.pdf)
 
 The legal chain is Sable Harbor → Sable Harbor Industrial Holdings → ARU → BS&T. Nonrail services are operating businesses within ARU, not additional subsidiaries. The accepted network has 40 unique route miles; route miles and track miles are different measures.
 
+## Organization and people
+
+[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services)
+
+[Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services).
+
+[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-Leadership).
+
+## Operating, legal and control records
+
+| Open | What you will find |
+|---|---|
+| [Industrial reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Choose transaction diligence, accounting, operating analysis or capital planning. |
+| [Legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record) | Read the legal entities and formation/acquisition history. |
+| [Purchase agreement record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Investment-Approval-and-Stock-Purchase-Agreement-Summary) | Inspect the approval and transaction terms. |
+| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
+| [Operating and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Operating-Material-and-Service-Plan) | Read the rail and nonrail service model and capacity boundaries. |
+| [Labor and safety](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Labor-Safety-and-Controlled-Operating-Authority) | Follow qualifications, workforce and operating controls. |
+| [Capital review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review) | Compare logistics choices on consistent demand and investment scope. |
+
+## Finance and accounting practice
+
+Reconcile service volumes and allocated service manifests to revenue and capacity, then examine procurement, payroll, fixed assets and debt. Separate the acquisition enterprise value, stock price, refinancing and parent funding. Monthly reconstructed allocations are not individually observed waybills.
+
+1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
+2. Open `units/american-resource-utility/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts provide the same scoped evidence; SQL is optional.
+3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+
+The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
+
+## Places and plans
+
+| Open | What you will find |
+|---|---|
+| [Network organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bs-and-T-Railway-and-Facilities) | Open the railway/facility grouping and both existing chart pages. |
+| [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Facility-Planning-Source) | Find Taylor, Rawlins and Wamsutter plan scope and structure limitations. |
+
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+
+## What remains unknown
+
+Early railway alignments and detailed engineering remain incomplete. Service availability does not establish uranium custody qualification or authorize a mine spur. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Pale Sun / Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
+- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
+- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
+- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: American Resource Utility / BS&T — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-and-Bs-and-T-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
 
 **Document ID:** `SH-BIZ-AMERICAN-RESOURCE-UTILITY-001`
 **Version:** 1.1.0
@@ -87,7 +131,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -97,59 +141,10 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/source/entities.json)
-- [OPERATING_SCENARIOS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/planning/docs/OPERATING_SCENARIOS.md)
+- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/source/entities.json)
+- [OPERATING_SCENARIOS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/industrial/planning/docs/OPERATING_SCENARIOS.md)
 - [CAPITAL_INVESTMENT_REVIEW.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review)
 
-## Organization and people
-
-[![American Resource Utility / BS&T existing organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/aru-services.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services)
-
-[Read the chart’s text roster, relationship key and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Businesses-and-Services). Grouped functions are not automatically reporting lines, separate companies or additional employees.
-
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility-Leadership) — the current chart preserves unknown joining years rather than inventing them.
-
-## Operating, legal and control records
-
-| Open | What you will find |
-|---|---|
-| [Industrial reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Choose transaction diligence, accounting, operating analysis or capital planning. |
-| [Legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record) | Read the legal entities and formation/acquisition history. |
-| [Purchase agreement record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-Investment-Approval-and-Stock-Purchase-Agreement-Summary) | Inspect the approval and transaction terms. |
-| [Purchase agreement PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/industrial/publications/SH-IND-ARU-SPA-001_v1.0.0.pdf) | Open the existing controlled document publication. |
-| [Operating and service plan](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Operating-Material-and-Service-Plan) | Read the rail and nonrail service model and capacity boundaries. |
-| [Labor and safety](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Labor-Safety-and-Controlled-Operating-Authority) | Follow qualifications, workforce and operating controls. |
-| [Capital review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review) | Compare logistics choices on consistent demand and investment scope. |
-
-## Finance and accounting practice
-
-Reconcile service volumes and allocated service manifests to revenue and capacity, then examine procurement, payroll, fixed assets and debt. Separate the acquisition enterprise value, stock price, refinancing and parent funding. Monthly reconstructed allocations are not individually observed waybills.
-
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
-2. Open `units/american-resource-utility/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts provide the same scoped evidence; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
-
-The [finance successor guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. A workbook is scenario evidence, not an audited financial statement or observed bank record.
-
-## Places and plans
-
-| Open | What you will find |
-|---|---|
-| [Network organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bs-and-T-Railway-and-Facilities) | Open the railway/facility grouping and both existing chart pages. |
-| [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Facility-Planning-Source) | Find Taylor, Rawlins and Wamsutter plan scope and structure limitations. |
-
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
-
-## What remains unknown
-
-Early railway alignments and detailed engineering remain incomplete. Service availability does not establish uranium custody qualification or authorize a mine spur. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Pale Sun / Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
-- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
-- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

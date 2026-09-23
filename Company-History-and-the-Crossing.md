@@ -24,19 +24,6 @@ Use the [dated canon library](https://github.com/SquirmyWormy275/SABLEHARBOR/wik
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE LORE CANON](#source-sable-harbor--corporate-lore-canon)
-- [4.1 Incorporation](#41-incorporation)
-- [4.2 The Forty-Seven Names — 2016](#42-the-forty-seven-names--2016)
-- [4.3 The Customer Is Right Twice — 2017](#43-the-customer-is-right-twice--2017)
-- [4.4 The Spreadsheet That Would Not Die — 2018](#44-the-spreadsheet-that-would-not-die--2018)
-- [6.1 Foundry begins as reusable substrate](#61-foundry-begins-as-reusable-substrate)
-- [6.2 Foundry is not anti-authority](#62-foundry-is-not-anti-authority)
-- [6.3 Operational applications](#63-operational-applications)
-- [6.4 The operating loop](#64-the-operating-loop)
-- [6.5 Product signal in 2019](#65-product-signal-in-2019)
-- [6.6 The Crossing and COVID-19 — 2020](#66-the-crossing-and-covid-19--2020)
-- [6.7 Foundry versus Foundry Field](#67-foundry-versus-foundry-field)
-- [6.8 The 2021 threshold](#68-the-2021-threshold)
 
 </details>
 
@@ -56,15 +43,19 @@ Retrospective narrative is not a contemporaneous incident log or audited financi
 - [Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field)
 - [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 4.1 Incorporation
 
@@ -321,3 +312,5 @@ The company also overreaches in 2021. A large customer receives aggressive commi
 
 ---
 
+</details>
+<!-- supporting-records:end -->

@@ -20,14 +20,6 @@ The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wi
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: SABLE HARBOR — CORPORATE LORE CANON](#source-sable-harbor--corporate-lore-canon)
-- [8.1 The 2023 inventory](#81-the-2023-inventory)
-- [8.2 Project Glasshouse](#82-project-glasshouse)
-- [8.3 Project Mule](#83-project-mule)
-- [8.4 Project Lantern](#84-project-lantern)
-- [8.5 Nadia and the return path into Foundry](#85-nadia-and-the-return-path-into-foundry)
-- [8.6 First language-model experiments](#86-first-language-model-experiments)
-- [11.5 Wallaby](#115-wallaby)
 
 </details>
 
@@ -47,15 +39,19 @@ A named project or incident does not establish a separate company, exact locatio
 - [Klein, Emberline and Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
 - [Abandoned acquisition opportunities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 8.1 The 2023 inventory
 
@@ -182,3 +178,5 @@ Wallaby still dies.
 
 Its value is that the team learns how it was wrong.
 
+</details>
+<!-- supporting-records:end -->

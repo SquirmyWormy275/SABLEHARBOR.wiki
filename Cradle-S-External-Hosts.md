@@ -4,8 +4,8 @@ Kelly Gang Mining and Demotte Reclamation Services operate their own host system
 
 | Host | Cradle interface | Read and inspect |
 |---|---|---|
-| Kelly Gang Mining | Fictional Tasmanian minerals operator; Cradle adds bounded recovery to Stream 17. Host operation remains independent, bypass is available, and material title transfers at the defined capture point. | [Closeout section 3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/kelly-gang-mining__stacked.png), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) |
-| Demotte Reclamation Services | Fictional West Virginia water-treatment operator; Cradle uses a controlled slipstream before ordinary treatment. Treatment/discharge obligations remain with Demotte. | [Closeout section 5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [name/identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/demotte-reclamation-services__primary-horizontal.png) |
+| Kelly Gang Mining | Fictional Tasmanian minerals operator; Cradle adds bounded recovery to Stream 17. Host operation remains independent, bypass is available, and material title transfers at the defined capture point. | [Closeout section 3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/kelly-gang-mining__stacked.png), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) |
+| Demotte Reclamation Services | Fictional West Virginia water-treatment operator; Cradle uses a controlled slipstream before ordinary treatment. Treatment/discharge obligations remain with Demotte. | [Closeout section 5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [name/identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/demotte-reclamation-services__primary-horizontal.png) |
 
 For an evidence review, follow source stream → sample/assay → recovery run → captured material → Bedford batch → downstream acceptance → host settlement. Start with the [Cradle business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle), [operating commercial guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Commercial-Operations-and-Contract-Economics) and [facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0). Source status governs whether a map is context, modelled geometry or an established site record.
 
@@ -22,9 +22,6 @@ Exact price, participation, tonnage and margin in a scenario are numerical assum
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: Project Cradle — external hosts](#source-project-cradle--external-hosts)
-- [Source qualifications](#source-qualifications)
-- [Sources](#sources)
 
 </details>
 
@@ -44,23 +41,27 @@ Host relationships do not establish ownership of the host site. Precise footprin
 - [Facilities and workplace services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facilities-and-Workplace-Services)
 - [Other external and personal relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Other-External-and-Personal-Relationships)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Project Cradle — external hosts
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/charts/external-cradle-hosts.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/charts/external-cradle-hosts.md)
 
 **SH-ORG-EXTERNAL-CRADLE-HOSTS · 2026-09-10 · v1.1.0**
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/external-cradle-hosts.png)
+![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/external-cradle-hosts.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -76,3 +77,5 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 - [docs/canon/CRADLE_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout)
 
+</details>
+<!-- supporting-records:end -->

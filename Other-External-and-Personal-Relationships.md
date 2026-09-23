@@ -4,8 +4,8 @@ Use the [historical/external boundary record](https://github.com/SquirmyWormy275
 
 | Subject | Relationship | Read and inspect |
 |---|---|---|
-| Quality Forest Communications | Eli Hoberg's earlier forestry-communications company; no automatic Sable Harbor acquisition, vendor relationship or opening balance. | [Willow/Klein history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/quality-forest-communications__primary-horizontal.png) |
-| Northstar Minerals, Inc. | External Wyoming Red Wash seller led by Henry Norwood; separate from the ARU sale. | [R2 transaction source](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Record), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Northstar-Minerals-Inc.-Approved-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/northstar-minerals__primary-horizontal.png) |
+| Quality Forest Communications | Eli Hoberg's earlier forestry-communications company; no automatic Sable Harbor acquisition, vendor relationship or opening balance. | [Willow/Klein history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/quality-forest-communications__primary-horizontal.png) |
+| Northstar Minerals, Inc. | External Wyoming Red Wash seller led by Henry Norwood; separate from the ARU sale. | [R2 transaction source](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Record), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Northstar-Minerals-Inc.-Approved-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/northstar-minerals__primary-horizontal.png) |
 | Harrison Vale Partners and Wolf Ridge Holdings | External investors; financing and director relationships do not supply operational vetoes or privileged commercial access. | [Investor chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors), [Board/capital record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
 | Gid's balloon activity | Personal biographical context, not corporate operations. | [Willow/Klein closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [boundary record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) |
 | Corporate service and infrastructure providers | Third parties with separately recorded selection, contract and deployment status. A selected brand is not an installed service or owned building. | [Services register and guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies), [runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) |
@@ -23,7 +23,6 @@ Related: [Cradle hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Crad
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
-- [Source: Historical programs and external counterparties](#source-historical-programs-and-external-counterparties)
 
 </details>
 
@@ -43,15 +42,19 @@ Names and relationship charts do not establish executed supplier contracts, inst
 - [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
 - [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
 
-Related reading describes useful connections, not additional reporting lines.
-
 ## In-depth reading
+
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Historical programs and external counterparties
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/business-lines/HISTORICAL_AND_EXTERNAL_BOUNDARIES.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/business-lines/HISTORICAL_AND_EXTERNAL_BOUNDARIES.md)
 
 **Document ID:** `SH-BIZ-BOUNDARY-001`
 **Version:** 1.0.0
@@ -74,3 +77,5 @@ Sources: current corporate lore; Willow/Klein and Cradle closeouts; September 7 
 
 For a transfer record, retain origin program, receiving cost center, effective date, asset/record identifier, owner acceptance and disposition. For an external counterparty, retain rights, commercial obligations, information boundary and settlement identifier. Neither workflow creates a new legal entity.
 
+</details>
+<!-- supporting-records:end -->

@@ -1,6 +1,6 @@
 # Junction Advisory Group
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION field doctrine; LOCKED establishment.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -11,16 +11,11 @@ JAG sends rotating teams into operating businesses to observe work, collect evid
 <summary>On this page</summary>
 
 - [Reading guide](#reading-guide)
-- [In-depth reading](#in-depth-reading)
-- [Source: JUNCTION ADVISORY GROUP — FIELD DOCTRINE](#source-junction-advisory-group--field-doctrine)
-- [Team philosophy and billet contribution](#team-philosophy-and-billet-contribution)
-- [Deployment compact](#deployment-compact)
-- [Surge and board fact-finding](#surge-and-board-fact-finding)
-- [Willow and closure](#willow-and-closure)
 - [Read and use the records](#read-and-use-the-records)
 - [Organization and identity](#organization-and-identity)
 - [What remains unknown](#what-remains-unknown)
 - [Related reading](#related-reading)
+- [In-depth reading](#in-depth-reading)
 
 </details>
 
@@ -28,14 +23,47 @@ JAG sends rotating teams into operating businesses to observe work, collect evid
 
 JAG brings bounded field support to consequential operating problems. Its deployment compact and handoff requirements explain how a team helps without inheriting the operating owner’s authority.
 
+## Read and use the records
+
+- [JAG field doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) — Team roles, deployment compact, field visits and handoff requirements.
+- [Controlled JAG publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/publications/SH-J2-JAG-001_v1.0.0.pdf) — Reader edition.
+- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — Six active five-person teams: 30 billets within J2.
+- [Education handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — How field lessons become teaching material.
+
+## Organization and identity
+
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+
+[![Junction Advisory Group — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/organization/assets/current/corporate-j2.png)
+
+The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
+
+[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+
+## What remains unknown
+
+Six active five-person teams describe the accepted establishment. That count does not establish every named occupant, visit or completed deployment. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+
+## Related reading
+
+- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
+- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
+- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education)
+- [J2 Headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters)
 
 ## In-depth reading
 
+<!-- supporting-records:start -->
+<details>
+<summary>Supporting records and decision history</summary>
+
+[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+
+Original source text follows. Read each record's date and any later replacement alongside it.
+
 ### Source: JUNCTION ADVISORY GROUP — FIELD DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/JUNCTION_ADVISORY_GROUP.md)
-
-Source wording follows. Its dates, qualifications and supersession scope apply; this reading edition does not resolve open decisions.
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/44cfc127cb9345427c5f3aa334ddad0c7658a892/docs/j2/JUNCTION_ADVISORY_GROUP.md)
 
 **Document ID:** `SH-J2-JAG-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Junction Advisory Group | **Related:** Contact, Judgment, Willow, Education | **Cross-reference:** `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT_OFFICER_PROFESSION.md`; `EDUCATION.md`
@@ -78,32 +106,5 @@ A surge is scoped to conditions and evidence. In a crisis, serious failure, adve
 
 JAG provides a direct route from operating reality to Willow technical support where a bounded experiment or build is appropriate. Willow does not turn the host into an uncontrolled laboratory; JAG does not promise a technical solution before evidence. Closure includes host read-back, evidence transfer to Contact/Judgment, intervention outcome, follow-up ownership, reusable lesson disposition, and Education handoff where warranted.
 
-## Read and use the records
-
-- [JAG field doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) — Team roles, deployment compact, field visits and handoff requirements.
-- [Controlled JAG publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/publications/SH-J2-JAG-001_v1.0.0.pdf) — Reader edition.
-- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — Six active five-person teams: 30 billets within J2.
-- [Education handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — How field lessons become teaching material.
-
-## Organization and identity
-
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
-
-[![Junction Advisory Group — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/594f96fe598fabe7577249ff1524565777fdcb61/docs/organization/assets/current/corporate-j2.png)
-
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Six active five-person teams describe the accepted establishment. That count does not establish every named occupant, visit or completed deployment. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
-
-## Related reading
-
-- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
-- [Contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact)
-- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education)
-- [J2 Headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters)
-
-Related reading describes useful connections, not additional reporting lines.
+</details>
+<!-- supporting-records:end -->

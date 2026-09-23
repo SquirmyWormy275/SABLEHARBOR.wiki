@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,7 +8,7 @@ J2 is Sable Harbor's internal intelligence, judgment, orientation, education, an
 
 ## Current leadership
 
-The [September 10 appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) establish six current leaders and company joining years. See the [people chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership) and [structured roster](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/structured/j2_leadership_2026-09-10.json). Remaining deputies, the Chief of Staff and exact appointment histories remain open.
+The [September 10 appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) establish six current leaders and company joining years. See the [people chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership) and [structured roster](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/structured/j2_leadership_2026-09-10.json). Remaining deputies, the Chief of Staff and exact appointment histories remain open.
 
 ## Controlled package
 
@@ -22,8 +22,8 @@ The [September 10 appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/w
 - [EIB and edge reporting](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard)
 - [Information access doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Information-Access-Doctrine)
 - [Alexandria foundation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Foundation)
-- Machine records: [Pinakes registry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/structured/pinakes_portals.json) and [Daedalus doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/structured/daedalus_policy.json)
-- Controlled PDFs: [publications](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/j2/publications)
-- Phase 2 source-to-doctrine coverage: [`../internal/COVERAGE_AUDIT_PHASE2.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/ddca0d93b16c743e90ce5ac3f9cc74fb74ec6d1f/docs/internal/COVERAGE_AUDIT_PHASE2.md)
+- Machine records: [Pinakes registry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/structured/pinakes_portals.json) and [Daedalus doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/structured/daedalus_policy.json)
+- Controlled PDFs: [publications](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/594f96fe598fabe7577249ff1524565777fdcb61/docs/j2/publications)
+- Phase 2 source-to-doctrine coverage: [`../internal/COVERAGE_AUDIT_PHASE2.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/594f96fe598fabe7577249ff1524565777fdcb61/docs/internal/COVERAGE_AUDIT_PHASE2.md)
 
 Canonical corporate integration is in `docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md`; governance doctrine is under `docs/governance/`. Approved J2 identity assets remain under `assets/brand/`.

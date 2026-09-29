@@ -187,6 +187,10 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to enterpriseoperations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperations)
 <a id="enterpriseoperationsdocs"></a>
 - [Continue to enterpriseoperationsdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsdocs)
+<a id="enterpriseoperationsportal_2027_common_boundary"></a>
+- [Continue to enterpriseoperationsportal_2027_common_boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsportal_2027_common_boundary)
+<a id="enterpriseoperationsportal_2027_reference_controls"></a>
+- [Continue to enterpriseoperationsportal_2027_reference_controls](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsportal_2027_reference_controls)
 <a id="enterpriseoperationspublications"></a>
 - [Continue to enterpriseoperationspublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationspublications)
 <a id="finance-transactions-and-operating-cases"></a>

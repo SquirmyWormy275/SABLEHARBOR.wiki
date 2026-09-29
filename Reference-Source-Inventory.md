@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/ccf/assurance/reference_data/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/enterprise/ccf/assurance/reference_data/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 

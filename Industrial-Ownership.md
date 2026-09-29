@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/charts/industrial-ownership.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/organization/charts/industrial-ownership.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Each connector represents 100% equity ownership.
 
-![Industrial ownership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/industrial-ownership.png)
+![Industrial ownership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/organization/assets/current/industrial-ownership.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/industrial-ownership.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/organization/assets/current/industrial-ownership.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Owner | Owned entity | Relationship |
 | --- | --- | --- |
@@ -40,4 +40,4 @@ Each connector represents 100% equity ownership.
 
 ## Sources
 
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/industrial/source/entities.json)
+- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/industrial/source/entities.json)

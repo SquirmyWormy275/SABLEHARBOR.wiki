@@ -27,6 +27,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialcompletion](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialcompletion)
 <a id="geospatialdocs"></a>
 - [Continue to geospatialdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialdocs)
+<a id="geospatialengineering_review"></a>
+- [Continue to geospatialengineering_review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialengineering_review)
 <a id="geospatialfacilities"></a>
 - [Continue to geospatialfacilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialfacilities)
 <a id="geospatialfacilitiescoverage"></a>
@@ -119,5 +121,7 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialsourcescanon_snapshotred_washdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialsourcescanon_snapshotred_washdocs)
 <a id="geospatialsourcescanon_snapshotred_washlogistics"></a>
 - [Continue to geospatialsourcescanon_snapshotred_washlogistics](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialsourcescanon_snapshotred_washlogistics)
+<a id="geospatialsuccessor_20260928"></a>
+- [Continue to geospatialsuccessor_20260928](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialsuccessor_20260928)
 
 </details>

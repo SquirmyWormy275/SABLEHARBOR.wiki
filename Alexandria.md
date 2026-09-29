@@ -1,6 +1,6 @@
 # Alexandria institutional environment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/fbbdff203c03871fee1a3db876b4b91517903462/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 **Canon state:** LOCKED DIRECTION institutional environment; runtime design has separate accepted scope.<br>
 **Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
@@ -30,15 +30,15 @@ Alexandria preserves records, provenance and the history of what the institution
 - [Pinakes portal doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pinakes-Portal-and-Human-UX) — Human navigation and portal responsibilities.
 - [Temporal integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Temporal-Integrity) — Separate event, record, access and institutional knowledge dates.
 - [Institutional catalog query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Institutional-Catalog-Query-Guide) — Use the existing generated database without treating it as new canon.
-- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
+- [Institutional SQLite index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/internal/institutional_catalog.sqlite3) — Download the queryable institutional document index.
 - [Current runtime design](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Later accepted hosting and runtime implementation records.
-- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
+- [Controlled charter PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/j2/publications/SH-J2-ALX-001_v1.0.1.pdf) — Reader edition.
 
 ## Organization and identity
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Systems-and-Publications) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Systems-and-Publications) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/organization/assets/current/corporate-alexandria.png)
+[![Alexandria institutional environment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/corporate-alexandria.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/corporate-alexandria.png)
 
 The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
 
@@ -67,12 +67,12 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: ALEXANDRIA CHARTER: TEMPORAL INTEGRITY, PROVENANCE, AND LINEAGE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
 
 **Document ID:** `SH-J2-ALX-001` | **Version:** 1.0.1 | **Revised:** September 6, 2026 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** temporal integrity, provenance, connection, search | **Cross-reference:** `TEMPORAL_INTEGRITY.md`; `PROVENANCE_AND_LINEAGE.md`; `INSTITUTIONAL_MEMORY_AND_CONNECTION.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3dd5e15f58d39b28291782bde5bf4dbf3744a03e/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
 
 Alexandria **preserves** what Sable Harbor believed, when, why, and what changed; **connects** questions, evidence, judgments, decisions, outcomes, finance, business lines, JAG, and learning; and **orients** users to what is current, disputed, unresolved, historical, or superseded. Machine suggestions never silently become facts.
 

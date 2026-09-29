@@ -209,6 +209,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to industrialplanningpublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#industrialplanningpublications)
 <a id="industrialpublications"></a>
 - [Continue to industrialpublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#industrialpublications)
+<a id="industrialsuccessorsrail_2026_09_29"></a>
+- [Continue to industrialsuccessorsrail_2026_09_29](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#industrialsuccessorsrail_2026_09_29)
 <a id="industrialtransaction"></a>
 - [Continue to industrialtransaction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#industrialtransaction)
 <a id="red_wash"></a>

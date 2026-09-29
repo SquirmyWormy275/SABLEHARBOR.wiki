@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/charts/people-bst.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/charts/people-bst.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![Blood, Sweat & Tears Railway](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/people-bst.png)
+![Blood, Sweat & Tears Railway](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/people-bst.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/people-bst.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/people-bst.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Years identify service with the original employer; group acquisition was in 2026.
 
@@ -32,4 +32,4 @@ Years identify service with the original employer; group acquisition was in 2026
 
 ## Sources
 
-- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)
+- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)

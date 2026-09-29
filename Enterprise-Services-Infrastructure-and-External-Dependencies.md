@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -25,12 +25,12 @@ This package turns the September 9 decisions into a populated service inventory,
 
 | File | Contents |
 |---|---|
-| [Service register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/services.json) | 57 service records, actual work, accountable roles, business recipients, sourcing, linked support, dependencies and CCF controls. |
-| [Internal support register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/components.json) | 49 teams/functions, facilities and environments. Design requirements are separated from existing functions and unknown occupied capacity. |
-| [External counterparty/dependency register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/counterparties.json) | Four source-named parties and 49 service-dependency requirements. Unselected suppliers remain null; internal ARU-to-Red Wash service is separately identified. |
-| [Workload and recovery requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/workloads.json) | All six hosting classes; proposed demand, recovery targets, dependency order and failure-domain tests. |
-| [Economics and transition inputs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/economics.json) | Explicit synthetic rates, workloads, seat mix, staff-effort assumptions, asset lives, alternatives, sensitivities, exclusions and staged ownership gates. |
-| [Source inventory and finance extract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/source/provenance.json) | Reviewed main/PR revisions, source paths/blob checks, states and the conditional finance-policy extract. |
+| [Service register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/services.json) | 57 service records, actual work, accountable roles, business recipients, sourcing, linked support, dependencies and CCF controls. |
+| [Internal support register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/components.json) | 49 teams/functions, facilities and environments. Design requirements are separated from existing functions and unknown occupied capacity. |
+| [External counterparty/dependency register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/counterparties.json) | Four source-named parties and 49 service-dependency requirements. Unselected suppliers remain null; internal ARU-to-Red Wash service is separately identified. |
+| [Workload and recovery requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/workloads.json) | All six hosting classes; proposed demand, recovery targets, dependency order and failure-domain tests. |
+| [Economics and transition inputs](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/economics.json) | Explicit synthetic rates, workloads, seat mix, staff-effort assumptions, asset lives, alternatives, sensitivities, exclusions and staged ownership gates. |
+| [Source inventory and finance extract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/source/provenance.json) | Reviewed main/PR revisions, source paths/blob checks, states and the conditional finance-policy extract. |
 
 The service and dependency files use `columns` plus row arrays to keep diffs manageable. Their common defaults are explicit in the same files. The loader expands every field and generates ordinary JSON and CSV registers. `null` means unknown/not approved, not zero or not applicable. Source definitions, expanded exports and database tables have distinct roles; editing generated exports does not change inputs.
 
@@ -65,7 +65,7 @@ Four architecture alternatives use the same logical service demand: cloud-heavy 
 
 Prices are analyst-entered synthetic comparison assumptions, **not researched tariffs, vendor quotes or commitments**. Headcount, demand, growth, license mix, workload effort and numerical recovery targets must be validated before procurement or staffing approval. No preferred architecture is declared cheapest in the real world from this illustrative model.
 
-The [generated comparison](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/generated/comparison.csv) and [report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/generated/REPORT.md) are reproducible examples, not new canon. The full outputs are generated by the CI workflow and attached to its run as build artifacts, not represented as a controlled release package.
+The [generated comparison](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/generated/comparison.csv) and [report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/generated/REPORT.md) are reproducible examples, not new canon. The full outputs are generated by the CI workflow and attached to its run as build artifacts, not represented as a controlled release package.
 
 ## Accounting and workforce safeguards
 
@@ -79,9 +79,9 @@ Capital cash, operating cash, depreciation, net book value, refresh and exit cos
 
 ## Boundaries and next acceptance gates
 
-Read [operating assumptions and acceptance gates](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/enterprise/services/docs/OPERATING_ASSUMPTIONS_AND_GATES.md) before interpreting targets or totals. Particularly important: the local hardware envelope is not a complete resilient OT design; N+1 CPU calculations do not prove storage/GPU redundancy, carrier independence or RTO/RPO; SaaS availability does not establish a customer-controlled recoverable runtime; and immutable online and offline backup controls require separate evidence.
+Read [operating assumptions and acceptance gates](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/enterprise/services/docs/OPERATING_ASSUMPTIONS_AND_GATES.md) before interpreting targets or totals. Particularly important: the local hardware envelope is not a complete resilient OT design; N+1 CPU calculations do not prove storage/GPU redundancy, carrier independence or RTO/RPO; SaaS availability does not establish a customer-controlled recoverable runtime; and immutable online and offline backup controls require separate evidence.
 
-Authority remains with the [sourcing decision record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Third-Party-Services-and-Internal-Operations-Sourcing-Decisions), its [scope supplement](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/fbbdff203c03871fee1a3db876b4b91517903462/docs/canon/THIRD_PARTY_SERVICES_IMPLEMENTATION_SCOPE_2026-09-09.md), and accepted Technology/ESS/J2/business doctrine. PR acceptance is distinct from implementing or funding an operating estate.
+Authority remains with the [sourcing decision record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Third-Party-Services-and-Internal-Operations-Sourcing-Decisions), its [scope supplement](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/17c1e02b531436f2e698efeddec63552b69e0475/docs/canon/THIRD_PARTY_SERVICES_IMPLEMENTATION_SCOPE_2026-09-09.md), and accepted Technology/ESS/J2/business doctrine. PR acceptance is distinct from implementing or funding an operating estate.
 
 ## September 11 runtime successor
 

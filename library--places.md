@@ -29,6 +29,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialdocs)
 <a id="geospatialengineering_review"></a>
 - [Continue to geospatialengineering_review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialengineering_review)
+<a id="geospatialengineering_reviewhistorical_alignment_2026_09_29"></a>
+- [Continue to geospatialengineering_reviewhistorical_alignment_2026_09_29](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialengineering_reviewhistorical_alignment_2026_09_29)
 <a id="geospatialfacilities"></a>
 - [Continue to geospatialfacilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialfacilities)
 <a id="geospatialfacilitiescoverage"></a>

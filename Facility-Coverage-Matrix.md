@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/geospatial/facilities/coverage/COVERAGE_MATRIX.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/geospatial/facilities/coverage/COVERAGE_MATRIX.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -11,7 +11,7 @@ Source: current main dff38f04131b8f10cd62b543becb71aec5a7080a. Build command: `p
 The 186 geographic catalog objects remain authoritative geographic IDs. `ORG:`, `SERVICE:` and `GEOMETRY:` keys are census-disposition keys, not newly allocated site IDs. All newly designed building IDs must be allocated by the facility program.
 # Counts
 
-{"catalog_objects": 186, "census_appearances": 907, "classes": {"1": 2, "2": 16, "3": 6, "4": 62, "5": 19, "6": 448, "7": 5, "8": 36}, "coverage_records": 594, "runtime_sites": 3, "service_components": 49}
+{"catalog_objects": 186, "census_appearances": 912, "classes": {"1": 2, "2": 16, "3": 6, "4": 62, "5": 19, "6": 453, "7": 5, "8": 36}, "coverage_records": 599, "runtime_sites": 3, "service_components": 49}
 
 # Required design queue
 
@@ -104,6 +104,6 @@ The 186 geographic catalog objects remain authoritative geographic IDs. `ORG:`, 
 
 # Complete census
 
-Machine-readable appearances, source hashes, aliases, statuses, tenure and unknown temporal/occupancy fields are in [COVERAGE_MATRIX.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/geospatial/facilities/coverage/COVERAGE_MATRIX.json). A class 8 disposition is a placeholder requirement, not permission to drop its atlas record. Class 3 requires concept floors even when measured floor counts remain unknown. Class 4 exempts outdoor, rail and civil assets from architectural floors; the existing network and structure representations remain authoritative.
+Machine-readable appearances, source hashes, aliases, statuses, tenure and unknown temporal/occupancy fields are in [COVERAGE_MATRIX.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/geospatial/facilities/coverage/COVERAGE_MATRIX.json). A class 8 disposition is a placeholder requirement, not permission to drop its atlas record. Class 3 requires concept floors even when measured floor counts remain unknown. Class 4 exempts outdoor, rail and civil assets from architectural floors; the existing network and structure representations remain authoritative.
 
 Foundry, Atlas Meridian and Advisory use accepted shared accommodation (SH-SITE-0017–0019); class 6 avoids multiplying business functions into properties. J2 Education (SH-SITE-0014) retains its separate regional campus identity and intentionally unspecified parcel, distinct from Sacramento day education. All 34 site/component geographic dispositions follow the delegated addendum; remaining class 8 records concern design detail, not renewed fictional location approval. Alexandria retains its existing hosting identity with explicit runtime placement links. Accepted runtime decisions select Switch Reno and IDACORE Boise; provider contracts and assigned cages remain unestablished. Northern Nevada is an acquired synthetic parcel in preconstruction with a separately proposed building/floor concept. Wallaby is historical/killed under the September 6 Cradle closeout despite the earlier catalog OPEN label. Bedford is Fairmont, not the superseded Belle study area.

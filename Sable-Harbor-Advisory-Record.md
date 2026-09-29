@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/README.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -6,7 +6,7 @@
 
 **Status:** controlled professional-services operating system  
 **Primary canon:** [`SH-ADV-ATL-DR-003`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Register-Addendum-Advisory-Tier-1-Operating-System)  
-**Prior closeout:** [`SH-ADV-ATL-DR-002`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-08_ADVISORY.md)
+**Prior closeout:** [`SH-ADV-ATL-DR-002`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-08_ADVISORY.md)
 
 Sable Harbor Advisory is a client-facing professional-services business adjacent to, but institutionally separate from, J2. It uses Atlas Meridian as its AI-native professional substrate and client relationship system. Advisory is organized around consequential matters, one common professional bench, three market-facing practices, outcome/capability economics, durable transfer, elite professional career paths, and strict protection against using J2 as a commercial feeder.
 
@@ -26,7 +26,7 @@ The practice is deliberately designed as a mature professional institution rathe
 
 ## Integrated firm manual
 
-The consolidated executive operating artifact is [`SABLE_HARBOR_ADVISORY_FIRM_MANUAL_2026-09-09.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/SABLE_HARBOR_ADVISORY_FIRM_MANUAL_2026-09-09.md). Detailed controlled standards below govern where more specific.
+The consolidated executive operating artifact is [`SABLE_HARBOR_ADVISORY_FIRM_MANUAL_2026-09-09.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/SABLE_HARBOR_ADVISORY_FIRM_MANUAL_2026-09-09.md). Detailed controlled standards below govern where more specific.
 
 ## Practice architecture
 
@@ -40,39 +40,39 @@ All three practices draw from one common bench. The problem determines the team.
 
 | Document | Purpose |
 |---|---|
-| [Operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/OPERATING_MODEL.md) | Business architecture, practices, common bench, engagement lifecycle and client promise |
+| [Operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/OPERATING_MODEL.md) | Business architecture, practices, common bench, engagement lifecycle and client promise |
 | [Matter governance and economics](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Governance-and-Economics) | Acceptance, accountability, Value Office, professional review and matter economics |
-| [Firm governance and professional hierarchy](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/FIRM_GOVERNANCE_AND_PROFESSIONAL_HIERARCHY.md) | President, dual ladders, practice leadership, matter roles, promotion and governance forums |
-| [Talent, mobility and carry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/TALENT_MOBILITY_AND_CARRY.md) | External/operating-line recruiting, J2 firewall, carry eligibility and Orientation professional path |
-| [Carry plan standard](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/CARRY_PLAN_STANDARD.md) | Carry pool, hurdle, units, vesting, distributions, leaver treatment, clawback and governance boundary |
-| [Talent development and performance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/TALENT_DEVELOPMENT_AND_PERFORMANCE_STANDARD.md) | Recruiting profiles, apprenticeship, performance, promotion, compensation and workload discipline |
-| [Client acceptance, conflicts and independence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/CLIENT_ACCEPTANCE_CONFLICTS_AND_INDEPENDENCE.md) | Competitor conflicts, Sable Harbor operating-business boundary, J2 firewall and outcome-fee independence |
-| [Quality, risk and ethics manual](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/QUALITY_RISK_AND_ETHICS_MANUAL.md) | Q1–Q4 quality tiers, review, evidence, AI/model risk, error correction, complaints and annual quality reporting |
-| [Commercial contracting and pricing](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/COMMERCIAL_CONTRACTING_AND_PRICING_STANDARD.md) | Matter classes, target bands, 60/40 default, capability/decision pricing, procurement and dispute mechanics |
-| [Synthetic matter pricing red team](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/SYNTHETIC_MATTER_PRICING_RED_TEAM.md) | Twelve synthetic cases testing where the pricing model works, breaks or should use another instrument |
+| [Firm governance and professional hierarchy](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/FIRM_GOVERNANCE_AND_PROFESSIONAL_HIERARCHY.md) | President, dual ladders, practice leadership, matter roles, promotion and governance forums |
+| [Talent, mobility and carry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/TALENT_MOBILITY_AND_CARRY.md) | External/operating-line recruiting, J2 firewall, carry eligibility and Orientation professional path |
+| [Carry plan standard](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/CARRY_PLAN_STANDARD.md) | Carry pool, hurdle, units, vesting, distributions, leaver treatment, clawback and governance boundary |
+| [Talent development and performance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/TALENT_DEVELOPMENT_AND_PERFORMANCE_STANDARD.md) | Recruiting profiles, apprenticeship, performance, promotion, compensation and workload discipline |
+| [Client acceptance, conflicts and independence](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/CLIENT_ACCEPTANCE_CONFLICTS_AND_INDEPENDENCE.md) | Competitor conflicts, Sable Harbor operating-business boundary, J2 firewall and outcome-fee independence |
+| [Quality, risk and ethics manual](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/QUALITY_RISK_AND_ETHICS_MANUAL.md) | Q1–Q4 quality tiers, review, evidence, AI/model risk, error correction, complaints and annual quality reporting |
+| [Commercial contracting and pricing](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/COMMERCIAL_CONTRACTING_AND_PRICING_STANDARD.md) | Matter classes, target bands, 60/40 default, capability/decision pricing, procurement and dispute mechanics |
+| [Synthetic matter pricing red team](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/SYNTHETIC_MATTER_PRICING_RED_TEAM.md) | Twelve synthetic cases testing where the pricing model works, breaks or should use another instrument |
 | [Matter delivery playbook](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Delivery-Playbook) | Qualify → Frame → Mobilize → Investigate/Build → Intervene → Prove → Transfer/Close |
-| [IP, data and method transfer](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/IP_DATA_AND_METHOD_TRANSFER_STANDARD.md) | Client-owned/licensed/reserved/restricted classes and practice-specific transfer rules |
+| [IP, data and method transfer](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/IP_DATA_AND_METHOD_TRANSFER_STANDARD.md) | Client-owned/licensed/reserved/restricted classes and practice-specific transfer rules |
 | [Legal and contracting term sheet](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Legal-and-Contracting-Term-Sheet) | Required MSA/SOW/Atlas/Outcome/Transfer contract architecture for counsel implementation |
-| [Financial operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/ADVISORY_FINANCIAL_OPERATING_MODEL.md) | Revenue streams, matter P&L, backlog, capacity, reserves, compensation and management reporting |
-| [Client portfolio and market development](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/CLIENT_PORTFOLIO_AND_MARKET_DEVELOPMENT_STANDARD.md) | Target clients, account/pursuit governance, credentials, thought leadership, pipeline and cross-sell |
-| [Knowledge, method and case learning](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/KNOWLEDGE_METHOD_AND_CASE_LEARNING_STANDARD.md) | Institutional learning, method ownership, cross-matter rights, sanitized case library and expert locator |
-| [Expert network and third parties](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/EXPERT_NETWORK_AND_THIRD_PARTY_STANDARD.md) | Experts, subcontractors, technical providers, diligence, access, independence and continuity |
-| [Management scorecard and annual planning](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/MANAGEMENT_SCORECARD_AND_ANNUAL_PLANNING.md) | Monthly scorecard, annual plan, scenarios, practice planning and enterprise reporting |
+| [Financial operating model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/ADVISORY_FINANCIAL_OPERATING_MODEL.md) | Revenue streams, matter P&L, backlog, capacity, reserves, compensation and management reporting |
+| [Client portfolio and market development](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/CLIENT_PORTFOLIO_AND_MARKET_DEVELOPMENT_STANDARD.md) | Target clients, account/pursuit governance, credentials, thought leadership, pipeline and cross-sell |
+| [Knowledge, method and case learning](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/KNOWLEDGE_METHOD_AND_CASE_LEARNING_STANDARD.md) | Institutional learning, method ownership, cross-matter rights, sanitized case library and expert locator |
+| [Expert network and third parties](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/EXPERT_NETWORK_AND_THIRD_PARTY_STANDARD.md) | Experts, subcontractors, technical providers, diligence, access, independence and continuity |
+| [Management scorecard and annual planning](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/MANAGEMENT_SCORECARD_AND_ANNUAL_PLANNING.md) | Monthly scorecard, annual plan, scenarios, practice planning and enterprise reporting |
 | [Atlas Meridian professional platform](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian-Professional-Platform-and-Client-System) | Product/advisory boundary, client/professional planes, portal, agent constellations and transfer |
 | [Atlas Meridian commercial product standard](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian-Commercial-Product-Standard) | Editions, tenant model, connectors, agent packaging, evaluation, support, security, export and licensing |
-| [Executive memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/SABLE_HARBOR_ADVISORY_EXECUTIVE_MEMORANDUM_2026-09-08.md) | Partner-committee-level summary of the original operating-model closeout |
-| [Letterhead executive brief](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/SABLE_HARBOR_ADVISORY_EXECUTIVE_BRIEF_2026-09-08.svg) | US-Letter visual business artifact using the established Advisory letterhead system |
+| [Executive memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/SABLE_HARBOR_ADVISORY_EXECUTIVE_MEMORANDUM_2026-09-08.md) | Partner-committee-level summary of the original operating-model closeout |
+| [Letterhead executive brief](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/SABLE_HARBOR_ADVISORY_EXECUTIVE_BRIEF_2026-09-08.svg) | US-Letter visual business artifact using the established Advisory letterhead system |
 
 ## Controlled templates
 
 | Template | Use |
 |---|---|
 | [`SH-ADV-TPL-001`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Acceptance-Form) | Matter acceptance disposition |
-| [`SH-ADV-TPL-002`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/templates/MATTER_CHARTER_TEMPLATE.md) | Matter charter / problem and authority definition |
-| [`SH-ADV-TPL-003`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/templates/OUTCOME_SCHEDULE_TEMPLATE.md) | Measurable-value baseline, attribution and payout schedule |
+| [`SH-ADV-TPL-002`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/templates/MATTER_CHARTER_TEMPLATE.md) | Matter charter / problem and authority definition |
+| [`SH-ADV-TPL-003`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/templates/OUTCOME_SCHEDULE_TEMPLATE.md) | Measurable-value baseline, attribution and payout schedule |
 | [`SH-ADV-TPL-004`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Transfer-Certificate) | Client capability/IP/data transfer certification |
 | [`SH-ADV-TPL-005`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Independent-Review-Memorandum) | Independent professional review and dissent record |
-| [`SH-ADV-TPL-006`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/54dd6a46bd386475e7d5ea170d7419f80ae89d0a/docs/advisory/templates/PROPOSAL_TEMPLATE.md) | External client proposal skeleton for letterhead rendering |
+| [`SH-ADV-TPL-006`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/advisory/templates/PROPOSAL_TEMPLATE.md) | External client proposal skeleton for letterhead rendering |
 
 ## Controlling principles
 

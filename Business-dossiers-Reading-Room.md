@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read what each business produces, how its work moves and which financial and control records support it. Business-line relationships and legal ownership remain distinct.
+Read about each business’s work and the financial and control records behind it.
 
 ## Read the records
 

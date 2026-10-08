@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/controls/RUNTIME_CONTROL_AND_EVIDENCE_MATRIX_2026-09-11.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/controls/RUNTIME_CONTROL_AND_EVIDENCE_MATRIX_2026-09-11.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Runtime Control and Evidence Matrix — Reno / Boise / Northern Nevada
 

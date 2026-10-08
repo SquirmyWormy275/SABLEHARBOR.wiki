@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # SABLE HARBOR — BOARD AND CAPITAL GOVERNANCE
 
@@ -10,7 +10,7 @@
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.

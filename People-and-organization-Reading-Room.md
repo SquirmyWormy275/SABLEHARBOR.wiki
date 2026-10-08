@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read chart rosters and source qualifications alongside the images. Named people, authorized billets, business lines and legal entities are different populations and relationships.
+Explore organization charts, people and recorded roles. The rosters explain the relationships shown in each image.
 
 ## Read the records
 

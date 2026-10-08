@@ -9,10 +9,16 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#what-remains-unknown)
+<a id="collecting-evidence"></a>
+- [Continue to collecting evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#collecting-evidence)
 <a id="contact"></a>
 - [Continue to contact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#contact)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#documents)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact#organization-and-identity)
 <a id="read-and-use-the-records"></a>

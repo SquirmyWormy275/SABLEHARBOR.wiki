@@ -15,10 +15,16 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#what-remains-unknown)
 <a id="chief-of-ess"></a>
 - [Continue to chief of ess](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#chief-of-ess)
+<a id="common-methods-and-technical-standards"></a>
+- [Continue to common methods and technical standards](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#common-methods-and-technical-standards)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#documents)
 <a id="ess-functions"></a>
 - [Continue to ess functions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#ess-functions)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards#organization-and-identity)
 <a id="quality-and-technical-standards"></a>

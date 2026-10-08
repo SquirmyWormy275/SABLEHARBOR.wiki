@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/reader/exercises/INVOICE.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/exercises/INVOICE.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Follow one Foundry Field invoice into the ledger
 
@@ -19,7 +19,7 @@ Use `INV-base-FF-003-TERM-0`, customer `SYN-CUSTOMER-003`, contract `FF-003`, te
 
 ## Open the accepted packet
 
-Start at the [accepted packet index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/README.md), then download its [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) and [Excel workbook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx). The [Markdown packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) is readable directly on GitHub. The [acceptance record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) applies to these exact files; their frozen draft wording is historical.
+Start at the [accepted packet index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/README.md), then download its [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) and [Excel workbook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx). The [Markdown packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) is readable directly on GitHub. The [acceptance record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) applies to these exact files; their frozen draft wording is historical.
 
 | Exact workbook sheet | Use it for |
 |---|---|
@@ -29,7 +29,7 @@ Start at the [accepted packet index](https://github.com/SquirmyWormy275/SABLEHAR
 | Journal | Trace the six included events to twelve journal lines |
 | Reconciliation | Inspect the supplied formulas after making your own movement schedule |
 
-The [source extract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/SH-FIN-HUMAN-001/source.json) preserves all original columns and native IDs. It is optional deeper evidence; the worksheet views are sufficient for the core exercise.
+The [source extract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/SH-FIN-HUMAN-001/source.json) preserves all original columns and native IDs. It is optional deeper evidence; the worksheet views are sufficient for the core exercise.
 
 ## Work through it
 

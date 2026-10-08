@@ -1,49 +1,46 @@
 # Judgment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
-**Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.<br>
-**Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-Judgment Officers investigate defined company problems, test explanations against evidence and maintain living Problem Books. Judgment Watch screens and connects incoming material without taking ownership of resulting cases.
+Judgment Officers investigate defined problems and test possible explanations against evidence. Their living Problem Books preserve the question, sources, alternatives, reasoning and dissent. Judgment Watch screens incoming material and connects it with relevant work; the assigned officer owns the investigation.
+
+<a id="reading-guide"></a>
+<a id="what-remains-unknown"></a>
 
 <details>
 <summary>On this page</summary>
 
-- [Reading guide](#reading-guide)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [What remains unknown](#what-remains-unknown)
+- [Investigating a company problem](#investigating-a-company-problem)
+- [Documents](#documents)
+- [Organization](#organization)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
 
 </details>
 
-## Reading guide
+## Investigating a company problem
 
-Judgment investigates a defined problem, records evidence and alternatives, and preserves serious challenge and dissent. The Problem Book makes the reasoning legible without turning an investigation into executive authority.
+Investigations inform decisions by the responsible executive or operating owner. The personnel records identify appointments, and source permissions govern which records an officer can inspect.
 
-## Read and use the records
+<a id="read-and-use-the-records"></a>
+
+## Documents
 
 - [Judgment doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) — Commissions, Problem Books, challenge, dissent and closure.
 - [Judgment Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Officer-Profession) — Professional responsibilities and working practice.
-- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
+- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 42 authorized Judgment billets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Anika Trish is Head of Judgment; joined in 2021.
 
-## Organization and identity
+<a id="organization-and-identity"></a>
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+## Organization
 
-[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-j2.png)
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-A documented profession does not supply unnamed occupants or complete appointment histories. Source-access and runtime enforcement questions remain separate. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-j2.png)
 
 ## Related reading
 
@@ -51,6 +48,14 @@ A documented profession does not supply unnamed occupants or complete appointmen
 - [Orientation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation)
 - [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group)
 - [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
+
+<details>
+<summary>About this article</summary>
+
+**Canon state:** LOCKED DIRECTION doctrine; LOCKED establishment and current leadership.
+**Reviewed:** October 7, 2026. Supporting documents retain their own dates and status.
+
+</details>
 
 ## In-depth reading
 
@@ -64,7 +69,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: JUDGMENT — PROBLEM OWNERSHIP DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/j2/JUDGMENT.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/j2/JUDGMENT.md)
 
 **Document ID:** `SH-J2-JUDGMENT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Judgment | **Related:** Judgment Officers, Contact, Orientation | **Cross-reference:** `JUDGMENT_OFFICER_PROFESSION.md`; `CONTACT.md`

@@ -1,50 +1,47 @@
 # Office of the General Counsel
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-OGC provides legal advice and manages corporate legal affairs. Corporate Secretary sits within OGC and handles formal corporate records and Board mechanics.
+The Office of the General Counsel advises Sable Harbor on lawful ways to do business and manages its legal affairs. The Corporate Secretary sits within the office and handles Board processes and formal corporate records. The accountable manager makes the business decision with that advice.
+
+<a id="reading-guide"></a>
+<a id="what-remains-unknown"></a>
 
 <details>
 <summary>On this page</summary>
 
-- [Reading guide](#reading-guide)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [What remains unknown](#what-remains-unknown)
+- [Advice, agreements and corporate affairs](#advice-agreements-and-corporate-affairs)
+- [Documents](#documents)
+- [Organization](#organization)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
 
 </details>
 
-## Reading guide
+## Advice, agreements and corporate affairs
 
-Legal identifies lawful paths and explains legal constraints; the accountable manager retains the business decision. Read the authority and transaction sources before treating a draft, an approval or an execution record as interchangeable.
+The [transaction guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) connects agreements with approvals, obligations and accounting support. Draft terms, company approvals and signed instruments have different roles; the guide identifies the execution evidence available for each case.
 
-## Read and use the records
+<a id="read-and-use-the-records"></a>
 
-- [Complete legal source editions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/legal/full-text/README.md) — Read all 56 selected records in full, with PDF, editable HTML, original Markdown and database access. New publication designs await exact-file review.
+## Documents
+
+- [Complete legal source editions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/legal/full-text/README.md) — Read all 56 selected records in full, with PDF, editable HTML, original Markdown and database access. New publication designs await exact-file review.
 - [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Section 3 establishes legal advice and Corporate Secretary responsibilities.
 - [ESS independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — General Counsel standing with the CEO and Board.
 - [Reserved matters and subsidiary autonomy](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reserved-Matters-Escalation-and-Subsidiary-Autonomy) — Find matters requiring enterprise approval.
 - [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary) — Board records and crisis-governance access.
 - [Runtime contract dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules) — Read contract baseline and schedules with their design/execution limits.
 
-## Organization and identity
+<a id="organization-and-identity"></a>
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+## Organization
 
-[![Office of the General Counsel — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Drafts and documented operating choices do not establish signatures, elections, clearances or external legal execution. Issue #18 and the separately owned publication review remain open. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+[![Office of the General Counsel — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -52,6 +49,14 @@ Drafts and documented operating choices do not establish signatures, elections, 
 - [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Risk-and-Compliance)
 - [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory)
 - [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
+
+<details>
+<summary>About this article</summary>
+
+**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.
+**Reviewed:** October 7, 2026. Supporting documents retain their own dates and status.
+
+</details>
 
 ## In-depth reading
 
@@ -65,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 3. OGC doctrine
 

@@ -1,51 +1,47 @@
 # Corporate Secretary
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-Corporate Secretary organizes Board processes, maintains formal corporate records and entity-governance administration, and coordinates the governance aspects of continuity and crisis response.
+The Corporate Secretary arranges Board business, maintains formal corporate records and coordinates entity administration. The office also brings together the governance work for continuity and crisis response: who must be informed, who can act and how decisions are recorded.
+
+<a id="reading-guide"></a>
+<a id="what-remains-unknown"></a>
 
 <details>
 <summary>On this page</summary>
 
-- [Reading guide](#reading-guide)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [What remains unknown](#what-remains-unknown)
+- [Board work and corporate records](#board-work-and-corporate-records)
+- [Documents](#documents)
+- [Organization](#organization)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
 
 </details>
 
-## Reading guide
+## Board work and corporate records
 
-The Corporate Secretary keeps board mechanics and formal corporate records coherent and provides the coordination spine for continuity governance. Technical recovery evidence is one input to that work, not a replacement for governance records.
+Recovery plans and technical test results support that work. A record of a completed recovery exercise is needed to show what was restored, by whom and under which conditions.
 
-## Read and use the records
+<a id="read-and-use-the-records"></a>
+
+## Documents
 
 - [Runtime recovery and assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Locate technical recovery evidence and its limitations when reviewing continuity records.
 - [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 2–3 define the office within OGC and its continuity duty.
 - [ESS and independence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Administrative and substantive boundaries.
 - [Board record archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records) — Read minutes, written consent and supporting exhibits.
-- [Structured approval register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/structured/board_approval_records.json) — Locate dated approval objects and source references.
+- [Structured approval register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/structured/board_approval_records.json) — Locate dated approval objects and source references.
 - [Controlled document standard](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Document-Standard-V0.1) — Document identification, control and publication requirements.
 
-## Organization and identity
+<a id="organization-and-identity"></a>
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+## Organization
 
-[![Corporate Secretary — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-[Continuity and crisis responsibilities across the existing institutions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities).
-
-## What remains unknown
-
-A documented recovery plan is not proof of an operating estate or a successfully completed enterprise recovery exercise. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+[![Corporate Secretary — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -53,6 +49,14 @@ A documented recovery plan is not proof of an operating estate or a successfully
 - [Office of the General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)
 - [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
 - [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+
+<details>
+<summary>About this article</summary>
+
+**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.
+**Reviewed:** October 7, 2026. Supporting documents retain their own dates and status.
+
+</details>
 
 ## In-depth reading
 
@@ -66,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 2. Enterprise Support Services
 

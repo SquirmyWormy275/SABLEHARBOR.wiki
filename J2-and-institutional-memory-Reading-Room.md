@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read the intelligence, judgment, orientation and learning doctrines alongside Alexandria’s records and disclosure boundaries. Institutional support does not confer executive authority.
+Read about evidence collection, investigations, briefings and teaching, together with the Alexandria records environment.
 
 ## Read the records
 

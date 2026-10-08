@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Start with the evidence guide or a worked exercise, then use the accounting and model documentation for the selected population. Conditional forecasts and historical reconstructions remain separate.
+Start with a worked exercise, then follow its transactions, accounting policies and model assumptions.
 
 ## Read the records
 

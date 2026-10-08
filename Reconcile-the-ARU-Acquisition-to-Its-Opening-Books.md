@@ -1,12 +1,12 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/reader/exercises/ACQUISITION.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/exercises/ACQUISITION.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Reconcile the ARU acquisition to its opening books
 
 **Route:** `SH-EX-ACQ-001`. **Question:** can you explain the cash funding, opening trial balance and goodwill without counting financing or escrow twice?
 
-Use the January 7, 2026 ARU stock acquisition and the selected current industrial reconstruction. Its schedules are pinned to source revision `8898d2d0310a60bdf0e4753036790c6eda1388cd` in the [current-source bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/CURRENT_SOURCE_BRIDGE.json). This is not a `base-2027` operations-release exercise. Currency is USD. The opening trial balance uses `entity=ARU_GROUP`, `year=2026`; subsequent monthly schedules cover the model's 2026 period.
+Use the January 7, 2026 ARU stock acquisition and the selected current industrial reconstruction. Its schedules are pinned to source revision `8898d2d0310a60bdf0e4753036790c6eda1388cd` in the [current-source bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/CURRENT_SOURCE_BRIDGE.json). This is not a `base-2027` operations-release exercise. Currency is USD. The opening trial balance uses `entity=ARU_GROUP`, `year=2026`; subsequent monthly schedules cover the model's 2026 period.
 
 <details>
 <summary>On this page</summary>
@@ -21,14 +21,14 @@ Use the January 7, 2026 ARU stock acquisition and the selected current industria
 
 | Record | Read this part |
 |---|---|
-| `SH-IND-ARU-CLOSE-001`: [closing statement](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/industrial/transaction/05_ARU_CLOSING_AND_TAX_DELIVERY.md) · [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf) | “January 7, 2026 closing” and “Delivery register” |
-| `SH-IND-FIN-TXN-001`: [accounting model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/industrial/finance/TRANSACTION_ACCOUNTING.md) · [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf) | “Sources and uses,” “Purchase price allocation,” and “Postclose schedules and legal books” |
-| [Transaction support guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) | Source identity, schedule scope and documentary limits |
-| [PPA CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/acquisition_ppa.csv) | All 18 `measure` rows and `amount_usd` |
-| [Opening trial balance CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/aru_acquisition_opening_trial_balance.csv) | All 16 accounts; preserve account identifiers as text |
-| [Tax rollforward CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/aru_2026_tax_rollforward.csv) | Twelve months, retaining separate book basis, tax basis, tax expense and cash |
+| `SH-IND-ARU-CLOSE-001`: [closing statement](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/industrial/transaction/05_ARU_CLOSING_AND_TAX_DELIVERY.md) · [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/industrial/publications/SH-IND-ARU-CLOSE-001_v1.0.0.pdf) | “January 7, 2026 closing” and “Delivery register” |
+| `SH-IND-FIN-TXN-001`: [accounting model](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/industrial/finance/TRANSACTION_ACCOUNTING.md) · [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/industrial/publications/SH-IND-FIN-TXN-001_v1.0.0.pdf) | “Sources and uses,” “Purchase price allocation,” and “Postclose schedules and legal books” |
+| [Transaction support guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/TRANSACTION_SUPPORT.md) | Source identity, schedule scope and documentary limits |
+| [PPA CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/acquisition_ppa.csv) | All 18 `measure` rows and `amount_usd` |
+| [Opening trial balance CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/aru_acquisition_opening_trial_balance.csv) | All 16 accounts; preserve account identifiers as text |
+| [Tax rollforward CSV](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/aru_2026_tax_rollforward.csv) | Twelve months, retaining separate book basis, tax basis, tax expense and cash |
 
-Download the CSVs and open them in Excel or another spreadsheet application. They are complete scoped schedules, not formatted workbook designs; there is no required acquisition XLSX. The [SQLite mirror](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/evidence/tax-transaction/transaction-support.sqlite3) is optional and contains these same populations.
+Download the CSVs and open them in Excel or another spreadsheet application. They are complete scoped schedules, not formatted workbook designs; there is no required acquisition XLSX. The [SQLite mirror](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/evidence/tax-transaction/transaction-support.sqlite3) is optional and contains these same populations.
 
 ## Work through it
 

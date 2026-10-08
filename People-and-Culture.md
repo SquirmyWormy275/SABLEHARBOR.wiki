@@ -1,50 +1,47 @@
 # People & Culture
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-People & Culture handles recruiting, compensation and benefits, employee relations, records, mobility and career development. It administers required learning while subject owners retain their requirements and J2 Education owns teaching practice.
+People & Culture supports employees from recruitment through their working lives: pay and benefits, employee relations, personnel records, mobility and career development. Its service approach calls for recurring administrative problems to be resolved so people can concentrate on their work.
+
+<a id="reading-guide"></a>
+<a id="what-remains-unknown"></a>
 
 <details>
 <summary>On this page</summary>
 
-- [Reading guide](#reading-guide)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [What remains unknown](#what-remains-unknown)
+- [Joining, working and developing](#joining-working-and-developing)
+- [Documents](#documents)
+- [Organization](#organization)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
 
 </details>
 
-## Reading guide
+## Joining, working and developing
 
-Read People & Culture through the employee experience: joining, doing serious work, developing capability and maintaining continuity over a career. Its service doctrine treats recurring administrative friction as a problem to resolve.
+It administers required learning, while subject owners set the requirements and J2 Education designs the teaching. The [people charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) show recorded names, roles and joining years. Staffing plans describe authorized positions and planning assumptions. Appointment records show changes in someone’s responsibilities over time.
 
-## Read and use the records
+<a id="read-and-use-the-records"></a>
 
-- [Identity lifecycle example](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) — Inspect a public synthetic joiner/mover/leaver exercise and the evidence needed for independent re-performance; it is not an employee census.
+## Documents
+
+- [Identity lifecycle example](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) — Follow employee access through joining, moving roles and leaving, then review the test and retest evidence.
 - [People & Culture doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) — Recruiting, benefits, careers, hybrid work and continuity.
-- [Full headquarters decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Section 6 includes the eight exploration assessments and workforce principles.
-- [Controlled people doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/publications/SH-PNC-001_v1.0.0.pdf) — Reader edition.
-- [Current people charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) — Supported names and joining years; not a complete employee census.
-- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — Teaching ownership and practitioner faculty model.
+- [Workforce principles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Recruitment assessments and workforce principles in section 6.
+- [People & Culture policy (PDF)](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/publications/SH-PNC-001_v1.0.0.pdf) — Formatted publication.
+- [Current people charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) — Recorded names, roles and joining years.
+- [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — Course design and the rotating practitioner faculty.
 
-## Organization and identity
+<a id="organization-and-identity"></a>
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+## Organization
 
-[![People & Culture — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-enterprise-support.png)
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved corporate mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Authorized billets, named people, modeled staffing and actual occupancy are different populations. Joining years do not establish appointment dates. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+[![People & Culture — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -52,6 +49,14 @@ Authorized billets, named people, modeled staffing and actual occupancy are diff
 - [J2 Education](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education)
 - [Enterprise Support Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services)
 - [Facilities and workplace services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facilities-and-Workplace-Services)
+
+<details>
+<summary>About this article</summary>
+
+**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.
+**Reviewed:** October 7, 2026. Supporting documents retain their own dates and status.
+
+</details>
 
 ## In-depth reading
 
@@ -65,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — PEOPLE & CULTURE DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/PEOPLE_AND_CULTURE_DOCTRINE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/PEOPLE_AND_CULTURE_DOCTRINE.md)
 
 **Document ID:** `SH-PNC-001` | **Version:** 1.0.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** People & Culture | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`

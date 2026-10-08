@@ -11,10 +11,14 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#what-remains-unknown)
 <a id="deployment-compact"></a>
 - [Continue to deployment compact](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#deployment-compact)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#documents)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#in-depth-reading)
 <a id="junction-advisory-group"></a>
 - [Continue to junction advisory group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#junction-advisory-group)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#organization-and-identity)
 <a id="read-and-use-the-records"></a>
@@ -33,5 +37,7 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to what remains unknown](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#what-remains-unknown)
 <a id="willow-and-closure"></a>
 - [Continue to willow and closure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#willow-and-closure)
+<a id="working-with-operating-teams"></a>
+- [Continue to working with operating teams](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group#working-with-operating-teams)
 
 </details>

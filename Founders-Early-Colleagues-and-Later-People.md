@@ -1,6 +1,6 @@
 # Founders, early colleagues and later people
 
-The [Original Eight chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) identifies the historical cohort and its source qualifications. It does not identify eight current employees. Rachel Kim left in 2024; Jon Bell left management in 2023 and is represented in his non-management role.
+The [Original Eight chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) introduces the early colleagues and their recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023 and is represented in his non-management role.
 
 | Question | Open |
 |---|---|
@@ -11,30 +11,15 @@ The [Original Eight chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/T
 | Where are business teams documented? | [Business pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses), [complete chart index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) |
 | How does this relate to seats and billets? | [Population bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Headcount-Occupancy-and-Space-Bridge) |
 
-Open the [original full-size cohort artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf). These are the existing approved files.
+Open the [original full-size cohort artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf). These are the existing approved files.
 
-An incident establishing someone's presence does not establish their exact hire date. A plain chart title may still carry an unresolved appointment qualification. Repeated appearances in charts are not separate people, and authorized billets are not a named employee census. This route adds no appointments or biographies.
+The charts record names, roles and joining years where supported. Appointment records describe later changes in responsibility. Staffing plans show authorized positions, so use personnel records when counting employees at a particular date.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<details>
-<summary>On this page</summary>
+<a id="reading-guide"></a>
 
-- [Reading guide](#reading-guide)
-- [What remains unknown](#what-remains-unknown)
-- [Related reading](#related-reading)
-- [In-depth reading](#in-depth-reading)
-
-</details>
-
-## Reading guide
-
-Start with the historical cohort, then move to the current board, enterprise and business charts. Read each person’s recorded role and its qualifications before using a chart to reconstruct an earlier organization.
-
-
-## What remains unknown
-
-Joining years, appointment dates, board membership, employment and authorized billets are different facts. Remaining J2 occupants and appointment histories are open under issue #19. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+<a id="what-remains-unknown"></a>
 
 ## Related reading
 
@@ -55,7 +40,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: The Original Eight
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/charts/people-original-eight.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/charts/people-original-eight.md)
 
 **SH-ORG-PEOPLE-ORIGINAL-EIGHT · 2026-09-13 · v1.2.0**
 
@@ -63,9 +48,9 @@ Historical founding-cohort membership, not current employee headcount or reporti
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/people-original-eight.png)
+![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/people-original-eight.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Titles show latest recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023.
 

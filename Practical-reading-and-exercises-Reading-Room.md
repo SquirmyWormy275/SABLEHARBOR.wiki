@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Choose a bounded exercise, locate its supporting records and state the limits of the result. The source and format guides explain how to compare different representations.
+Choose an exercise and find its supporting documents. The source guides explain dates, status and file formats.
 
 ## Read the records
 

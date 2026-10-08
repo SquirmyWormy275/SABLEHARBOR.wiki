@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Follow operating constraints, acquisition decisions and historical alternatives across the industrial cases. Preserve the selected scenario and the distinction between an opportunity and an acquired asset.
+Explore industrial operations, acquisitions and investment choices through the selected case.
 
 ## Read the records
 

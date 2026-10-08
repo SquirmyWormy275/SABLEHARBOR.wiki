@@ -9,10 +9,16 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#what-remains-unknown)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#documents)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#in-depth-reading)
+<a id="investigating-a-company-problem"></a>
+- [Continue to investigating a company problem](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#investigating-a-company-problem)
 <a id="judgment"></a>
 - [Continue to judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#judgment)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment#organization-and-identity)
 <a id="read-and-use-the-records"></a>

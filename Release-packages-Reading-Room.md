@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Use indexed releases for complete, versioned exercise packages. Retain the guide, manifest and checksums with a downloaded dataset.
+Download complete exercise packages with their guides, manifests and checksums.
 
 ## Read the records
 

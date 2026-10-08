@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/geospatial/facilities/RESEARCH_CAMPUSES.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/RESEARCH_CAMPUSES.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Fort and Bedford concept programs
 
-[Structured source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/geospatial/facilities/source/research_campuses.json) extends the Sacramento local-metric plan standard. Both sites are accepted operating concepts; **the footprints, floor configurations, capacities and plans here are proposed models, not records of existing construction**. Actual population, occupancy dates, tenure, measured floor areas and construction milestones remain null. The [coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) retains geographic issue #106 and detailed-plan issue #107 boundaries.
+[Structured source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/source/research_campuses.json) extends the Sacramento local-metric plan standard. Both sites are accepted operating concepts; **the footprints, floor configurations, capacities and plans here are proposed models, not records of existing construction**. Actual population, occupancy dates, tenure, measured floor areas and construction milestones remain null. The [coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) retains geographic issue #106 and detailed-plan issue #107 boundaries.
 
 | Site | Illustrative envelope | Buildings / floors | Gross / assignable / support m² | Day peak |
 |---|---:|---:|---:|---:|

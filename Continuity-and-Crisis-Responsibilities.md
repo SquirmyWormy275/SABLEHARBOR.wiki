@@ -1,6 +1,6 @@
 # Continuity and crisis responsibilities
 
-Continuity crosses existing institutions. The [headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) assigns governance coordination to Corporate Secretary within OGC and ESS; it does not establish another resilience department.
+Continuity work brings together corporate governance, technology recovery, facilities and independent review. The Corporate Secretary coordinates the governance work within OGC and ESS; operating teams carry out their recovery responsibilities. The [headquarters record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) describes those roles.
 
 | Question | Existing route |
 |---|---|
@@ -12,28 +12,13 @@ Continuity crosses existing institutions. The [headquarters closeout](https://gi
 
 A useful exercise follows one service dependency, the stated recovery requirement, the evidence actually available, and the responsible review path. Record missing evidence separately from a test failure. A successful synthetic restore does not establish enterprise-wide operating effectiveness, and planning capacity does not prove that a provider contract or deployment exists.
 
-The linked CCF work is independently maintained. This subject page provides access to its accepted source and does not add controls, mappings, conclusions or workflow implementation.
+The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) connects the recovery exercises with the wider control-testing and assessment tools.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<details>
-<summary>On this page</summary>
+<a id="reading-guide"></a>
 
-- [Reading guide](#reading-guide)
-- [What remains unknown](#what-remains-unknown)
-- [Related reading](#related-reading)
-- [In-depth reading](#in-depth-reading)
-
-</details>
-
-## Reading guide
-
-Follow one dependency from the service that must continue to its recovery requirement, governance owner and available evidence. The work crosses existing functions; the records do not establish a separate resilience department.
-
-
-## What remains unknown
-
-Plans and synthetic restoration results do not establish enterprise-wide recovery effectiveness or an operating runtime estate. Missing evidence and failed tests remain distinct. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+<a id="what-remains-unknown"></a>
 
 ## Related reading
 
@@ -54,7 +39,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 3. OGC doctrine
 

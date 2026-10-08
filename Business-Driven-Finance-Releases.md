@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Release-packages-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/releases/BUSINESS_FINANCE_RELEASES.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Release-packages-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/releases/BUSINESS_FINANCE_RELEASES.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Business-driven finance releases
 
@@ -12,4 +12,4 @@ The [business successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bus
 
 The release contains `sable-harbor-business-finance-v1.0.0.zip` and its `SHA256SUMS.txt`. The ZIP includes its own full-file manifest/checksums, identity, validation, enterprise comparison, business/industrial evidence and unit SQLite/workbook/CSV packages. Published September 9, 2026 at 08:42:31 UTC after main workflow run `34330009419` passed. The tag points directly to the accepted commit. The ZIP is 58,300,423 bytes; its SHA-256 is `ee4de4ce6aa59fc2dfd358034e7fa97f4700848033a67b582cf8364f0751d6fb`. The published checksum-file digest matches that exact digest/filename line. A release action must not replace an existing tag with different source or overwrite published bytes.
 
-This is a separate successor line. [Finance v0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) and [industrial v1/v2](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/releases/INDUSTRIAL_CASE_RELEASES.md) retain their original bytes and scope. Synthetic conditional forecasts are not observations, real permits, executed contracts, funding commitments or audited accounts.
+This is a separate successor line. [Finance v0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) and [industrial v1/v2](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/releases/INDUSTRIAL_CASE_RELEASES.md) retain their original bytes and scope. Synthetic conditional forecasts are not observations, real permits, executed contracts, funding commitments or audited accounts.

@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Inspect sites, buildings, floor plans and geographic evidence with their precision and occupancy limits. A planned or illustrative location is not a surveyed property right.
+Browse site records, buildings, floor plans and maps. Each drawing identifies its purpose and the location evidence available.
 
 ## Read the records
 

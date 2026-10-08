@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read the Board, committee and enterprise doctrines to understand who decides, who supports and who independently reviews. Dated approvals remain specific to their recorded scope.
+Read how the Board, executives and professional officers make decisions, support operations and review the work.
 
 ## Read the records
 

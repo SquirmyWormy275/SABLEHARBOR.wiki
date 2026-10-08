@@ -21,6 +21,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to conflict integrity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#conflict-integrity)
 <a id="director-biographies"></a>
 - [Continue to director biographies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#director-biographies)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#documents)
 <a id="evolution"></a>
 - [Continue to evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#evolution)
 <a id="finance--investment"></a>
@@ -31,8 +33,12 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to governance  nominating](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#governance--nominating)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#organization-and-identity)
+<a id="oversight-and-reserved-decisions"></a>
+- [Continue to oversight and reserved decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#oversight-and-reserved-decisions)
 <a id="read-and-use-the-records"></a>
 - [Continue to read and use the records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees#read-and-use-the-records)
 <a id="reading-guide"></a>

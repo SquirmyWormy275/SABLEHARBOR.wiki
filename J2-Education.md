@@ -1,29 +1,32 @@
 # J2 Education
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
-**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.<br>
-**Reviewed:** September 12, 2026. This is a reading guide; linked source records control.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-Education designs and teaches enterprise and professional courses, cases and exercises, and supports conferences. Subject owners retain responsibility for law, safety, controls and technical content; Education owns instructional design.
+J2 Education develops courses, cases and exercises from professional practice and company experience. It also supports conferences and a rotating practitioner faculty. Education designs the teaching; the relevant subject owners remain responsible for legal, safety, control and technical requirements.
+
+<a id="reading-guide"></a>
+<a id="what-remains-unknown"></a>
 
 <details>
 <summary>On this page</summary>
 
-- [Reading guide](#reading-guide)
-- [Read and use the records](#read-and-use-the-records)
-- [Organization and identity](#organization-and-identity)
-- [What remains unknown](#what-remains-unknown)
+- [Teaching from company experience](#teaching-from-company-experience)
+- [Documents](#documents)
+- [Organization](#organization)
 - [Related reading](#related-reading)
 - [In-depth reading](#in-depth-reading)
 
 </details>
 
-## Reading guide
+## Teaching from company experience
 
-Education turns work and institutional experience into opportunities to learn and develop judgment. Read the program families alongside the rotating faculty model and the responsibilities of Orientation and JAG.
+Program descriptions explain the intended learning and faculty arrangements. Capacity models describe planned provision; teaching events and residential attendance have their own records.
 
-## Read and use the records
+<a id="read-and-use-the-records"></a>
+
+## Documents
 
 - [Education doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — Five program families, teaching responsibilities, residential use and rotating faculty.
 - [Program chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) — Current program names and concise descriptions.
@@ -32,19 +35,13 @@ Education turns work and institutional experience into opportunities to learn an
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Brett Calder is Head of Education; joined in 2021.
 - [Campus and floor plans](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Programme-and-Atlas-R02-and-V0.2.0) — Modelled education and residential facilities with explicit status.
 
-## Organization and identity
+<a id="organization-and-identity"></a>
 
-[Organization chart, text roster and source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) · [Complete organization publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+## Organization
 
-[![J2 Education — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-education-programs.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/corporate-education-programs.png)
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-The shared chart retains its original scope; it is not a new reporting chart for this page. The approved J2 mark above identifies the parent institution.
-
-[Department and institution directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
-
-## What remains unknown
-
-Program names do not establish a new staffing population, actual residential occupancy or completed teaching events. Model capacity retains its source scope. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+[![J2 Education — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-education-programs.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/corporate-education-programs.png)
 
 ## Related reading
 
@@ -52,6 +49,14 @@ Program names do not establish a new staffing population, actual residential occ
 - [Orientation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation)
 - [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group)
 - [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory)
+
+<details>
+<summary>About this article</summary>
+
+**Canon state:** LOCKED institutional scope; implementation detail varies by linked record.
+**Reviewed:** October 7, 2026. Supporting documents retain their own dates and status.
+
+</details>
 
 ## In-depth reading
 
@@ -65,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: J2 EDUCATION
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/j2/EDUCATION.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/j2/EDUCATION.md)
 
 **Document ID:** `SH-J2-EDU-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** J2 Education | **Related:** Orientation, Canon, EIB, JAG, decision quality | **Cross-reference:** `ORIENTATION.md`; `ORIENTATION_OFFICER_PROFESSION.md`; `../governance/DECISION_QUALITY_AND_AFTER_ACTION_LEARNING.md`

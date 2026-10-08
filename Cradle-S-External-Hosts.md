@@ -1,38 +1,23 @@
 # Cradle's external hosts
 
-Kelly Gang Mining and Demotte Reclamation Services operate their own host systems. The [Cradle closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) controls the reference relationships and supersedes the former Gunns placeholder and older location language within its stated scope.
+Cradle recovers materials at sites operated by Kelly Gang Mining and Demotte Reclamation Services. Each host continues to run its own plant; Cradle’s work uses the agreed stream or slipstream. The [host-relationship record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) describes access, equipment and the point where material title transfers.
 
 | Host | Cradle interface | Read and inspect |
 |---|---|---|
-| Kelly Gang Mining | Fictional Tasmanian minerals operator; Cradle adds bounded recovery to Stream 17. Host operation remains independent, bypass is available, and material title transfers at the defined capture point. | [Closeout section 3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/kelly-gang-mining__stacked.png), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) |
-| Demotte Reclamation Services | Fictional West Virginia water-treatment operator; Cradle uses a controlled slipstream before ordinary treatment. Treatment/discharge obligations remain with Demotte. | [Closeout section 5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [name/identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/assets/brand/logos/demotte-reclamation-services__primary-horizontal.png) |
+| Kelly Gang Mining | Fictional Tasmanian minerals operator; Cradle adds bounded recovery to Stream 17. Host operation remains independent, bypass is available, and material title transfers at the defined capture point. | [Closeout section 3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/kelly-gang-mining__stacked.png), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) |
+| Demotte Reclamation Services | Fictional West Virginia water-treatment operator; Cradle uses a controlled slipstream before ordinary treatment. Treatment/discharge obligations remain with Demotte. | [Closeout section 5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [name/identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/demotte-reclamation-services__primary-horizontal.png) |
 
 For an evidence review, follow source stream → sample/assay → recovery run → captured material → Bedford batch → downstream acceptance → host settlement. Start with the [Cradle business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle), [operating commercial guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Commercial-Operations-and-Contract-Economics) and [facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0). Source status governs whether a map is context, modelled geometry or an established site record.
 
-Exact price, participation, tonnage and margin in a scenario are numerical assumptions, not permanent lore values. The relationship does not transfer the host's whole plant, mine liability, workforce or books into Sable Harbor. These pages do not fabricate complete host companies or floor plans beyond the permitted interface.
+Exact price, participation, tonnage and margin in a scenario are numerical assumptions, not permanent lore values. The relationship does not transfer the host's whole plant, mine liability, workforce or books into Sable Harbor. The linked plans cover the host interface described in the agreement.
 
 [Existing external-host chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts)
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<details>
-<summary>On this page</summary>
+<a id="reading-guide"></a>
 
-- [Reading guide](#reading-guide)
-- [What remains unknown](#what-remains-unknown)
-- [Related reading](#related-reading)
-- [In-depth reading](#in-depth-reading)
-
-</details>
-
-## Reading guide
-
-Cradle’s host relationships connect its recovery work to someone else’s operating site. Read the technical opportunity alongside the host-rights record and the distinction between ownership, access and a planned installation.
-
-
-## What remains unknown
-
-Host relationships do not establish ownership of the host site. Precise footprints, access and occupancy remain limited by the supporting instruments and issue #106. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+<a id="what-remains-unknown"></a>
 
 ## Related reading
 
@@ -53,15 +38,15 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: Project Cradle — external hosts
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/charts/external-cradle-hosts.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-External-Hosts) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/charts/external-cradle-hosts.md)
 
 **SH-ORG-EXTERNAL-CRADLE-HOSTS · 2026-09-13 · v1.2.0**
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/external-cradle-hosts.png)
+![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/external-cradle-hosts.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

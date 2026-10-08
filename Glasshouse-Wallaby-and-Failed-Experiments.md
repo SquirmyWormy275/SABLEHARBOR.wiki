@@ -1,6 +1,6 @@
 # Glasshouse, Wallaby and failed experiments
 
-These are historical projects and lessons, not additional current businesses or a request to invent sites.
+Glasshouse and Wallaby were unsuccessful projects whose lessons shaped later work.
 
 | Project | Recorded outcome | Controlling reading |
 |---|---|---|
@@ -9,28 +9,13 @@ These are historical projects and lessons, not additional current businesses or 
 
 A useful case question is which physical assumption invalidated the original design or sampling plan, what evidence revealed it, and which later procedure changed. Read the [Willow business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow) and [Cradle host interfaces](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) for the surviving work.
 
-The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) preserves geography/status dispositions; historical project names do not authorize occupied buildings or fabricated engineering detail. There are no independent Glasshouse or Wallaby logos introduced here. For other abandoned property opportunities, use [acquisition history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities).
+The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) records the location evidence available for these projects. For abandoned property opportunities, see [acquisition history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities).
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<details>
-<summary>On this page</summary>
+<a id="reading-guide"></a>
 
-- [Reading guide](#reading-guide)
-- [What remains unknown](#what-remains-unknown)
-- [Related reading](#related-reading)
-- [In-depth reading](#in-depth-reading)
-
-</details>
-
-## Reading guide
-
-Read the unsuccessful and changing projects as part of the company’s learning history. Their records distinguish an interesting experiment, a useful technical result and something an operating business can actually use.
-
-
-## What remains unknown
-
-A named project or incident does not establish a separate company, exact location or complete chronology. Source-level provisional and open details remain visible. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+<a id="what-remains-unknown"></a>
 
 ## Related reading
 
@@ -51,7 +36,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 8.1 The 2023 inventory
 

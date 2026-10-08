@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Use the controlled index to locate formal source and publication pairs. Compare version and status before relying on an edition.
+Find formal company documents and their published editions by version.
 
 ## Read the records
 

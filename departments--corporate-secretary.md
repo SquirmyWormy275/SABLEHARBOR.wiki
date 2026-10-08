@@ -11,16 +11,22 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to 2 enterprise support services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#2-enterprise-support-services)
 <a id="3-ogc-doctrine"></a>
 - [Continue to 3 ogc doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#3-ogc-doctrine)
+<a id="board-work-and-corporate-records"></a>
+- [Continue to board work and corporate records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#board-work-and-corporate-records)
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#what-remains-unknown)
 <a id="chief-of-ess"></a>
 - [Continue to chief of ess](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#chief-of-ess)
 <a id="corporate-secretary"></a>
 - [Continue to corporate secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#corporate-secretary)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#documents)
 <a id="ess-functions"></a>
 - [Continue to ess functions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#ess-functions)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary#organization-and-identity)
 <a id="read-and-use-the-records"></a>

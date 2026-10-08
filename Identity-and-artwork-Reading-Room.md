@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Find the approved identity sources and their use boundaries. Reusing a mark does not authorize a new variant or change its source authority.
+Find the company’s approved logos, artwork and guidance for using them.
 
 ## Read the records
 

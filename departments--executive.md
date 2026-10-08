@@ -29,10 +29,16 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to 9 management system boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#9-management-system-boundary)
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#what-remains-unknown)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#documents)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#in-depth-reading)
+<a id="leading-the-enterprise"></a>
+- [Continue to leading the enterprise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#leading-the-enterprise)
 <a id="office-of-the-ceo"></a>
 - [Continue to office of the ceo](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#office-of-the-ceo)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO#organization-and-identity)
 <a id="read-and-use-the-records"></a>

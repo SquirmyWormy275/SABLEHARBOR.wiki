@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/business-lines/CURRENT_SOURCE_CROSSWALK.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/business-lines/CURRENT_SOURCE_CROSSWALK.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Current source and financial-release crosswalk
 
@@ -23,4 +23,4 @@
 | PR #9 / PR #13 | accepted finance platform and PR13 reconciliation closeout | September 3 backlog | #9 merged; #13 closed as reconciled through #93. |
 | Geography | PR #105 and geospatial program closeout matrix | superseded Geo drafts and approximate historical placement | Do not reopen the accepted topology; #106–108 retain specific evidence gaps. |
 
-The [development review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/internal/development/REPOSITORY_DEVELOPMENT_REVIEW_2026-09-09.md) supplies commit-pinned evidence for each finding. Current paths are intentional living references; release manifests supply immutable hashes. A publication or modeled value does not override the source’s fact state. Remaining OPEN facts are not permission to invent a convenient answer.
+The [development review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/internal/development/REPOSITORY_DEVELOPMENT_REVIEW_2026-09-09.md) supplies commit-pinned evidence for each finding. Current paths are intentional living references; release manifests supply immutable hashes. A publication or modeled value does not override the source’s fact state. Remaining OPEN facts are not permission to invent a convenient answer.

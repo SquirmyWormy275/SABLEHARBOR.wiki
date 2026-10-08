@@ -1,6 +1,6 @@
 # Company history and The Crossing
 
-**Scope:** historical reading route, not a new chronology source. Start with [current organizational lineage](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Organizational-Lineage-20152026), then use the dated decisions linked below where they supersede earlier lore.
+Sable Harbor began as a services-led mining-data and operating-consulting business. Its history follows the move to reusable software and, later, a broader portfolio of industrial and professional work. The [organizational history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Organizational-Lineage-20152026) brings that development together.
 
 | Period | What changed | Read the evidence |
 |---|---|---|
@@ -13,28 +13,13 @@
 
 For a management case, compare one specific pre-Crossing dependency with the change in remote deployment, then identify which emergency exceptions should not become permanent authority. The archive's retrospective narrative is not a contemporaneous incident log or an audited historical financial series.
 
-Use the [dated canon library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) for detail and [source authority guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) for conflicts. Joining years, incorporation, office appointments and occupancy dates are different facts. Current named-person charts cannot reconstruct every historical employee population.
+Use the [dated canon library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) for detail and [source authority guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) for conflicts. The personnel and location records provide the joining years, appointments and occupancy dates available for a particular period.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<details>
-<summary>On this page</summary>
+<a id="reading-guide"></a>
 
-- [Reading guide](#reading-guide)
-- [What remains unknown](#what-remains-unknown)
-- [Related reading](#related-reading)
-- [In-depth reading](#in-depth-reading)
-
-</details>
-
-## Reading guide
-
-Follow the transition from a services-led company to reusable software and a broader operating portfolio. The Crossing is useful as a management case because it connects a practical deployment constraint to a lasting change in the way the company worked.
-
-
-## What remains unknown
-
-Retrospective narrative is not a contemporaneous incident log or audited financial series. Later dated decisions control the parts of earlier lore they supersede. See the [open questions register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) for the evidence needed to resolve tracked gaps.
+<a id="what-remains-unknown"></a>
 
 ## Related reading
 
@@ -55,7 +40,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 4.1 Incorporation
 

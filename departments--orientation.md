@@ -9,10 +9,16 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#what-remains-unknown)
+<a id="briefing-the-companys-current-understanding"></a>
+- [Continue to briefing the companys current understanding](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#briefing-the-companys-current-understanding)
 <a id="coverage"></a>
 - [Continue to coverage](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#coverage)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#documents)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation#organization-and-identity)
 <a id="orientation"></a>

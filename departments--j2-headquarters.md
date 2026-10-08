@@ -9,6 +9,10 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#what-remains-unknown)
+<a id="coordinating-j2"></a>
+- [Continue to coordinating j2](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#coordinating-j2)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#documents)
 <a id="employment-proposition"></a>
 - [Continue to employment proposition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#employment-proposition)
 <a id="establishment-roll-up"></a>
@@ -21,6 +25,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to independence and limits](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#independence-and-limits)
 <a id="j2-headquarters"></a>
 - [Continue to j2 headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#j2-headquarters)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters#organization-and-identity)
 <a id="read-and-use-the-records"></a>

@@ -46,7 +46,7 @@ The owned Northern Nevada data-center project is at acquired-land and preconstru
 
 ## Open a map or plan
 
-The [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
+The [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
 
 Some older chart and map editions predate the current location decisions. A known city or operating site should not be read as unknown merely because a street address, historical lease date or standalone office was never specified. The [location notes and decision history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions#locations) identify those distinctions, including the difference between Red Wash's established mine location and Pale Sun's separately unrecorded office.
 

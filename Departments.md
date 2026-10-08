@@ -1,10 +1,10 @@
 # Departments, institutions and shared capabilities
 
-**Last substantive review:** September 11, 2026. Secondary navigation to controlling repository records. Individual pages state canon and implementation limits.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) · [Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit)
 
 The Board governs, the CEO directs and businesses operate. ESS administers shared services while professional officers retain their substantive authority. Internal Audit reports functionally to the Board Audit & Compliance Committee. J2 remains outside ESS.
 
-Pages below describe institutions, offices, capabilities and systems as identified; a directory entry does not create a department. Existing corporate and J2 artwork and charts are reused.
+Choose a function below to read about its work, responsibilities and supporting documents. The organization charts show how the offices and institutions relate to each other.
 
 - [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
 - [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)

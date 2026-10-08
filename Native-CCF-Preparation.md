@@ -1,10 +1,14 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/enterprise/ccf/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/enterprise/ccf/README.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
-# Native CCF preparation
+# CCF control register and testing examples
 
-This package normalizes the accepted CCF and local designs into a versioned, queryable preparation register, then executes public synthetic finance, identity and recovery examples. It implements the first preparatory tranche from the [September 11 audit](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/internal/development/CCF_PREBUILD_REPOSITORY_AUDIT_2026-09-11.md). It is not a complete implemented CCF or an operating-effectiveness conclusion.
+[Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) · [Procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) · [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+
+This package lets you browse the Common Controls Framework and work through three control tests: finance close, employee access and runtime recovery. The examples follow the evidence, show failures and missing attachments, and retain remediation and independent retesting. The register connects common controls with the business and system designs that use them.
+
+Start with the [procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) to read an example. Use the commands below to build a queryable register and reproduce its results. These fictional examples cover their stated records and conditions; a wider conclusion about operating effectiveness requires the relevant operating evidence.
 
 <details>
 <summary>On this page</summary>
@@ -13,7 +17,7 @@ This package normalizes the accepted CCF and local designs into a versioned, que
 - [Run](#run)
 - [Schema, history and joins](#schema-history-and-joins)
 - [Complete examples](#complete-examples)
-- [Decisions and next tranche](#decisions-and-next-tranche)
+- [Assessment tools and further work](#assessment-tools-and-further-work)
 
 </details>
 
@@ -64,9 +68,11 @@ The index is a derived query tool, not an authenticated production record servic
 
 Each example has an independent expected population, a complete positive reference, a substantive negative reference, and a separate missing-attachment lifecycle. The latter produces NOT_RUN, an approved synthetic waiver, expiry/escalation, remediation submission, rejected self-review, and independent original-period re-performance. Restoring the original attachment can close that finding. The substantive failed case remains failed; this package does not rewrite late disablement or an unsuccessful restore into historical success. Review and closure retain original evidence identities. Waiver expiry remains visible while remediation awaits validation.
 
-These are three bounded examples, not live vendor integrations or the full 7,560-occurrence business exercise. The finance adapter reuses `enterprise.operations.controls.evaluate`; recovery reuses the runtime restore/tombstone function. Production source connectors, authenticated workflow storage, all-domain policy population, actual owner review, longitudinal assurance and exact external mappings are subsequent tranches.
+These are three bounded examples, not live vendor integrations or the full 7,560-occurrence business exercise. The finance adapter reuses `enterprise.operations.controls.evaluate`; recovery reuses the runtime restore/tombstone function. Production source connectors, authenticated workflow storage, all-domain policy population, actual owner review, longitudinal assurance and exact external mappings remain further implementation work.
 
-## Decisions and next tranche
+<a id="decisions-and-next-tranche"></a>
+
+## Assessment tools and further work
 
 The [assessment and delta workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) adds a versioned companion schema, framework selection, evidence reuse, internal Excel/HTML views and reviewed-input validation. Its real-framework starter remains an incomplete discovery queue; the eight demonstrated adapter cases use fictional requirements. It does not populate this preparation schema's external mapping arrays or establish operating effectiveness.
 

@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-These records preserve accepted decisions and their explicit supersession scope. Read dates and status before using an older narrative as current authority.
+Follow company decisions over time. Later records identify the parts of earlier decisions they replace.
 
 ## Read the records
 

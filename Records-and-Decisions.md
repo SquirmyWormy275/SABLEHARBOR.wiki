@@ -18,23 +18,23 @@ Use this page to check where a company fact came from, what changed, and which r
 
 **For accounting or control testing,** start with the actual case records: agreements, invoices, ledgers, populations, procedures and results. The [practical exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records) and [transaction guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) identify those records and the period they cover. A decision about how the fictional company was written is not evidence that a transaction occurred or a control operated.
 
-**For the company's design history,** use the sources below. Decision identifiers, approval history, superseded wording and publication checks belong here and in the underlying registers—not in every paragraph of a business description.
+**For the company's design history,** use the sources below. The registers preserve decision identifiers, approval history, earlier wording and publication checks.
 
 | Subject | Where to inspect it |
 |---|---|
-| Company decisions and their history | [Decision register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/DECISION_REGISTER_v0.3.1.md), followed by the dated successors in the [history index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History). The register is a baseline, not a replacement for later decisions. |
+| Company decisions and their history | [Decision register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/DECISION_REGISTER_v0.3.1.md), followed by the dated successors in the [history index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History). The register is a baseline, not a replacement for later decisions. |
 | Who can approve what | [Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) and [Board records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records). |
 | Corporate departments and headquarters | [Headquarters decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout), with later location changes described below. |
-| Pale Sun, Red Wash and ARU | [Industrial decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md) and [legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record). |
-| Sites, offices and historical occupancy | [September 13 geographic decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) and [Klein/Fort occupancy history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md). |
+| Pale Sun, Red Wash and ARU | [Industrial decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md) and [legal structure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership-and-Internal-Formation-Record). |
+| Sites, offices and historical occupancy | [September 13 geographic decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) and [Klein/Fort occupancy history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md). |
 | Atlas Meridian commercial terms | [September 9 commercial decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Register-Addendum-Advisory-Tier-1-Operating-System), including the replacements for older edition and pricing questions. |
-| Hosting and the owned data-center project | [Runtime decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md). Provider selection, construction and operation are separate states. |
-| Organization charts | [Source traceability](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/CANON_TRACEABILITY_MATRIX.md), [display data](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/source/chartbook.json) and [preserved chart history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/CHART_MIGRATION.md). |
+| Hosting and the owned data-center project | [Runtime decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md). Provider selection, construction and operation are separate states. |
+| Organization charts | [Source traceability](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/CANON_TRACEABILITY_MATRIX.md), [display data](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/source/chartbook.json) and [preserved chart history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/CHART_MIGRATION.md). |
 | Source documents and published editions | [Controlled-document index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index) and [source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive). |
 
 ## How the decision history fits together
 
-The [maintainer rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/MAINTAINERS.md) establish this order when records conflict:
+The [maintainer rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/MAINTAINERS.md) establish this order when records conflict:
 
 1. Current accepted decisions, including the specific parts replaced by later decisions.
 2. Board records within their approval scope.
@@ -42,7 +42,7 @@ The [maintainer rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40
 4. Company source documents.
 5. Charts, publications, structured copies and search indexes derived from those sources.
 
-Follow a fact from the current subject page to its source, then to the relevant decision and originating record. Follow a change in the other direction: the later decision identifies what it replaces; the earlier record remains available as history. The [detailed authority guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/internal/CANON_AUTHORITY_AND_PUBLICATION_BOUNDARIES.md) explains the exceptions, source locks and publication rules. The [design-session ledger](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/internal/CHAT_CANON_LEDGER_J2_ALEXANDRIA.md) preserves the originating J2 and Alexandria decisions.
+Follow a fact from the current subject page to its source, then to the relevant decision and originating record. Follow a change in the other direction: the later decision identifies what it replaces; the earlier record remains available as history. The [detailed authority guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/internal/CANON_AUTHORITY_AND_PUBLICATION_BOUNDARIES.md) explains the exceptions, source locks and publication rules. The [design-session ledger](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/internal/CHAT_CANON_LEDGER_J2_ALEXANDRIA.md) preserves the originating J2 and Alexandria decisions.
 
 Older workbooks and released documents keep the assumptions and sources used for their edition. A later company decision does not retrospectively change their results. Pull requests still awaiting acceptance are proposed changes, not a substitute for the accepted record.
 
@@ -62,6 +62,6 @@ The September 10 organization-chart edition predates these September 13 accommod
 
 ## For contributors
 
-Write the company fact plainly in the article. Link to the relevant supporting record where it helps the reader, or to this page for the decision history. Keep material qualifications—such as a forecast rather than an actual result, an unperformed test, or a proposed rather than occupied building—next to the affected statement. Do not substitute repeated approval codes for an explanation.
+Write the company fact plainly in the article. Link to the relevant supporting record where it helps the reader, or to this page for the decision history. Keep relevant qualifications close to the statement: whether a figure is a forecast, a test is still planned or a building is proposed.
 
 A missing street address is not an unknown city. A shared office is not an unlocated business. Before carrying forward an unresolved label, check later decisions and distinguish the legal entity, operating site, office, historical premises and proposed facility.

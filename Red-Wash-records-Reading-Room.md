@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read the mining case with its operating, financial and transaction boundaries. Logistics availability does not remove uranium custody or qualification gates.
+Follow the mining case through its operating, financial and transaction records, including the requirements for moving uranium.
 
 ## Read the records
 

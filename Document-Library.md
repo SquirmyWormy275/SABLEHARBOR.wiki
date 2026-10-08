@@ -1,8 +1,8 @@
 # Document library
 
-[Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Use cases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe) · [Source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive)
+[Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) · [Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) · [Source and format guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive)
 
-Use the subject pages for a guided introduction. Use this complete file inventory to reach the underlying Markdown records, PDFs and Excel workbooks without parsing source data. Current and historical files remain visible; read each document's status and successor references.
+Browse company documents by subject, including Markdown records, PDFs and Excel workbooks. For datasets, maps, artwork, programs and every other repository file, open [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files). Each collection links directly to the originals. Earlier editions remain available with their dates and status.
 
 | Collection | Files |
 |---|---:|
@@ -13,18 +13,23 @@ Use the subject pages for a guided introduction. Use this complete file inventor
 | [Geography and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places) | 318 |
 | [Identity and collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity) | 15 |
 | [Canon, history and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) | 56 |
-| [Reader guides and subject pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Reader) | 79 |
+| [Reader guides and subject pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Reader) | 81 |
 | [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical) | 348 |
 
 ## Format coverage
 
-The inventory contains 1170 Markdown files, 454 PDFs and 48 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
+The inventory contains 1172 Markdown files, 454 PDFs and 48 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
 
-Every inventoried file has a path, title, format, collection, size and SHA-256 in `reader_file` within the [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/internal/institutional_catalog.sqlite3). `reader_publication_pair` records verified source/PDF links; `reader_search` supports text search. `reader_evidence_link` separately connects validated evidence packets to their native accounting IDs and MD/PDF/XLSX files without declaring publication approval. These are discovery tables. Native accounting and operating databases retain their transaction records.
-`reader_evidence_package` preserves accounting/legal package registers and review states; `reader_counterpart_audit` records applicable dated counterpart evidence.
+## Published formats
 
-The [format-review queue](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Format-Review) lists every unpaired non-navigation Markdown record for reconciliation. Unpaired documents have not been certified against the new three-form requirement. Release-only records are reached through release guides; their archive contents are not silently counted as files in this checkout. Code, raw data, imagery and packaged binaries are reached through their domain guides and manifests. Generated library pages are excluded from their own inventory.
+The [format-review list](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Format-Review) tracks source documents whose formatted companions need checking. The [release guides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools) link complete downloadable packages and their manifests.
 
-## Rebuild
+<details>
+<summary>Catalog and maintenance</summary>
 
-Run `python tools/documents/build_institutional_catalog.py` from the repository root. The generator updates this library and the existing database together. It does not change source records or issue new publications.
+The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
+
+<a id="rebuild"></a>
+Run `python tools/documents/build_institutional_catalog.py` from the repository root to update this library and its database. The build updates discovery records; it does not issue new publications. Generated library pages are excluded from their own inventory.
+
+</details>

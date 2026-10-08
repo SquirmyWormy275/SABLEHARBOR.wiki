@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Follow control scope, evidence populations and review boundaries. A framework mapping or generated procedure is not an assurance conclusion.
+Read the control framework, procedures and assessment guidance. Test records describe the work performed and its results.
 
 ## Read the records
 

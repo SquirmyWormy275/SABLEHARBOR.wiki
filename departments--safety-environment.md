@@ -15,10 +15,14 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#what-remains-unknown)
 <a id="chief-of-ess"></a>
 - [Continue to chief of ess](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#chief-of-ess)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#documents)
 <a id="ess-functions"></a>
 - [Continue to ess functions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#ess-functions)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#in-depth-reading)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#organization-and-identity)
 <a id="read-and-use-the-records"></a>
@@ -29,6 +33,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to related reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#related-reading)
 <a id="safety-and-environmental-governance"></a>
 - [Continue to safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#safety-and-environmental-governance)
+<a id="safety-and-environmental-responsibilities"></a>
+- [Continue to safety and environmental responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#safety-and-environmental-responsibilities)
 <a id="source-sable-harbor--corporate-headquarters-closeout"></a>
 - [Continue to source sable harbor  corporate headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance#source-sable-harbor--corporate-headquarters-closeout)
 <a id="what-remains-unknown"></a>

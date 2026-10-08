@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Read the engagement model, delivery practices and matter economics together. Contractual terms and external execution retain their stated limits.
+Follow a client matter through investigation, delivery, review and its economics.
 
 ## Read the records
 

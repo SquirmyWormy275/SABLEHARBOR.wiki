@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Use the catalog guide to query and trace the archive. An index helps locate a record; it does not add authority to that record.
+Find the tools and source history used to catalog and maintain the archive.
 
 ## Read the records
 

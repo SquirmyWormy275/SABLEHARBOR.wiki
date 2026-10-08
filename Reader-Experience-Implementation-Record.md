@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/reader/READER_DELIVERY.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/READER_DELIVERY.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Reader experience implementation record
 
@@ -9,7 +9,7 @@
 **Branch:** `build/universe-reader-experience`.
 **State:** accepted repository reading layer in [PR #128](https://github.com/SquirmyWormy275/SABLEHARBOR/pull/128), merge `4b5b0c0b47692bd65fffcea94b5a4f28abf1346d`. No live GitHub Wiki publication.
 
-The implementation and counts below describe that original delivery. Current file counts live in the generated [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library). The [reader continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/reader/CONTINUATION.md) records later work.
+The implementation and counts below describe that original delivery. Current file counts live in the generated [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library). The [reader continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/CONTINUATION.md) records later work.
 
 <details>
 <summary>On this page</summary>

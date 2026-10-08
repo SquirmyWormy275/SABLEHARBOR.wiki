@@ -10,6 +10,8 @@
 - [History and subjects](History-and-Relationships)
 - [Locations and facilities](Locations)
 - [Document library](Document-Library)
+- [All files](Files)
+- [Audit practice](Audit)
 - [Records and decisions](Records-and-Decisions)
 - [Full-text reading room](Reading)
 

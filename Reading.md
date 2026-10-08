@@ -1,10 +1,10 @@
 # Reading room
 
-Read the accepted public records in full inside the Wiki. Business and department articles include their core operating text; these editions provide the supporting doctrine, rosters, history, finance, places and exercises.
+Read the company documents in full, grouped by subject below. For an introduction, start with a business or department article.
 
-[Wiki home](Home) · [Businesses](Businesses) · [Departments](Departments) · [History](History-and-Relationships)
+[Wiki home](Home) · [All files](Files) · [Businesses](Businesses) · [Departments](Departments) · [History](History-and-Relationships)
 
-Source wording is preserved. Acceptance into the repository does not turn a provisional assumption, historical proposal, generated scenario or open decision into established fact. Pending legal publications and private evidence are outside this edition.
+Earlier documents retain their dates and status. [Records and decisions](Records-and-Decisions) explains how later decisions relate to them.
 
 - [Advisory matters](Advisory-matters-Reading-Room) — 9 full records
 - [Identity and artwork](Identity-and-artwork-Reading-Room) — 1 full records

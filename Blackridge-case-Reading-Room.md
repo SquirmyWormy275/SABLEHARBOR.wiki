@@ -2,7 +2,7 @@
 
 [All topics](Reading) · [Wiki home](Home)
 
-Keep the 2015 Blackridge case separate from Sable Harbor’s company history and books. Match the dataset profile, period and version to the exercise.
+Explore the separate 2015 Blackridge mining case using the dataset profile and period named in the exercise.
 
 ## Read the records
 

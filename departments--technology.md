@@ -13,14 +13,20 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to anti bureaucracy rule](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#anti-bureaucracy-rule)
 <a id="boundaries-and-unresolved-detail"></a>
 - [Continue to boundaries and unresolved detail](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#what-remains-unknown)
+<a id="documents"></a>
+- [Continue to documents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#documents)
 <a id="employee-dignity-and-surveillance-boundary"></a>
 - [Continue to employee dignity and surveillance boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#employee-dignity-and-surveillance-boundary)
+<a id="employee-technology-and-shared-infrastructure"></a>
+- [Continue to employee technology and shared infrastructure](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#employee-technology-and-shared-infrastructure)
 <a id="enterprise-technology-services"></a>
 - [Continue to enterprise technology services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#enterprise-technology-services)
 <a id="in-depth-reading"></a>
 - [Continue to in depth reading](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#in-depth-reading)
 <a id="operating-principles"></a>
 - [Continue to operating principles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#operating-principles)
+<a id="organization"></a>
+- [Continue to organization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#organization)
 <a id="organization-and-identity"></a>
 - [Continue to organization and identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services#organization-and-identity)
 <a id="product-lines"></a>

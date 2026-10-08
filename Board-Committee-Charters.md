@@ -1,6 +1,6 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/committees/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/committees/README.md)
 
-**Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
+Full text from the published repository snapshot. The document retains its original date and status.
 
 # Board Committee Charters
 
@@ -12,4 +12,4 @@ These five separately controlled charters reconcile to `SH-GOV-BOARD-001` and th
 - [Compensation & Human Capital](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Compensation-and-Human-Capital-Committee-Charter)
 - [Governance & Nominating](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)
 
-Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/governance/structured/board_and_committees.json).
+Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/governance/structured/board_and_committees.json).

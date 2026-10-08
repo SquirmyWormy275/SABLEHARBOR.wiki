@@ -55,7 +55,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 4.1 Incorporation
 

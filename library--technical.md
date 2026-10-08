@@ -15,6 +15,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to db](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#db)
 <a id="docs"></a>
 - [Continue to docs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docs)
+<a id="docsaudit-suite"></a>
+- [Continue to docsaudit suite](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docsaudit-suite)
 <a id="docscommercialization"></a>
 - [Continue to docscommercialization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docscommercialization)
 <a id="docshandoffs"></a>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/j2/alexandria/VISUALIZATION_AND_BRANCHING_HISTORY.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/j2/alexandria/VISUALIZATION_AND_BRANCHING_HISTORY.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -7,7 +7,7 @@
 **Document ID:** `SH-J2-ALX-VIS-001` | **Version:** 1.0.1 | **Effective:** September 2, 2026 | **Revised:** September 6, 2026 | **State:** LOCKED DIRECTION
 **Owner:** Orientation / Alexandria stewardship | **Related:** connection, provenance, temporal integrity, Daedalus | **Cross-reference:** `INSTITUTIONAL_MEMORY_AND_CONNECTION.md`; `PROVENANCE_AND_LINEAGE.md`; `DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) supersedes the earlier tentative spatial/AR direction with planned future AR and VR integration while preserving desktop usability. Earlier records remain historical; implementation details remain open.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) supersedes the earlier tentative spatial/AR direction with planned future AR and VR integration while preserving desktop usability. Earlier records remain historical; implementation details remain open.
 
 Visualization helps a person reason about institutional time and connection; it is not decorative dashboarding. Alexandria and Daedalus may present timelines, branching histories, connection maps, evidence lineage, assumption dependence, cross-business comparison, and Git-like branches of institutional understanding.
 

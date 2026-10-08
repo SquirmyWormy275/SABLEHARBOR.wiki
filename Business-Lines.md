@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/organization/charts/business-lines.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/charts/business-lines.md)
 
 **Reading edition:** Full source text from the published repository snapshot. Original status, dates, historical limits and later supersession still apply.
 
@@ -8,9 +8,9 @@
 
 Business-line membership. Legal ownership is shown separately.
 
-![Business lines](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/organization/assets/current/business-lines.png)
+![Business lines](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/business-lines.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/organization/assets/current/business-lines.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/business-lines.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -36,8 +36,8 @@ Business-line membership. Legal ownership is shown separately.
 
 ## Sources
 
-- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/industrial/source/entities.json)
+- [industrial/source/entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/industrial/source/entities.json)
 - [docs/business-lines/FOUNDRY_FIELD.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field-Current-Business-Dossier)
 - [docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout)
-- [docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b40ba58e8c1f7c89b244ac8a35da636b57a77804/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
+- [docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/75a40fffc130616cea1fc768e978c2d22c65dbf8/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
 - [docs/canon/CRADLE_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout)

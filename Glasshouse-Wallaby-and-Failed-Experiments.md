@@ -2,10 +2,10 @@
 
 Glasshouse and Wallaby were unsuccessful projects whose lessons shaped later work.
 
-| Project | Recorded outcome | Controlling reading |
+| Project | Recorded outcome | Read more |
 |---|---|---|
 | Glasshouse | Underground machine vision works under controlled conditions but fails amid dust, moisture, condensation, glare and ordinary mine contamination. The project fails as designed. | [Corporate lore, section 8.2](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
-| Wallaby | An investigated tailings/process-residue opportunity is abandoned. Maeve's material-genealogy insight changes the later search method; it does not rescue Wallaby. | [Corporate lore, section 11.5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [Cradle closeout, section 4](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) |
+| Wallaby | An investigated tailings/process-residue opportunity is abandoned. Maeve's material-genealogy insight changes the later search method; it does not rescue Wallaby. | [Corporate lore, section 11.5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [Cradle history, section 4](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) |
 
 A useful case question is which physical assumption invalidated the original design or sampling plan, what evidence revealed it, and which later procedure changed. Read the [Willow business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow) and [Cradle host interfaces](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) for the surviving work.
 
@@ -36,7 +36,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 8.1 The 2023 inventory
 

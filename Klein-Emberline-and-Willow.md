@@ -4,15 +4,15 @@ Klein was an engineering outpost near Pittsburgh. Emberline was a coal-facing co
 
 | Subject | Historical scope | Read and inspect |
 |---|---|---|
-| Klein | Gid Voss's Pittsburgh-area coal/industrial mandate and engineering outpost, 2020–2022. The operating concept ends when Willow is created. | [Name and identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity), [approved logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/klein__primary-horizontal.png) |
-| Emberline | Caleb Hargrove's Charleston-centered commercial coal, field and paid-experiment program, formalized in 2022 and active through 2025. | [Lore section 7.3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [approved identity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Emberline-Approved-Visual-Identity), [logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/emberline__primary-horizontal.png) |
-| Willow | The bounded laboratory created from surviving experimental capability in 2022; a current business, with the Fort as its Pittsburgh-area physical center. | [Current business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow), [Willow/Klein closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) |
+| Klein | Gid Voss's Pittsburgh-area coal/industrial mandate and engineering outpost, 2020–2022. The operating concept ends when Willow is created. | [Name and identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity), [logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/assets/brand/logos/klein__primary-horizontal.png) |
+| Emberline | Caleb Hargrove's Charleston-centered commercial coal, field and paid-experiment program, formalized in 2022 and active through 2025. | [Lore section 7.3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [brand history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Emberline-Approved-Visual-Identity), [logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/assets/brand/logos/emberline__primary-horizontal.png) |
+| Willow | The laboratory created from surviving experimental capability in 2022; a current business, with the Fort as its Pittsburgh-area physical center. | [Current business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow), [Willow/Klein history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) |
 
-The closeout supplies the specific 2018 instrumentation incident and the Sar-e-Sang governance history where earlier lore left detail open. Read it before inferring wrongdoing or a formal investigation from a near miss. Surviving Klein signs, prototypes and the Fort's Museum are historical objects, not a surviving shadow department or public museum operation.
+The Willow/Klein history describes the 2018 instrumentation incident and the Sar-e-Sang governance history in more detail. Read it before inferring wrongdoing or a formal investigation from a near miss. Surviving Klein signs, prototypes and the Fort's Museum are historical objects, not a surviving shadow department or public museum operation.
 
 For financial review, open the [Willow/Klein finance model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model). The transition was internal and is recorded on the parent’s books. Emberline's enduring work passes into Foundry, Willow, field operations and Advisory; that does not create a new current subsidiary.
 
-[Existing research-history chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History) · [Research artifacts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-Artifacts)
+[Research-history chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History) · [Research artifacts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-Artifacts)
 
 [Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -39,7 +39,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: Willow / Klein — corporate and site record
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/WILLOW_KLEIN_CORPORATE_RECORD.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/WILLOW_KLEIN_CORPORATE_RECORD.md)
 
 **Naming revision:** September 7, 2026, under the [Klein decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity). The substantive September 6 closeout remains in force.
 

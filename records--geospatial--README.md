@@ -9,6 +9,8 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="current-source-authority"></a>
 - [Continue to current source authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework#current-source-authority)
+<a id="explore-the-places"></a>
+- [Continue to explore the places](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework#explore-the-places)
 <a id="facility-planning-workbench"></a>
 - [Continue to facility planning workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework#facility-planning-workbench)
 <a id="geographic-evidence-delivery"></a>

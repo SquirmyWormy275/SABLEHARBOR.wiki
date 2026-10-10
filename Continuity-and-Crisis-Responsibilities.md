@@ -2,12 +2,12 @@
 
 Continuity work brings together corporate governance, technology recovery, facilities and independent review. The Corporate Secretary coordinates the governance work within OGC and ESS; operating teams carry out their recovery responsibilities. The [headquarters record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) describes those roles.
 
-| Question | Existing route |
+| Question | Start here |
 |---|---|
 | Who coordinates crisis governance and formal records? | [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary), [General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel) |
 | Where are technology recovery responsibilities and dependencies documented? | [Technology](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services), [runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation), [assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
 | Where are workplace and physical-security dependencies? | [Facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facilities-and-Workplace-Services), [Security](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security), [service dependencies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) |
-| How can a reader examine a failed or incomplete recovery exercise? | [Native CCF procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures), [accepted assurance workbench scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) |
+| How can a reader examine a failed or incomplete recovery exercise? | [Control-testing procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures), [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) |
 | How is independent assurance kept separate from management? | [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit), [ESS/independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) |
 
 A useful exercise follows one service dependency, the stated recovery requirement, the evidence actually available, and the responsible review path. Record missing evidence separately from a test failure. A successful synthetic restore does not establish enterprise-wide operating effectiveness, and planning capacity does not prove that a provider contract or deployment exists.
@@ -39,7 +39,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 3. OGC doctrine
 

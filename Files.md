@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 6,742 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 6,743 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -39,7 +39,7 @@ This directory lists all 6,742 files in the published repository snapshot. Each 
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 134 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 135 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 3 |
 | [Procurement records](Files--docs-procurement) | 1 |

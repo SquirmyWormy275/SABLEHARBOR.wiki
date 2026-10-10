@@ -1,13 +1,19 @@
 # Current businesses
 
-Explore what each business does, who works there, how its finances work and where operations take place. Each article links the documents and charts for a closer look.
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments)
 
-- [Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field)
-- [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian)
-- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow)
-- [Pale Sun and Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
-- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle)
-- [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility)
-- [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory)
+Sable Harbor's businesses connect software, field work, industrial operations and professional services. Choose one to meet its people and see how its work becomes a product, a customer engagement or an operating record.
 
-[History and external relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+| Business | What you can explore |
+|---|---|
+| [Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field) | Production tracking, maintenance, reconciliations and the software used to handle operating exceptions. |
+| [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian) | Investigations, operating data, evidence review and the management of client work. |
+| [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow) | Industrial prototypes, sensors, software and experimental processes. |
+| [Pale Sun and Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash) | A Wyoming uranium mine, its acquisition, production, processing and transport. |
+| [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle) | Recovery of rare-earth materials from industrial byproducts and mine water. |
+| [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) | Rail, truck, terminal and warehouse services for industrial customers. |
+| [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory) | Client investigations, intelligence teams and improvements to business operations. |
+
+Each guide links the relevant accounts, contracts, people and places. For accounting work, use the [legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership) as well: a business line is not necessarily a separate legal entity.
+
+The [history and external relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) directory covers earlier programs, host businesses and separate cases. The [department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) introduces the people who support and review current operations.

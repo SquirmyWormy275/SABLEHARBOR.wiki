@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -6,17 +6,10 @@ Full text from the published repository snapshot. The document retains its origi
 
 [Current locations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) describes the offices and operating sites. For the decisions behind the maps, use [Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions#locations). The package editions below retain their own dates and scope.
 
-[R02 facility drill-down atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/maps/index.html) · [Campus and floor programme](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Programme-and-Atlas-R02-and-V0.2.0) · [Individual plans](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0)
-
-Facility successor v0.2.0 preserves the approved R01 Sacramento four-building/ten-floor baseline. Its original facility subpackage contains 58 sheets across 16 sites; the [accepted runtime bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/RUNTIME_BRIDGE.json) reuses twelve existing runtime plates and adds three location packages, one proposed building and one floor. Combined totals are 19 locations, 18 buildings, 25 floors and 70 facility/runtime plates in 210 SVG/PNG/PDF assets, plus eleven preserved rc4 map records: 81 maps. Accepted runtime main is `b83e4be2182a5e4143808a3dab5f8d929a133caf`; final integration QA, CI and release gates remain pending.
-
-**v0.1.0-rc4 — reconciled to accepted September 7 canon.** The integration closes the superseded Geo draft work; the full geographic engineering program remains incomplete.
-
-Open the [eleven-sheet atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/maps/SABLE_HARBOR_Geographic_Framework_Atlas_v0.1.0-rc4.pdf), [GeoPackage](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/master/sable_harbor_master_v0.1.gpkg), [portable QGIS project](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/qgis/sable_harbor_master.qgz), or [closeout matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md).
-
 <details>
 <summary>On this page</summary>
 
+- [Explore the places](#explore-the-places)
 - [Current source authority](#current-source-authority)
 - [Rebuild and check](#rebuild-and-check)
 - [Preservation and delivery](#preservation-and-delivery)
@@ -25,9 +18,30 @@ Open the [eleven-sheet atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blo
 
 </details>
 
+## Explore the places
+
+Start with the [Sacramento visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png), browse the [individual maps and floor plans](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0), or download the [facility atlas PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/maps/SABLE_HARBOR_Facility_Atlas_v0.2.0.pdf). The [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/maps/index.html) runs locally from a downloaded checkout, not inside GitHub.
+
+| Edition | What it contains |
+|---|---|
+| [Facility atlas v0.2.0 / R02](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/releases/FACILITY_ATLAS_RELEASES.md) | Published September 11, 2026. It preserves the approved four-building, ten-floor Sacramento baseline and connects site, building and floor plans with the runtime locations. |
+| [Geographic evidence v1.5.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/releases/GEOGRAPHIC_EVIDENCE_1_5_0_RECEIPT.md) | Published September 29, 2026. The complete declared synthetic geographic edition, including its preserved earlier package and supplement. |
+| [Geographic framework v0.1.0-rc4](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/maps/SABLE_HARBOR_Geographic_Framework_Atlas_v0.1.0-rc4.pdf) | The earlier eleven-sheet context atlas. Its [GeoPackage](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/master/sable_harbor_master_v0.1.gpkg), [QGIS project](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/qgis/sable_harbor_master.qgz) and [closeout matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md) retain that edition's dates and limitations. |
+
+A published plan is not a completed building, a survey or a property conveyance. Use the [locations guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) to distinguish offices, operating sites, shared accommodation and proposed facilities. The 1898/1954 rail alignments remain unlocated; later illustrative history does not establish their real positions.
+
+<details>
+<summary>Atlas inventory and earlier editions</summary>
+
+The original facility subpackage contains 58 sheets across 16 sites. The [runtime bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/facilities/RUNTIME_BRIDGE.json) reuses twelve existing plates and adds three location packages, one proposed building and one floor. The combined inventory is 19 locations, 18 buildings, 25 floors and 70 facility/runtime plates in 210 SVG/PNG/PDF assets, plus eleven preserved rc4 context records: 81 maps. The [facility release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/releases/FACILITY_ATLAS_RELEASES.md) provides the checks and publication history.
+
+The rc4 framework was reconciled to September 7 company decisions. Its original open-work statements describe that edition, not the later v1.5.0 delivery. Engineering, survey and real-world rights limitations remain in force.
+
+</details>
+
 ## Current source authority
 
-The enterprise Geo package is a combined view. `sources/catalog.json` governs its enterprise object/provenance register. The accepted `industrial/source/operations.json`, `industrial/source/entities.json` and `industrial/source/geography/network.geojson` govern industrial identities and geometry. `scripts/sync_industrial.py` consumes those sources and rejects unreviewed source-hash drift. It does not edit industrial or finance inputs.
+The geographic package brings several source sets together. `sources/catalog.json` governs its enterprise object/provenance register. The accepted `industrial/source/operations.json`, `industrial/source/entities.json` and `industrial/source/geography/network.geojson` govern industrial identities and geometry. `scripts/sync_industrial.py` consumes those sources and rejects unreviewed source-hash drift. It does not edit industrial or finance inputs.
 
 - Bedford: Cradle’s Fairmont / White Hall-area center. The September 13 decision selects a 15.27-acre fictional redevelopment footprint. Belle/Kanawha is historical siting, not a current operation; the selected footprint is not a real property conveyance.
 - The Fort: Willow’s Hazelwood, Pittsburgh compound, with Big Shed research, Small Shed administration/temporary lodging, White Shed intake/storage and the Museum working yard. The September 13 decision selects a 10.65-acre fictional footprint and preserves the staged 2024 move. The earlier Klein shop remains a distinct historical premise.
@@ -36,7 +50,7 @@ The enterprise Geo package is a combined view. `sources/catalog.json` governs it
 - The industrial case supplies 12 facilities, 31 track-register segments, 26 structures and ten history events. The 1898/1954 physical alignments remain unlocated; current geometry is not backdated into those epochs. All 2025 Red Wash transport remains external-carrier. Uranium custody remains OPEN_GATED.
 - Legal mapping follows SHI → SHIH → Pale Sun → Red Wash and SHIH → ARU → BS&T. Northstar Minerals, Inc. remains external.
 
-The [accepted runtime decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md) select Switch Reno primary and IDACORE Boise recovery. Contracts and operation remain unestablished. Northern Nevada is an acquired fictional planning parcel in preconstruction; proposed building drawings do not depict a completed shell.
+The [accepted runtime decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md) select Switch Reno primary and IDACORE Boise recovery. Those selections alone do not establish signed contracts or operating services. Northern Nevada is an acquired fictional planning parcel in preconstruction; proposed building drawings do not depict a completed shell.
 
 ## Rebuild and check
 
@@ -55,16 +69,16 @@ The census command is `python geospatial/scripts/census.py --ref <accepted-canon
 
 ## Preservation and delivery
 
-[PR source inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/history/PR_SOURCE_INVENTORY.json) records every Geo path/blob in PRs #94 and #96 at immutable commits. Earlier source quotations, snapshots and superseded geometry remain traceable. Old rc1/rc2/rc3 ZIPs remain at their original immutable branch paths; no old package bytes are replaced. New distributable bundles belong in GitHub Releases under the repository packaging policy; `scripts/package_release.py` writes only to ignored `dist/`.
+[PR source inventory](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/history/PR_SOURCE_INVENTORY.json) records every Geo path/blob in PRs #94 and #96 at immutable commits. Earlier source quotations, snapshots and superseded geometry remain traceable. Old rc1/rc2/rc3 ZIPs remain at their original immutable branch paths; no old package bytes are replaced. New distributable bundles belong in GitHub Releases under the repository packaging policy; `scripts/package_release.py` writes only to ignored `dist/`.
 
-[Validation report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/reports/GEOSPATIAL_VALIDATION_REPORT.md), [industrial reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/reports/INDUSTRIAL_RECONCILIATION.json), and [open questions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/registers/OPEN_GEOGRAPHIC_QUESTIONS_v0.1.md) state the actual limits. A valid framework is not a surveyed estate, a completed 50-section program, or a claim of actual land/rail rights.
+[Validation report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/reports/GEOSPATIAL_VALIDATION_REPORT.md), [industrial reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/reports/INDUSTRIAL_RECONCILIATION.json), and [open questions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/registers/OPEN_GEOGRAPHIC_QUESTIONS_v0.1.md) describe the earlier framework’s limits. For the later delivered scope, use the [v1.5.0 receipt](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/releases/GEOGRAPHIC_EVIDENCE_1_5_0_RECEIPT.md). Neither edition establishes surveyed boundaries or real land and rail rights.
 
 ## Facility planning workbench
 
-[Open the offline workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/maps/workbench.html) for capacity scenarios, source-change impacts, architectural readiness and controlled evidence intake. [Methods and commands](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/workbench/README.md).
+[Open the offline workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/maps/workbench.html) for capacity scenarios, source-change impacts, architectural readiness and controlled evidence intake. [Methods and commands](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/facilities/workbench/README.md).
 
 [Spatial review and architectural addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Spatial-Architectural-Addendum-V1.0.0) adds coordinated building views and official Sacramento reference layers to the existing atlas.
 
 ## Geographic evidence delivery
 
-The [portable geographic evidence package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/closeout/README.md) joins the accepted spatial layers with site-source bindings, explicit occupancy limits, the residual occurrence population and source/OCR review tables. Its native QGIS project is relocation-tested. [Versioned downloads](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/releases/GEOGRAPHIC_EVIDENCE_RELEASES.md) preserve the distinction between a complete package and unresolved geographic facts.
+The [portable geographic evidence package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/closeout/README.md) joins the accepted spatial layers with site-source bindings, explicit occupancy limits, the residual occurrence population and source/OCR review tables. Its native QGIS project is relocation-tested. [Versioned downloads](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/releases/GEOGRAPHIC_EVIDENCE_RELEASES.md) preserve the distinction between a complete package and unresolved geographic facts.

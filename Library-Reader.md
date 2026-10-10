@@ -22,8 +22,8 @@ Browse the documents below, grouped by folder. Earlier editions remain available
 
 ## `docs/reader`
 
-- [Protecting accepted visual files](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/APPROVED_ASSET_PROTECTION.md) — MD
-- [Reader and evidence continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/CONTINUATION.md) — MD
+- [Protecting accepted visual files](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/APPROVED_ASSET_PROTECTION.md) — MD
+- [Reader and evidence continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/CONTINUATION.md) — MD
 - [Reader experience implementation record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reader-Experience-Implementation-Record) — MD
 - [Sources, formats, and reading the archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) — MD
 - [Using the Sable Harbor universe](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe) — MD
@@ -37,36 +37,36 @@ Browse the documents below, grouped by folder. Earlier editions remain available
 
 ## `docs/reader/overnight`
 
-- [Overnight accounting, legal and reader delivery](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/overnight/RESULTS.md) — MD
-- [Accounting and legal design review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/overnight/REVIEW.md) — MD
-- [Overnight reader and evidence work](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/overnight/START.md) — MD
+- [Overnight accounting, legal and reader delivery](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/overnight/RESULTS.md) — MD
+- [Accounting and legal design review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/overnight/REVIEW.md) — MD
+- [Overnight reader and evidence work](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/overnight/START.md) — MD
 
 ## `docs/reader/reconciliation`
 
-- [CONTRIBUTING.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/CONTRIBUTINGmd-records.md) — MD
-- [LICENSE.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/LICENSEmd-records.md) — MD
-- [Document counterpart reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/README.md) — MD
-- [RED_WASH.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/RED_WASHmd-records.md) — MD
-- [Operating-release counterpart follow-up](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/RELEASE_FOLLOW_UP.md) — MD
-- [SECURITY.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/SECURITYmd-records.md) — MD
-- [assets counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/assets-records.md) — MD
-- [blackridge counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/blackridge-records.md) — MD
-- [docs counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/docs-records.md) — MD
-- [enterprise counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/enterprise-records.md) — MD
-- [geospatial counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/geospatial-records.md) — MD
-- [.github counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/github-records.md) — MD
-- [red_wash counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/reconciliation/red_wash-records.md) — MD
+- [CONTRIBUTING.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/CONTRIBUTINGmd-records.md) — MD
+- [LICENSE.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/LICENSEmd-records.md) — MD
+- [Document counterpart reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/README.md) — MD
+- [RED_WASH.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/RED_WASHmd-records.md) — MD
+- [Operating-release counterpart follow-up](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/RELEASE_FOLLOW_UP.md) — MD
+- [SECURITY.md counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/SECURITYmd-records.md) — MD
+- [assets counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/assets-records.md) — MD
+- [blackridge counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/blackridge-records.md) — MD
+- [docs counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/docs-records.md) — MD
+- [enterprise counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/enterprise-records.md) — MD
+- [geospatial counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/geospatial-records.md) — MD
+- [.github counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/github-records.md) — MD
+- [red_wash counterpart dispositions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/reconciliation/red_wash-records.md) — MD
 
 ## `docs/reader/transactions`
 
-- [Legal evidence priorities for the reader exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/transactions/GAP_PRIORITIES.md) — MD
+- [Legal evidence priorities for the reader exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/transactions/GAP_PRIORITIES.md) — MD
 - [Transaction and legal records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) — MD
-- [Legal record reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/transactions/RECONCILIATION.md) — MD
+- [Legal record reconciliation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/transactions/RECONCILIATION.md) — MD
 
 ## `docs/reader/usability`
 
-- [Practical reading routes: verification record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/usability/README.md) — MD
-- [Reader task checks](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/reader/usability/REVIEW_2026-09-13.md) — MD
+- [Practical reading routes: verification record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/usability/README.md) — MD
+- [Reader task checks](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/usability/REVIEW_2026-09-13.md) — MD
 
 ## `docs/wiki`
 

@@ -1,8 +1,10 @@
 # Explore Sable Harbor
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9b1b5dceca26524f4d357363f132c6c13dea9da7/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
 
-Sable Harbor develops industrial software, operates resource businesses, and provides professional services. This Wiki introduces its businesses and corporate functions: who works there, what they do, how the finances work, and where operations take place. Each article explains the subject first. Supporting records are available at the end when you need to inspect them.
+Welcome to Sable Harbor. This fictional company develops industrial software, operates resource businesses and provides professional services. Meet its people, explore their workplaces and follow the records behind their work—from a customer invoice to an acquisition or a mine's operating plan.
+
+You can browse the company out of curiosity or use its records for accounting, audit and business exercises. Start with whatever interests you; you do not need to read the archive in order.
 
 [Start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Start-Here) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) · [Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) · [Document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) · [Full-text reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading)
 
@@ -22,25 +24,25 @@ Sable Harbor develops industrial software, operates resource businesses, and pro
 
 ## Start your reading
 
-Choose a business or department below, or open [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) to find a particular document, dataset, map or program. The file directory takes you from this page to any original in three clicks: directory, collection, file. Articles link the documents that explain their work; the [records guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions) brings the decision history together.
+Choose a business or department below. Each guide introduces its work and points to useful records when you are ready to look closer. Looking for a particular document, dataset, map or program? [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) takes you there in three clicks: directory, collection, original.
 
-For practical work, try the [acquisition exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reconcile-the-ARU-Acquisition-to-Its-Opening-Books), [invoice exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger), or [contract review exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Turn-the-TaylorRed-Wash-Terms-Into-A-Testable-Obligation-Register). You can read the instructions in the Wiki and download the linked Excel, PDF, or SQLite files as needed.
+For a first exercise, try [tracing an invoice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger). It connects contract terms, dated movements and journal entries. The [acquisition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reconcile-the-ARU-Acquisition-to-Its-Opening-Books) and [contract review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Turn-the-TaylorRed-Wash-Terms-Into-A-Testable-Obligation-Register) exercises offer other ways in. Read the instructions here and download the linked records as you go.
 
 <a id="find-records-for-a-task"></a>
 
 ## Try an exercise
 
-The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) introduces the delivered audit workspace and the accounting and control exercises. The [three document exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records) cover acquisition accounting, invoice tracing and contract review.
+The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) introduces the audit workspace and the accounting and control exercises. The [three document exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records) cover acquisition accounting, invoice tracing and contract review.
 
 | I want to… | Open first | Then inspect |
 |---|---|---|
 | Reconcile an invoice, revenue balance, or cash shortfall | [Accounting exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) | The named workbook sheets and supporting files for the same release, unit, and period. |
-| Work through an audit engagement | [Local audit workspace](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/audit-suite/LOCAL_WORKSPACE.md) | Request and collect company originals, select samples, record findings and prepare reviewed workpapers in CLEAN or MESSY cases. |
+| Work through an audit engagement | [Local audit workspace](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/audit-suite/LOCAL_WORKSPACE.md) | Request and collect company originals, select samples, record findings and prepare reviewed workpapers in CLEAN or MESSY cases. |
 | Test a control and follow an exception | [CCF example procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) | The records tested, original result, waiver, and independent retest. |
 | Prepare a SOC-oriented evidence request or compare frameworks | [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) | Excel/HTML workpapers for local use, a source inventory, and the review tasks needed to complete the assessment. |
 | Review a purchase or an operating investment | [Industrial case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Transaction documents, operating constraints, and financial schedules for the selected scenario. |
 | Understand who decides and who reviews | [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) | Organization charts, authority documents, and dated Board records. |
-| Visit or inspect the campus concept | [Selected V08 visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | The [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview, or the [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for site, building, and floor plans. |
+| Visit or inspect the campus concept | [Sacramento visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | The [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview, or the [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for site, building, and floor plans. |
 
 The [full exercise guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe) includes more exercises and explains what to produce. Use the [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) to find files by subject or format.
 
@@ -56,7 +58,7 @@ The [full exercise guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Us
 | [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) | Rail, truck, terminal, and warehouse services for industrial customers. |
 | [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory) | Investigates business problems, builds client intelligence teams, and improves operations. |
 
-[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a9810adc673134b41b3ed2b5ab7c6c4ee5da73fa/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
+[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
 
 This chart shows business-line relationships. For legal entities and consolidation, use the [legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership).
 
@@ -77,6 +79,8 @@ These groups make the directory easier to browse; they are not an organization c
 
 ## Places, records, and history
 
+Take a look around the workplaces, follow a transaction or read how the company developed.
+
 - [Locations and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) — Offices, operating sites, shared accommodation, maps and floor plans.
 - [Organization charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) — Businesses, people, institutions, external parties, and historical relationships.
 - [Legal and transaction records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) — Commercial, corporate, acquisition, and host-rights documents, with accounting links and missing evidence identified.
@@ -85,7 +89,7 @@ These groups make the directory easier to browse; they are not an organization c
 - [History and external subjects](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) — Nine guides to people, former programs, host relationships, and separate cases.
 - [Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions) — Supporting sources, approval history and the decisions that replaced older records.
 - [Historical and external relationships](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) — How former programs, host operators, and counterparties differ from current businesses.
-- [Approved identity assets](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Logo-System-V0.1.0) — Current logos and the original artwork that must be preserved.
+- [Logos and brand artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Logo-System-V0.1.0) — The company’s logos and original artwork.
 
 ## How to read
 
@@ -93,4 +97,4 @@ Read Markdown directly on GitHub. Open PDFs for formatted documents, and downloa
 
 The [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) points to the original files rather than keeping separate copies. It includes historical material, so check each record's date and status before treating it as current. Some figures are conditional scenarios or reconstructions, not observed history. The [source guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) explains these distinctions and why documents are maintained in three forms.
 
-For terminology, use the [glossary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glossary). For accepted resolutions and further work, see [decisions and remaining work](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions).
+Unfamiliar term? Try the [glossary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glossary). The detailed approval history lives in [Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions), with [decisions and remaining work](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) explaining what has been completed and what comes next. Supporting records stay available without interrupting the company guides.

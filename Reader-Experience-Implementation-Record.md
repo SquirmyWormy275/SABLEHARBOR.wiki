@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/READER_DELIVERY.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/reader/READER_DELIVERY.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -9,7 +9,7 @@ Full text from the published repository snapshot. The document retains its origi
 **Branch:** `build/universe-reader-experience`.
 **State:** accepted repository reading layer in [PR #128](https://github.com/SquirmyWormy275/SABLEHARBOR/pull/128), merge `4b5b0c0b47692bd65fffcea94b5a4f28abf1346d`. No live GitHub Wiki publication.
 
-The implementation and counts below describe that original delivery. Current file counts live in the generated [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library). The [reader continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/reader/CONTINUATION.md) records later work.
+The implementation and counts below describe that original delivery. Current file counts live in the generated [library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library). The [reader continuation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/reader/CONTINUATION.md) records later work.
 
 <details>
 <summary>On this page</summary>

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/charts/people-original-eight.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/charts/people-original-eight.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -10,9 +10,9 @@ Historical founding-cohort membership, not current employee headcount or reporti
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/assets/current/people-original-eight.png)
+![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/people-original-eight.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Titles show latest recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023.
 

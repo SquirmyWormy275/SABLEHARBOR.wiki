@@ -8,12 +8,12 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 6,743 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 6,751 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
 | [Repository guides and configuration](Files--repository) | 14 |
-| [GitHub workflows and templates](Files--github) | 29 |
+| [GitHub workflows and templates](Files--github) | 30 |
 | [Artwork and identity](Files--assets) | 178 |
 | [Audit workspace browser](Files--audit-suite-web) | 229 |
 | [Blackridge case](Files--blackridge) | 77 |
@@ -22,7 +22,7 @@ This directory lists all 6,743 files in the published repository snapshot. Each 
 | [General document indexes](Files--docs) | 2 |
 | [Advisory practice](Files--docs-advisory) | 38 |
 | [Accounting and audit cases](Files--docs-audit) | 8 |
-| [Audit workspace guides](Files--docs-audit-suite) | 3 |
+| [Audit workspace guides](Files--docs-audit-suite) | 6 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
@@ -39,7 +39,7 @@ This directory lists all 6,743 files in the published repository snapshot. Each 
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 135 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 136 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 3 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -95,8 +95,8 @@ This directory lists all 6,743 files in the published repository snapshot. Each 
 | [Financial application source](Files--src) | 37 |
 | [Tests — part 1](Files--tests-1) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
-| [Tests — part 3](Files--tests-3) | 90 |
-| [Build and publication tools](Files--tools) | 143 |
+| [Tests — part 3](Files--tests-3) | 92 |
+| [Build and publication tools](Files--tools) | 144 |
 
 ## Download packages
 

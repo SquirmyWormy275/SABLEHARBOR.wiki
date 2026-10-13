@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/red_wash/logistics/ARU_BST_INTERFACE_AND_DEPENDENCY_RECORD.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-records-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/red_wash/logistics/ARU_BST_INTERFACE_AND_DEPENDENCY_RECORD.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -132,11 +132,11 @@ regulatory approvals are not fabricated by this record.
 
 ## Current evidence navigation
 
-- [Operating source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/industrial/source/operations.json): capacities, facilities,
+- [Operating source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/industrial/source/operations.json): capacities, facilities,
   equipment, represented crafts, safety history, rates and the modeled SLA calendar.
-- [Finance source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/industrial/source/finance.json): acquisition and operating
+- [Finance source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/industrial/source/finance.json): acquisition and operating
   schedules, capital timing, invoice elimination and funding.
-- [Corporate sources](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9b1b5dceca26524f4d357363f132c6c13dea9da7/industrial/source/entities.json): ownership and authority.
+- [Corporate sources](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/industrial/source/entities.json): ownership and authority.
 - [Industrial case](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide): controlled documents, generated
   evidence, maps, build instructions and participant-edition manifest.
 

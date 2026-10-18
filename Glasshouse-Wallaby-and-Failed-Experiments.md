@@ -36,7 +36,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 8.1 The 2023 inventory
 

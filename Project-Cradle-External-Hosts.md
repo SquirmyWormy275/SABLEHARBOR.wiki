@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/charts/external-cradle-hosts.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/charts/external-cradle-hosts.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/external-cradle-hosts.png)
+![Project Cradle — external hosts](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/external-cradle-hosts.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f9c5829a55255b71b4535c28ae3106306bf1a3b6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/external-cradle-hosts.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

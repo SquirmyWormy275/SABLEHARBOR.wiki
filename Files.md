@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 6,751 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,549 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -22,25 +22,48 @@ This directory lists all 6,751 files in the published repository snapshot. Each 
 | [General document indexes](Files--docs) | 2 |
 | [Advisory practice](Files--docs-advisory) | 38 |
 | [Accounting and audit cases](Files--docs-audit) | 8 |
-| [Audit workspace guides](Files--docs-audit-suite) | 6 |
+| [Audit workspace guides — part 1](Files--docs-audit-suite-1) · [All parts](Files--docs-audit-suite) | 250 |
+| [Audit workspace guides — part 2](Files--docs-audit-suite-2) | 250 |
+| [Audit workspace guides — part 3](Files--docs-audit-suite-3) | 250 |
+| [Audit workspace guides — part 4](Files--docs-audit-suite-4) | 250 |
+| [Audit workspace guides — part 5](Files--docs-audit-suite-5) | 250 |
+| [Audit workspace guides — part 6](Files--docs-audit-suite-6) | 250 |
+| [Audit workspace guides — part 7](Files--docs-audit-suite-7) | 250 |
+| [Audit workspace guides — part 8](Files--docs-audit-suite-8) | 250 |
+| [Audit workspace guides — part 9](Files--docs-audit-suite-9) | 250 |
+| [Audit workspace guides — part 10](Files--docs-audit-suite-10) | 250 |
+| [Audit workspace guides — part 11](Files--docs-audit-suite-11) | 250 |
+| [Audit workspace guides — part 12](Files--docs-audit-suite-12) | 250 |
+| [Audit workspace guides — part 13](Files--docs-audit-suite-13) | 250 |
+| [Audit workspace guides — part 14](Files--docs-audit-suite-14) | 250 |
+| [Audit workspace guides — part 15](Files--docs-audit-suite-15) | 250 |
+| [Audit workspace guides — part 16](Files--docs-audit-suite-16) | 250 |
+| [Audit workspace guides — part 17](Files--docs-audit-suite-17) | 250 |
+| [Audit workspace guides — part 18](Files--docs-audit-suite-18) | 250 |
+| [Audit workspace guides — part 19](Files--docs-audit-suite-19) | 250 |
+| [Audit workspace guides — part 20](Files--docs-audit-suite-20) | 250 |
+| [Audit workspace guides — part 21](Files--docs-audit-suite-21) | 250 |
+| [Audit workspace guides — part 22](Files--docs-audit-suite-22) | 250 |
+| [Audit workspace guides — part 23](Files--docs-audit-suite-23) | 250 |
+| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 50 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
 | [Control framework documents](Files--docs-controls) | 16 |
 | [Facility source documents](Files--docs-facilities) | 12 |
-| [Finance and accounting records — part 1](Files--docs-finance-1) | 250 |
+| [Finance and accounting records — part 1](Files--docs-finance-1) · [All parts](Files--docs-finance) | 250 |
 | [Finance and accounting records — part 2](Files--docs-finance-2) | 79 |
 | [Governance and corporate functions](Files--docs-governance) | 93 |
 | [Document completion guides](Files--docs-handoffs) | 12 |
 | [Source history and implementation records](Files--docs-internal) | 227 |
 | [J2 professional practice](Files--docs-j2) | 64 |
-| [Legal and transaction records — part 1](Files--docs-legal-1) | 250 |
+| [Legal and transaction records — part 1](Files--docs-legal-1) · [All parts](Files--docs-legal) | 250 |
 | [Legal and transaction records — part 2](Files--docs-legal-2) | 250 |
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 136 |
-| [Organization charts and rosters — part 1](Files--docs-organization-1) | 250 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 137 |
+| [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 3 |
 | [Procurement records](Files--docs-procurement) | 1 |
 | [Reading guides and exercises](Files--docs-reader) | 97 |
@@ -49,7 +72,7 @@ This directory lists all 6,751 files in the published repository snapshot. Each 
 | [Technology records](Files--docs-technology) | 1 |
 | [Wiki articles and document collections](Files--docs-wiki) | 62 |
 | [Enterprise](Files--enterprise) | 2 |
-| [Audit training service — part 1](Files--enterprise-audit-suite-1) | 250 |
+| [Audit training service — part 1](Files--enterprise-audit-suite-1) · [All parts](Files--enterprise-audit-suite) | 250 |
 | [Audit training service — part 2](Files--enterprise-audit-suite-2) | 250 |
 | [Audit training service — part 3](Files--enterprise-audit-suite-3) | 60 |
 | [Business finance models](Files--enterprise-business) | 21 |
@@ -66,13 +89,13 @@ This directory lists all 6,751 files in the published repository snapshot. Each 
 | [Completion](Files--geospatial-completion) | 27 |
 | [Docs](Files--geospatial-docs) | 13 |
 | [Engineering Review](Files--geospatial-engineering-review) | 23 |
-| [Facility plans and source data — part 1](Files--geospatial-facilities-1) | 250 |
+| [Facility plans and source data — part 1](Files--geospatial-facilities-1) · [All parts](Files--geospatial-facilities) | 250 |
 | [Facility plans and source data — part 2](Files--geospatial-facilities-2) | 250 |
 | [Facility plans and source data — part 3](Files--geospatial-facilities-3) | 49 |
 | [Finalization](Files--geospatial-finalization) | 100 |
 | [Geojson](Files--geospatial-geojson) | 28 |
 | [History](Files--geospatial-history) | 31 |
-| [Maps and floor plans — part 1](Files--geospatial-maps-1) | 250 |
+| [Maps and floor plans — part 1](Files--geospatial-maps-1) · [All parts](Files--geospatial-maps) | 250 |
 | [Maps and floor plans — part 2](Files--geospatial-maps-2) | 239 |
 | [Master](Files--geospatial-master) | 1 |
 | [Qgis](Files--geospatial-qgis) | 1 |
@@ -93,10 +116,10 @@ This directory lists all 6,751 files in the published repository snapshot. Each 
 | [Release manifests](Files--releases) | 1 |
 | [Scripts](Files--scripts) | 12 |
 | [Financial application source](Files--src) | 37 |
-| [Tests — part 1](Files--tests-1) | 250 |
+| [Tests — part 1](Files--tests-1) · [All parts](Files--tests) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
-| [Tests — part 3](Files--tests-3) | 92 |
-| [Build and publication tools](Files--tools) | 144 |
+| [Tests — part 3](Files--tests-3) | 94 |
+| [Build and publication tools](Files--tools) | 145 |
 
 ## Download packages
 

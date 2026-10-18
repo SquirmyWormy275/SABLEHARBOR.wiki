@@ -9,6 +9,8 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="authority-order"></a>
 - [Continue to authority order](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#authority-order)
+<a id="company-data-and-november-demonstration-records--october-18-publication"></a>
+- [Continue to company data and november demonstration records  october 18 publication](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#company-data-and-november-demonstration-records--october-18-publication)
 <a id="controls-and-presentation"></a>
 - [Continue to controls and presentation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Controlled-Document-Index#controls-and-presentation)
 <a id="draft-legal-gap-instruments--september-12"></a>

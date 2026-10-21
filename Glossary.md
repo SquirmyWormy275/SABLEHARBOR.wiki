@@ -2,7 +2,7 @@
 
 [Start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Start-Here) · [Open questions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
 
-These short definitions explain how to read the archive. The [source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) and [maintainer authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/MAINTAINERS.md) provide the controlling detail.
+These short definitions explain how to read the archive. The [source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) and [maintainer authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/MAINTAINERS.md) provide the controlling detail.
 
 | Term | Meaning in this archive |
 |---|---|

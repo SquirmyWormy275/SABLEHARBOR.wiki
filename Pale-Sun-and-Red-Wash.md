@@ -2,7 +2,7 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/55a2a21d7da8f0349118c4d64373afd873e3f87c/assets/brand/logos/pale_sun__canonical.png" alt="Pale Sun / Red Wash logo" width="280">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/assets/brand/logos/pale_sun__canonical.png" alt="Pale Sun / Red Wash logo" width="280">
 
 Pale Sun owns Red Wash Mining, LLC, which operates the Red Wash uranium mine in Sweetwater County, Wyoming. The archive includes acquisition records, mine and processing descriptions, operating evidence, financial models and logistics constraints.
 
@@ -23,13 +23,13 @@ Pale Sun owns Red Wash Mining, LLC, which operates the Red Wash uranium mine in 
 
 ## Start here
 
-[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/business-lines/publications/SH-BIZ-PALE-SUN-001_v1.1.0.pdf)
+[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/business-lines/publications/SH-BIZ-PALE-SUN-001_v1.1.0.pdf)
 
 Pale Sun belongs to Sable Harbor Industrial Holdings and owns Red Wash Mining. Its mining operation is in the Great Divide Basin / Red Desert, north of Wamsutter in Sweetwater County, Wyoming. The [location directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) distinguishes the operating sites from offices and proposed facilities. In the accounting records, RWH is the reporting code for Red Wash Mining.
 
 ## Organization and people
 
-[![Pale Sun / Red Wash organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/pale-sun-red-wash.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record)
+[![Pale Sun / Red Wash organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/pale-sun-red-wash.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record)
 
 [Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Record).
 
@@ -41,7 +41,7 @@ Pale Sun belongs to Sable Harbor Industrial Holdings and owns Red Wash Mining. I
 |---|---|
 | [Mine casebook and reader guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Evidence) | Start with the mine record, then choose geology, mining, processing, regulation or commercial instruments. |
 | [Acquisition transaction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File) | Read the July 2025 transaction and consideration/escrow context. |
-| [Transaction PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf) | Open the existing controlled publication for document-style reading. |
+| [Transaction PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/industrial/publications/SH-IND-RW-TXN-001_v1.0.0.pdf) | Open the existing controlled publication for document-style reading. |
 | [Mine operations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Mine-Plan-and-Operating-System) | Read how production, resources and maintenance fit together. |
 | [Processing and product](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Processing-Metallurgy-and-Uranium-Product) | Follow the processing and product evidence separately from the financial forecast. |
 | [Commercial instruments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Commercial-Instruments) | Locate the transaction and commercial record boundaries. |
@@ -65,10 +65,10 @@ Uranium movements require custody qualification, and no Red Wash rail spur is au
 
 | Open | What you will find |
 |---|---|
-| [Red Wash study map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/geospatial/maps/SH-MAP-RWM-002_red-wash-site-study.pdf) | View the site study with its precision/status limits. |
+| [Red Wash study map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/geospatial/maps/SH-MAP-RWM-002_red-wash-site-study.pdf) | View the site study with its precision/status limits. |
 | [Industrial facility programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Facility-Planning-Source) | Read building/structure plan scope and documented engineering limits. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 [Abandoned acquisition files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities) · [Northstar seller boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Other-External-and-Personal-Relationships)
 
@@ -93,7 +93,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: Pale Sun / Red Wash — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/business-lines/PALE_SUN.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/business-lines/PALE_SUN.md)
 
 **Document ID:** `SH-BIZ-PALE-SUN-001`
 **Version:** 1.1.0
@@ -131,7 +131,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -141,10 +141,10 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/industrial/source/entities.json)
-- [FIVE_YEAR_FINANCIAL_PLAN.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md)
-- [PROGRAM_CLOSEOUT_MATRIX.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md)
+- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/industrial/source/entities.json)
+- [FIVE_YEAR_FINANCIAL_PLAN.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md)
+- [PROGRAM_CLOSEOUT_MATRIX.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md)
 
 </details>
 <!-- supporting-records:end -->

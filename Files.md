@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,549 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,552 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -45,7 +45,7 @@ This directory lists all 12,549 files in the published repository snapshot. Each
 | [Audit workspace guides — part 21](Files--docs-audit-suite-21) | 250 |
 | [Audit workspace guides — part 22](Files--docs-audit-suite-22) | 250 |
 | [Audit workspace guides — part 23](Files--docs-audit-suite-23) | 250 |
-| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 50 |
+| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 52 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
@@ -62,7 +62,7 @@ This directory lists all 12,549 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 137 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 138 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 3 |
 | [Procurement records](Files--docs-procurement) | 1 |

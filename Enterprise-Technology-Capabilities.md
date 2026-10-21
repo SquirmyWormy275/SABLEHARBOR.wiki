@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/charts/corporate-technology-capabilities.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/charts/corporate-technology-capabilities.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 Enterprise Technology Services product families, not additional departments.
 
-![Enterprise technology capabilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/corporate-technology-capabilities.png)
+![Enterprise technology capabilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-technology-capabilities.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/corporate-technology-capabilities.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-technology-capabilities.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Enterprise technology capabilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/corporate-technology-capabilities-02.png)
+![Enterprise technology capabilities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-technology-capabilities-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/corporate-technology-capabilities-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/55a2a21d7da8f0349118c4d64373afd873e3f87c/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-technology-capabilities-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

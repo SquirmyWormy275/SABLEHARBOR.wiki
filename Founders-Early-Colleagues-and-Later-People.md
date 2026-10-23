@@ -11,7 +11,7 @@ The [Original Eight chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/T
 | Where are business teams documented? | [Business pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses), [complete chart index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) |
 | How does this relate to seats and billets? | [Population bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Headcount-Occupancy-and-Space-Bridge) |
 
-Open the [original full-size cohort artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+Open the [original full-size cohort artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
 The charts record names, roles and joining years where supported. Appointment records describe later changes in responsibility. Staffing plans show authorized positions, so use personnel records when counting employees at a particular date.
 
@@ -40,7 +40,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: The Original Eight
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/charts/people-original-eight.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/charts/people-original-eight.md)
 
 **SH-ORG-PEOPLE-ORIGINAL-EIGHT · 2026-09-13 · v1.2.0**
 
@@ -48,9 +48,9 @@ Historical founding-cohort membership, not current employee headcount or reporti
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/people-original-eight.png)
+![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/people-original-eight.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Titles show latest recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023.
 

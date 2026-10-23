@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/advisory/ATLAS_MERIDIAN_COMMERCIAL_PRODUCT_STANDARD.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-matters-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/advisory/ATLAS_MERIDIAN_COMMERCIAL_PRODUCT_STANDARD.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 

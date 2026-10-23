@@ -45,5 +45,9 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to enterpriseservicesdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Controls#enterpriseservicesdocs)
 <a id="enterpriseservicesgenerated"></a>
 - [Continue to enterpriseservicesgenerated](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Controls#enterpriseservicesgenerated)
+<a id="enterpriseserviceshistoryoperating-model-2026-09-10"></a>
+- [Continue to enterpriseserviceshistoryoperating model 2026 09 10](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Controls#enterpriseserviceshistoryoperating-model-2026-09-10)
+<a id="enterpriseserviceshistoryoperating-model-2026-09-10original"></a>
+- [Continue to enterpriseserviceshistoryoperating model 2026 09 10original](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Controls#enterpriseserviceshistoryoperating-model-2026-09-10original)
 
 </details>

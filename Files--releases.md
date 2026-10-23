@@ -4,4 +4,4 @@
 
 Open a file below, or choose Download for its original bytes. Paths identify the files, including older editions.
 
-- [releases/manifests/public-demo-v0.1.schema.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/releases/manifests/public-demo-v0.1.schema.json) · [Download](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b978875e0e718a04f75a2db0be62a54750cacae6/releases/manifests/public-demo-v0.1.schema.json)
+- [releases/manifests/public-demo-v0.1.schema.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/releases/manifests/public-demo-v0.1.schema.json) · [Download](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/50e98987d377ac2a06c08c8117cf71e475b4029d/releases/manifests/public-demo-v0.1.schema.json)

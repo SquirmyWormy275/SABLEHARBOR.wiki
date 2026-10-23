@@ -37,6 +37,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to docscommercialization](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docscommercialization)
 <a id="docshandoffs"></a>
 - [Continue to docshandoffs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docshandoffs)
+<a id="docshandoffsindustrial_r1"></a>
+- [Continue to docshandoffsindustrial_r1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docshandoffsindustrial_r1)
 <a id="docshandoffsindustrial_r2"></a>
 - [Continue to docshandoffsindustrial_r2](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical#docshandoffsindustrial_r2)
 <a id="docshandoffsindustrial_r2source_reconciliation"></a>

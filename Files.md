@@ -8,13 +8,13 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,562 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,631 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
 | [Repository guides and configuration](Files--repository) | 14 |
 | [GitHub workflows and templates](Files--github) | 30 |
-| [Artwork and identity](Files--assets) | 178 |
+| [Artwork and identity](Files--assets) | 187 |
 | [Audit workspace browser](Files--audit-suite-web) | 229 |
 | [Blackridge case](Files--blackridge) | 77 |
 | [Model configuration](Files--config) | 6 |
@@ -50,11 +50,11 @@ This directory lists all 12,562 files in the published repository snapshot. Each
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
 | [Control framework documents](Files--docs-controls) | 16 |
-| [Facility source documents](Files--docs-facilities) | 17 |
+| [Facility source documents](Files--docs-facilities) | 33 |
 | [Finance and accounting records — part 1](Files--docs-finance-1) · [All parts](Files--docs-finance) | 250 |
 | [Finance and accounting records — part 2](Files--docs-finance-2) | 79 |
 | [Governance and corporate functions](Files--docs-governance) | 93 |
-| [Document completion guides](Files--docs-handoffs) | 12 |
+| [Document completion guides](Files--docs-handoffs) | 20 |
 | [Source history and implementation records](Files--docs-internal) | 227 |
 | [J2 professional practice](Files--docs-j2) | 64 |
 | [Legal and transaction records — part 1](Files--docs-legal-1) · [All parts](Files--docs-legal) | 250 |
@@ -62,7 +62,7 @@ This directory lists all 12,562 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 138 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 140 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 3 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -80,7 +80,7 @@ This directory lists all 12,562 files in the published repository snapshot. Each
 | [Closeout](Files--enterprise-closeout) | 75 |
 | [Operating models and records](Files--enterprise-operations) | 102 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
-| [Shared service records](Files--enterprise-services) | 17 |
+| [Shared service records](Files--enterprise-services) | 45 |
 | [Evidence](Files--evidence) | 1 |
 | [Geospatial](Files--geospatial) | 7 |
 | [Adjudication](Files--geospatial-adjudication) | 13 |
@@ -91,10 +91,10 @@ This directory lists all 12,562 files in the published repository snapshot. Each
 | [Engineering Review](Files--geospatial-engineering-review) | 23 |
 | [Facility plans and source data — part 1](Files--geospatial-facilities-1) · [All parts](Files--geospatial-facilities) | 250 |
 | [Facility plans and source data — part 2](Files--geospatial-facilities-2) | 250 |
-| [Facility plans and source data — part 3](Files--geospatial-facilities-3) | 49 |
+| [Facility plans and source data — part 3](Files--geospatial-facilities-3) | 52 |
 | [Finalization](Files--geospatial-finalization) | 100 |
 | [Geojson](Files--geospatial-geojson) | 28 |
-| [History](Files--geospatial-history) | 31 |
+| [History](Files--geospatial-history) | 34 |
 | [Maps and floor plans — part 1](Files--geospatial-maps-1) · [All parts](Files--geospatial-maps) | 250 |
 | [Maps and floor plans — part 2](Files--geospatial-maps-2) | 239 |
 | [Master](Files--geospatial-master) | 1 |

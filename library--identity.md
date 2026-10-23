@@ -21,6 +21,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to assetsbrandcollateralmemo](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralmemo)
 <a id="assetsbrandcollateralreport"></a>
 - [Continue to assetsbrandcollateralreport](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandcollateralreport)
+<a id="assetsbrandhistoryadvisory-proposal-2026-09-09"></a>
+- [Continue to assetsbrandhistoryadvisory proposal 2026 09 09](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandhistoryadvisory-proposal-2026-09-09)
 <a id="assetsbrandhistoryemberline2026-09-07"></a>
 - [Continue to assetsbrandhistoryemberline2026 09 07](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity#assetsbrandhistoryemberline2026-09-07)
 <a id="identity-and-collateral"></a>

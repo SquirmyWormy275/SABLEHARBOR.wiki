@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,552 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,562 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -45,12 +45,12 @@ This directory lists all 12,552 files in the published repository snapshot. Each
 | [Audit workspace guides — part 21](Files--docs-audit-suite-21) | 250 |
 | [Audit workspace guides — part 22](Files--docs-audit-suite-22) | 250 |
 | [Audit workspace guides — part 23](Files--docs-audit-suite-23) | 250 |
-| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 52 |
+| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 54 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
 | [Control framework documents](Files--docs-controls) | 16 |
-| [Facility source documents](Files--docs-facilities) | 12 |
+| [Facility source documents](Files--docs-facilities) | 17 |
 | [Finance and accounting records — part 1](Files--docs-finance-1) · [All parts](Files--docs-finance) | 250 |
 | [Finance and accounting records — part 2](Files--docs-finance-2) | 79 |
 | [Governance and corporate functions](Files--docs-governance) | 93 |
@@ -118,8 +118,8 @@ This directory lists all 12,552 files in the published repository snapshot. Each
 | [Financial application source](Files--src) | 37 |
 | [Tests — part 1](Files--tests-1) · [All parts](Files--tests) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
-| [Tests — part 3](Files--tests-3) | 94 |
-| [Build and publication tools](Files--tools) | 145 |
+| [Tests — part 3](Files--tests-3) | 96 |
+| [Build and publication tools](Files--tools) | 146 |
 
 ## Download packages
 

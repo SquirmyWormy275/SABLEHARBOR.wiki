@@ -1,6 +1,6 @@
 # Contact
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b978875e0e718a04f75a2db0be62a54750cacae6/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -30,7 +30,7 @@ Collection disciplines describe the methods available to Contact. Source access 
 
 - [Contact doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) — Collection scope and boundaries.
 - [Collection management](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Management) — Requirements, capacity allocation, methods and evidentiary handoff.
-- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
+- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 78 authorized Contact billets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
 
@@ -38,9 +38,9 @@ Collection disciplines describe the methods available to Contact. Source access 
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3afd76ca505cd5191c94a511430718cd30785fe/docs/organization/assets/current/corporate-contact-disciplines.png)
+[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b978875e0e718a04f75a2db0be62a54750cacae6/docs/organization/assets/current/corporate-contact-disciplines.png)
 
 ## Related reading
 
@@ -69,7 +69,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: CONTACT — COLLECTION DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3afd76ca505cd5191c94a511430718cd30785fe/docs/j2/CONTACT.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b978875e0e718a04f75a2db0be62a54750cacae6/docs/j2/CONTACT.md)
 
 **Document ID:** `SH-J2-CONTACT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Contact | **Related:** collection management, Judgment Watch, JAG | **Cross-reference:** `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT.md`

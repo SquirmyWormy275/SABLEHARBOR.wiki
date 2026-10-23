@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,644 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,720 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -52,10 +52,11 @@ This directory lists all 12,644 files in the published repository snapshot. Each
 | [Control framework documents](Files--docs-controls) | 16 |
 | [Facility source documents](Files--docs-facilities) | 33 |
 | [Finance and accounting records — part 1](Files--docs-finance-1) · [All parts](Files--docs-finance) | 250 |
-| [Finance and accounting records — part 2](Files--docs-finance-2) | 79 |
+| [Finance and accounting records — part 2](Files--docs-finance-2) | 107 |
 | [Governance and corporate functions](Files--docs-governance) | 93 |
 | [Document completion guides](Files--docs-handoffs) | 20 |
-| [Source history and implementation records](Files--docs-internal) | 227 |
+| [History](Files--docs-history) | 6 |
+| [Source history and implementation records](Files--docs-internal) | 240 |
 | [J2 professional practice](Files--docs-j2) | 64 |
 | [Legal and transaction records — part 1](Files--docs-legal-1) · [All parts](Files--docs-legal) | 250 |
 | [Legal and transaction records — part 2](Files--docs-legal-2) | 250 |
@@ -67,18 +68,18 @@ This directory lists all 12,644 files in the published repository snapshot. Each
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |
 | [Reading guides and exercises](Files--docs-reader) | 97 |
-| [Release guides and receipts](Files--docs-releases) | 11 |
+| [Release guides and receipts](Files--docs-releases) | 13 |
 | [Structured company records](Files--docs-structured) | 13 |
 | [Technology records](Files--docs-technology) | 1 |
 | [Wiki articles and document collections](Files--docs-wiki) | 62 |
 | [Enterprise](Files--enterprise) | 2 |
 | [Audit training service — part 1](Files--enterprise-audit-suite-1) · [All parts](Files--enterprise-audit-suite) | 250 |
 | [Audit training service — part 2](Files--enterprise-audit-suite-2) | 250 |
-| [Audit training service — part 3](Files--enterprise-audit-suite-3) | 60 |
+| [Audit training service — part 3](Files--enterprise-audit-suite-3) | 65 |
 | [Business finance models](Files--enterprise-business) | 21 |
 | [Control examples and assessment tools](Files--enterprise-ccf) | 177 |
 | [Closeout](Files--enterprise-closeout) | 75 |
-| [Operating models and records](Files--enterprise-operations) | 102 |
+| [Operating models and records](Files--enterprise-operations) | 103 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
 | [Shared service records](Files--enterprise-services) | 45 |
 | [Evidence](Files--evidence) | 1 |
@@ -94,7 +95,7 @@ This directory lists all 12,644 files in the published repository snapshot. Each
 | [Facility plans and source data — part 3](Files--geospatial-facilities-3) | 52 |
 | [Finalization](Files--geospatial-finalization) | 100 |
 | [Geojson](Files--geospatial-geojson) | 28 |
-| [History](Files--geospatial-history) | 34 |
+| [History](Files--geospatial-history) | 55 |
 | [Maps and floor plans — part 1](Files--geospatial-maps-1) · [All parts](Files--geospatial-maps) | 250 |
 | [Maps and floor plans — part 2](Files--geospatial-maps-2) | 239 |
 | [Master](Files--geospatial-master) | 1 |

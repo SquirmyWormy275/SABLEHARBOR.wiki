@@ -7,6 +7,7 @@ Download a published package or companion file below. Keep its guide, manifest a
 <details>
 <summary>On this page</summary>
 
+- [Advisory visual proposal — historical 2026-09-09](#advisory-visual-proposal--historical-2026-09-09)
 - [Blackridge enterprise data foundation v0.1.0](#blackridge-enterprise-data-foundation-v010)
 - [Blackridge enterprise data foundation v0.1.0 — accepted Part I](#blackridge-enterprise-data-foundation-v010--accepted-part-i)
 - [Blackridge enterprise data foundation v0.1.0 — corrected accepted Part I](#blackridge-enterprise-data-foundation-v010--corrected-accepted-part-i)
@@ -20,13 +21,21 @@ Download a published package or companion file below. Keep its guide, manifest a
 - [Facility atlas v0.2.0 — approved R01 campus and runtime integration](#facility-atlas-v020--approved-r01-campus-and-runtime-integration)
 - [Facility spatial review v1.0.0](#facility-spatial-review-v100)
 - [Facility planning workbench v1.0.0](#facility-planning-workbench-v100)
+- [Historical staged facility workline, 11 September 2026](#historical-staged-facility-workline-11-september-2026)
+- [Historical local finance closeout correction stages, September 14–22](#historical-local-finance-closeout-correction-stages-september-1422)
 - [Geographic evidence 1.0.0 — portable GIS and source review](#geographic-evidence-100--portable-gis-and-source-review)
 - [Geographic evidence 1.1.0 — interactive history edition](#geographic-evidence-110--interactive-history-edition)
 - [Geographic evidence v1.2.0 — accepted Klein/Fort history](#geographic-evidence-v120--accepted-kleinfort-history)
 - [Geographic evidence v1.3.0 — Research atlas and site alternatives](#geographic-evidence-v130--research-atlas-and-site-alternatives)
 - [Geographic decisions and final source review · 1.4.0](#geographic-decisions-and-final-source-review--140)
 - [Geographic evidence 1.5.0](#geographic-evidence-150)
+- [Geographic evidence v1.5.0 unaccepted previews](#geographic-evidence-v150-unaccepted-previews)
+- [Historical geographic foundation and addendum — September 5, 2026](#historical-geographic-foundation-and-addendum--september-5-2026)
 - [Sable Harbor geospatial v0.1.0-rc4](#sable-harbor-geospatial-v010-rc4)
+- [Historical local governance and J2 source stages, September 2](#historical-local-governance-and-j2-source-stages-september-2)
+- [Historical local governance, J2 and Alexandria source stages, September 3](#historical-local-governance-j2-and-alexandria-source-stages-september-3)
+- [Historical September 5 industrial R1 handoff](#historical-september-5-industrial-r1-handoff)
+- [September 11 office estate review — recovered draft](#september-11-office-estate-review--recovered-draft)
 - [Red Wash transaction and operating record v1.0.0](#red-wash-transaction-and-operating-record-v100)
 - [Runtime estate design and enterprise financial successor v1.0.0](#runtime-estate-design-and-enterprise-financial-successor-v100)
 - [Sable Harbor company edition 1.0.0 — scoped inspection release](#sable-harbor-company-edition-100--scoped-inspection-release)
@@ -36,8 +45,16 @@ Download a published package or companion file below. Keep its guide, manifest a
 - [Sable Harbor industrial case v1.0.0 — Pale Sun, Red Wash, ARU and BS&T](#sable-harbor-industrial-case-v100--pale-sun-red-wash-aru-and-bst)
 - [Sable Harbor industrial planning and enterprise case v2.0.0](#sable-harbor-industrial-planning-and-enterprise-case-v200)
 - [Accounting and legal review tools v0.4.0-review.3](#accounting-and-legal-review-tools-v040-review3)
+- [Historical September 10 service operating model](#historical-september-10-service-operating-model)
 
 </details>
+
+## Advisory visual proposal — historical 2026-09-09
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/advisory-visual-proposal-historical-2026-09-09) · `advisory-visual-proposal-historical-2026-09-09`
+
+- [RECOVERY_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/advisory-visual-proposal-historical-2026-09-09/RECOVERY_MANIFEST.json)
+- [Sable-Harbor-Advisory-Identity-Package.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/advisory-visual-proposal-historical-2026-09-09/Sable-Harbor-Advisory-Identity-Package.zip)
 
 ## Blackridge enterprise data foundation v0.1.0
 
@@ -207,6 +224,22 @@ Download a published package or companion file below. Keep its guide, manifest a
 - [WORKBENCH_CLOSEOUT.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/facility-workbench-v1.0.0/WORKBENCH_CLOSEOUT.json)
 - [WORKBENCH_CLOSEOUT.sha256](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/facility-workbench-v1.0.0/WORKBENCH_CLOSEOUT.sha256)
 
+## Historical staged facility workline, 11 September 2026
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/facility-workline-staged-history-2026-09-11) · `facility-workline-staged-history-2026-09-11`
+
+- [SABLE_HARBOR_COMPLETE_CODEX_HANDOVER_AND_RECOVERY_2026-09-11.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/facility-workline-staged-history-2026-09-11/SABLE_HARBOR_COMPLETE_CODEX_HANDOVER_AND_RECOVERY_2026-09-11.zip)
+- [SABLE_HARBOR_FACILITIES_RECOVERY_2026-09-11.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/facility-workline-staged-history-2026-09-11/SABLE_HARBOR_FACILITIES_RECOVERY_2026-09-11.zip)
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/facility-workline-staged-history-2026-09-11/SOURCE_MANIFEST.json)
+
+## Historical local finance closeout correction stages, September 14–22
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/finance-closeout-local-history-2026-09-14-22) · `finance-closeout-local-history-2026-09-14-22`
+
+- [CHECKSUMS.sha256](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/finance-closeout-local-history-2026-09-14-22/CHECKSUMS.sha256)
+- [MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/finance-closeout-local-history-2026-09-14-22/MANIFEST.json)
+- [sableharbor-finance-closeout-local-history-2026-09-14-22.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/finance-closeout-local-history-2026-09-14-22/sableharbor-finance-closeout-local-history-2026-09-14-22.zip)
+
 ## Geographic evidence 1.0.0 — portable GIS and source review
 
 [Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/geographic-evidence-v1.0.0) · `geographic-evidence-v1.0.0`
@@ -327,6 +360,24 @@ Download a published package or companion file below. Keep its guide, manifest a
 
 - [sable-harbor-geographic-evidence-v1.5.0.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0/sable-harbor-geographic-evidence-v1.5.0.zip)
 
+## Geographic evidence v1.5.0 unaccepted previews
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/geographic-evidence-v1.5.0-previews-history-2026-10-03) · `geographic-evidence-v1.5.0-previews-history-2026-10-03`
+
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0-previews-history-2026-10-03/SOURCE_MANIFEST.json)
+- [sable-harbor-geographic-evidence-v1.5.0-b165-preview.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0-previews-history-2026-10-03/sable-harbor-geographic-evidence-v1.5.0-b165-preview.zip)
+- [sable-harbor-geographic-evidence-v1.5.0-finalhead-preview.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0-previews-history-2026-10-03/sable-harbor-geographic-evidence-v1.5.0-finalhead-preview.zip)
+- [sable-harbor-geographic-evidence-v1.5.0-preview.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0-previews-history-2026-10-03/sable-harbor-geographic-evidence-v1.5.0-preview.zip)
+- [sableharbor-geo-preview-fresh-retrieval-20261023.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geographic-evidence-v1.5.0-previews-history-2026-10-03/sableharbor-geo-preview-fresh-retrieval-20261023.json)
+
+## Historical geographic foundation and addendum — September 5, 2026
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/geospatial-foundation-addendum-historical-2026-09-05) · `geospatial-foundation-addendum-historical-2026-09-05`
+
+- [SABLE_HARBOR_Geospatial_Addendum_v0.2.0.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-foundation-addendum-historical-2026-09-05/SABLE_HARBOR_Geospatial_Addendum_v0.2.0.zip)
+- [SABLE_HARBOR_Geospatial_Foundation_v0.1.0.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-foundation-addendum-historical-2026-09-05/SABLE_HARBOR_Geospatial_Foundation_v0.1.0.zip)
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-foundation-addendum-historical-2026-09-05/SOURCE_MANIFEST.json)
+
 ## Sable Harbor geospatial v0.1.0-rc4
 
 [Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/geospatial-v0.1.0-rc4) · `geospatial-v0.1.0-rc4`
@@ -334,6 +385,36 @@ Download a published package or companion file below. Keep its guide, manifest a
 - [MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-v0.1.0-rc4/MANIFEST.json)
 - [SHA256SUMS.txt](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-v0.1.0-rc4/SHA256SUMS.txt)
 - [sable-harbor-geospatial-v0.1.0-rc4.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/geospatial-v0.1.0-rc4/sable-harbor-geospatial-v0.1.0-rc4.zip)
+
+## Historical local governance and J2 source stages, September 2
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/governance-j2-local-history-2026-09-02) · `governance-j2-local-history-2026-09-02`
+
+- [CHECKSUMS.sha256](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-02/CHECKSUMS.sha256)
+- [MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-02/MANIFEST.json)
+- [sableharbor-governance-j2-local-history-2026-09-02.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-02/sableharbor-governance-j2-local-history-2026-09-02.zip)
+
+## Historical local governance, J2 and Alexandria source stages, September 3
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/governance-j2-local-history-2026-09-03) · `governance-j2-local-history-2026-09-03`
+
+- [CHECKSUMS.sha256](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-03/CHECKSUMS.sha256)
+- [MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-03/MANIFEST.json)
+- [sableharbor-governance-j2-local-history-2026-09-03.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/governance-j2-local-history-2026-09-03/sableharbor-governance-j2-local-history-2026-09-03.zip)
+
+## Historical September 5 industrial R1 handoff
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/industrial-handoff-r1-historical-2026-09-05) · `industrial-handoff-r1-historical-2026-09-05`
+
+- [SABLE_HARBOR_ARU_RED_WASH_PALE_SUN_CODEX_HANDOFF_2026-09-05.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/industrial-handoff-r1-historical-2026-09-05/SABLE_HARBOR_ARU_RED_WASH_PALE_SUN_CODEX_HANDOFF_2026-09-05.zip)
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/industrial-handoff-r1-historical-2026-09-05/SOURCE_MANIFEST.json)
+
+## September 11 office estate review — recovered draft
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/office-estate-review-draft-history-2026-09-11) · `office-estate-review-draft-history-2026-09-11`
+
+- [SABLE_HARBOR_Office_Work_Recovery_2026-09-11.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/office-estate-review-draft-history-2026-09-11/SABLE_HARBOR_Office_Work_Recovery_2026-09-11.zip)
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/office-estate-review-draft-history-2026-09-11/SOURCE_MANIFEST.json)
 
 ## Red Wash transaction and operating record v1.0.0
 
@@ -444,3 +525,10 @@ Download a published package or companion file below. Keep its guide, manifest a
 - [MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/sable-harbor-legal-review-v0.4.0-review.3/MANIFEST.json)
 - [SHA256SUMS.txt](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/sable-harbor-legal-review-v0.4.0-review.3/SHA256SUMS.txt)
 - [sable-harbor-legal-review-v0.4.0-review.3.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/sable-harbor-legal-review-v0.4.0-review.3/sable-harbor-legal-review-v0.4.0-review.3.zip)
+
+## Historical September 10 service operating model
+
+[Release notes](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/tag/service-operating-model-historical-2026-09-10) · `service-operating-model-historical-2026-09-10`
+
+- [SABLE_HARBOR_Service_Operating_Model_4c83886.zip](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/service-operating-model-historical-2026-09-10/SABLE_HARBOR_Service_Operating_Model_4c83886.zip)
+- [SOURCE_MANIFEST.json](https://github.com/SquirmyWormy275/SABLEHARBOR/releases/download/service-operating-model-historical-2026-09-10/SOURCE_MANIFEST.json)

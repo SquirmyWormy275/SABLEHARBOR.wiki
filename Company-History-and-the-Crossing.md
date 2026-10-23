@@ -40,7 +40,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b810b4d6742f604bc1cea6e377d5f2eee3f21f07/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 4.1 Incorporation
 

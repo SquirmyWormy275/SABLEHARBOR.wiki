@@ -9,6 +9,8 @@ This address is retained for existing bookmarks. The article and its source hist
 
 <a id="current-willow--klein-model"></a>
 - [Continue to current willow  klein model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Finance-Platform#current-willow--klein-model)
+<a id="historical-closeout-source-stages"></a>
+- [Continue to historical closeout source stages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Finance-Platform#historical-closeout-source-stages)
 <a id="reproduce-the-original-v01-platform"></a>
 - [Continue to reproduce the original v01 platform](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Finance-Platform#reproduce-the-original-v01-platform)
 <a id="sable-harbor-finance-platform"></a>

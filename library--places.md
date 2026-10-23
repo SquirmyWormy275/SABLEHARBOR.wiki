@@ -109,6 +109,14 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to geospatialhistoryfoundation addendum 2026 09 05](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistoryfoundation-addendum-2026-09-05)
 <a id="geospatialhistoryrc3"></a>
 - [Continue to geospatialhistoryrc3](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistoryrc3)
+<a id="geospatialhistoryv150-previews-2026-10-03"></a>
+- [Continue to geospatialhistoryv150 previews 2026 10 03](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistoryv150-previews-2026-10-03)
+<a id="geospatialhistoryv150-previews-2026-10-03originalinitialsupplementdocsreleases"></a>
+- [Continue to geospatialhistoryv150 previews 2026 10 03originalinitialsupplementdocsreleases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistoryv150-previews-2026-10-03originalinitialsupplementdocsreleases)
+<a id="geospatialhistoryv150-previews-2026-10-03originalinitialsupplementgeospatialsuccessor_20260929_final"></a>
+- [Continue to geospatialhistoryv150 previews 2026 10 03originalinitialsupplementgeospatialsuccessor_20260929_final](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistoryv150-previews-2026-10-03originalinitialsupplementgeospatialsuccessor_20260929_final)
+<a id="geospatialhistorywork-transfer-2026-09-05"></a>
+- [Continue to geospatialhistorywork transfer 2026 09 05](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialhistorywork-transfer-2026-09-05)
 <a id="geospatialmaps"></a>
 - [Continue to geospatialmaps](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places#geospatialmaps)
 <a id="geospatialmapsfacilities"></a>

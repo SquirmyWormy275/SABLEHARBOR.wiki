@@ -65,6 +65,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to docsfinanceevidenceclosedraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidenceclosedraft)
 <a id="docsfinanceevidencecompany-closeout"></a>
 - [Continue to docsfinanceevidencecompany closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecompany-closeout)
+<a id="docsfinanceevidencecompany-closeouthistorylocal-worktree-2026-09-14-22"></a>
+- [Continue to docsfinanceevidencecompany closeouthistorylocal worktree 2026 09 14 22](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecompany-closeouthistorylocal-worktree-2026-09-14-22)
 <a id="docsfinanceevidencecoverage"></a>
 - [Continue to docsfinanceevidencecoverage](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencecoverage)
 <a id="docsfinanceevidencecustomer"></a>
@@ -87,6 +89,14 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to docsfinanceevidencetreasury](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetreasury)
 <a id="docsfinanceevidencetreasurydraft"></a>
 - [Continue to docsfinanceevidencetreasurydraft](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinanceevidencetreasurydraft)
+<a id="docsfinancehistorybuild-readiness-undated-2026-09"></a>
+- [Continue to docsfinancehistorybuild readiness undated 2026 09](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancehistorybuild-readiness-undated-2026-09)
+<a id="docsfinancehistorycorporate-reconstruction-remote-2026-09-03"></a>
+- [Continue to docsfinancehistorycorporate reconstruction remote 2026 09 03](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancehistorycorporate-reconstruction-remote-2026-09-03)
+<a id="docsfinancehistorycorporate-reconstruction-remote-2026-09-03originalsexecutabledocsfinance"></a>
+- [Continue to docsfinancehistorycorporate reconstruction remote 2026 09 03originalsexecutabledocsfinance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancehistorycorporate-reconstruction-remote-2026-09-03originalsexecutabledocsfinance)
+<a id="docsfinancehistorycorporate-reconstruction-remote-2026-09-03originalsinitialdocsfinance"></a>
+- [Continue to docsfinancehistorycorporate reconstruction remote 2026 09 03originalsinitialdocsfinance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancehistorycorporate-reconstruction-remote-2026-09-03originalsinitialdocsfinance)
 <a id="docsfinancepublications"></a>
 - [Continue to docsfinancepublications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#docsfinancepublications)
 <a id="docslegal"></a>
@@ -189,6 +199,8 @@ This address is retained for existing bookmarks. The article and its source hist
 - [Continue to enterpriseoperations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperations)
 <a id="enterpriseoperationsdocs"></a>
 - [Continue to enterpriseoperationsdocs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsdocs)
+<a id="enterpriseoperationsdocshistory"></a>
+- [Continue to enterpriseoperationsdocshistory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsdocshistory)
 <a id="enterpriseoperationsportal_2027_common_boundary"></a>
 - [Continue to enterpriseoperationsportal_2027_common_boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance#enterpriseoperationsportal_2027_common_boundary)
 <a id="enterpriseoperationsportal_2027_reference_controls"></a>

@@ -8,17 +8,17 @@ Browse company documents by subject, including Markdown records, PDFs and Excel 
 |---|---:|
 | [Businesses and professional practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Business) | 62 |
 | [People, governance and departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-People) | 242 |
-| [Finance, transactions and operating cases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance) | 474 |
+| [Finance, transactions and operating cases](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Finance) | 483 |
 | [Controls, services and runtime](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Controls) | 84 |
-| [Geography and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places) | 327 |
+| [Geography and facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Places) | 331 |
 | [Identity and collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity) | 19 |
-| [Canon, history and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) | 56 |
+| [Canon, history and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) | 58 |
 | [Reader guides and subject pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Reader) | 81 |
-| [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical) | 368 |
+| [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical) | 379 |
 
 ## Format coverage
 
-The inventory contains 1205 Markdown files, 458 PDFs and 50 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
+The inventory contains 1230 Markdown files, 459 PDFs and 50 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
 
 ## Published formats
 
@@ -27,7 +27,7 @@ The [format-review list](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Lib
 <details>
 <summary>Catalog and maintenance</summary>
 
-The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b810b4d6742f604bc1cea6e377d5f2eee3f21f07/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
+The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
 
 <a id="rebuild"></a>
 Run `python tools/documents/build_institutional_catalog.py` from the repository root to update this library and its database. The build updates discovery records; it does not issue new publications. Generated library pages are excluded from their own inventory.

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/canon/THIRD_PARTY_SERVICES_SOURCING_DECISIONS_2026-09-09.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b810b4d6742f604bc1cea6e377d5f2eee3f21f07/docs/canon/THIRD_PARTY_SERVICES_SOURCING_DECISIONS_2026-09-09.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 

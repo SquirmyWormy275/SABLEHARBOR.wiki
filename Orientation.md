@@ -1,6 +1,6 @@
 # Orientation
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/50e98987d377ac2a06c08c8117cf71e475b4029d/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b6584c0b4c7164aa531e0429749ff63263c2fda4/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -31,7 +31,7 @@ The briefing informs the decision; responsibility stays with the executive or op
 - [Orientation doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) — Responsibilities, executive/Board proximity and authority limits.
 - [Orientation Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Officer-Profession) — Commissioning, standards and professional constraints.
 - [EIB and enterprise questions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard) — Read the briefing and question-management doctrine.
-- [Orientation reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/j2/publications/SH-J2-ORIENT-001_v1.0.0.pdf) — Controlled PDF.
+- [Orientation reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/j2/publications/SH-J2-ORIENT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 24 authorized Orientation billets; distinguish this from earlier approximate commissioned-officer targets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Grant Kohrs is Head of Orientation; joined in 2020.
 
@@ -39,9 +39,9 @@ The briefing informs the decision; responsibility stays with the executive or op
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Orientation — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/organization/assets/current/corporate-j2.png)
+[![Orientation — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/organization/assets/current/corporate-j2.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: ORIENTATION — INSTITUTIONAL MENTAL MODEL
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/j2/ORIENTATION.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/j2/ORIENTATION.md)
 
 **Document ID:** `SH-J2-ORIENT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** EIB, Canon, executive/board/finance placement | **Cross-reference:** `ORIENTATION_OFFICER_PROFESSION.md`; `EIB_AND_ENTERPRISE_QUESTIONS.md`

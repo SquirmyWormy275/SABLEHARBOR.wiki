@@ -46,15 +46,15 @@ The owned Northern Nevada data-center project is at acquired-land and preconstru
 
 ## Open a map or plan
 
-The [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
+The [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
 
 Some older chart and map editions predate the current location decisions. A known city or operating site should not be read as unknown merely because a street address, historical lease date or standalone office was never specified. The [location notes and decision history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions#locations) identify those distinctions, including the difference between Red Wash's established mine location and Pale Sun's separately unrecorded office.
 
-The [September 5 geographic foundation and addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/geospatial/history/foundation-addendum-2026-09-05/README.md)
+The [September 5 geographic foundation and addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/geospatial/history/foundation-addendum-2026-09-05/README.md)
 retain the earlier map conflict and its subsequent correction as historical
 source packages. They do not replace the current locations above.
 
-The [September 11 office estate review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/50e98987d377ac2a06c08c8117cf71e475b4029d/docs/facilities/history/office-estate-review-2026-09-11/README.md)
+The [September 11 office estate review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b6584c0b4c7164aa531e0429749ff63263c2fda4/docs/facilities/history/office-estate-review-2026-09-11/README.md)
 is an earlier recovered planning draft. Its proposed accommodations, capacity
 cases and ten queued decisions remain historical; the three missing companion
 files are listed in its source manifest. It does not amend the current locations.

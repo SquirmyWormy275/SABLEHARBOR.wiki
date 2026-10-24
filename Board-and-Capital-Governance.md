@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -10,7 +10,7 @@ Full text from the published repository snapshot. The document retains its origi
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.

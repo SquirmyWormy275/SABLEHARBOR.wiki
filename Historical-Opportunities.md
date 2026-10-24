@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/charts/historical-opportunities.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/charts/historical-opportunities.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -10,9 +10,9 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![Historical opportunities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/assets/current/historical-opportunities.png)
+![Historical opportunities](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/historical-opportunities.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/assets/current/historical-opportunities.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/historical-opportunities.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -32,4 +32,4 @@ Historical/reference view. Inclusion does not establish a current subsidiary or 
 
 - [industrial/pale_sun/05_FALSE_START_CEDAR_JUNCTION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset)
 - [industrial/pale_sun/06_FALSE_START_JUNIPER_MESA.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property)
-- [industrial/pale_sun/07_FALSE_START_SALT_RIM.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/industrial/pale_sun/07_FALSE_START_SALT_RIM.md)
+- [industrial/pale_sun/07_FALSE_START_SALT_RIM.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/industrial/pale_sun/07_FALSE_START_SALT_RIM.md)

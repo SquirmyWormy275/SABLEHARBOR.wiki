@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/business-lines/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/business-lines/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -6,7 +6,7 @@ Full text from the published repository snapshot. The document retains its origi
 
 These seven dossiers bring together each business’s work, responsibilities and supporting records. For a first introduction, try the [Wiki business guides](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses). Use the dossiers when you need to follow the detail.
 
-The legal-book codes below identify the records used for accounting; they do not turn every business line into a separate company. The [business register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/structured/business-lines/register.json) distinguishes reporting lines from legal entities.
+The legal-book codes below identify the records used for accounting; they do not turn every business line into a separate company. The [business register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/structured/business-lines/register.json) distinguishes reporting lines from legal entities.
 
 | Business | Role | Legal books |
 |---|---|---|

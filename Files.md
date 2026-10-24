@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,720 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,722 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -45,7 +45,7 @@ This directory lists all 12,720 files in the published repository snapshot. Each
 | [Audit workspace guides — part 21](Files--docs-audit-suite-21) | 250 |
 | [Audit workspace guides — part 22](Files--docs-audit-suite-22) | 250 |
 | [Audit workspace guides — part 23](Files--docs-audit-suite-23) | 250 |
-| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 54 |
+| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 56 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |

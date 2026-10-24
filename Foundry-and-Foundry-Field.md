@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/FOUNDRY_FIELD_ORGANIZATION.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/FOUNDRY_FIELD_ORGANIZATION.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -6,6 +6,6 @@ Full text from the published repository snapshot. The document retains its origi
 
 [Current chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record) · [Related people or reference chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery) · [Complete chart index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
-![Foundry and Foundry Field](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/assets/current/foundry-field.png)
+![Foundry and Foundry Field](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/foundry-field.png)
 
-This page preserves the existing URL and links to the shared current publication. Source qualifications and relationship meanings are on the chart page. [Prior artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/f33d4c8a3f84ace883fd03f55ce6cf81c543a900/docs/organization/CHART_MIGRATION.md) is retained as history.
+This page preserves the existing URL and links to the shared current publication. Source qualifications and relationship meanings are on the chart page. [Prior artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/CHART_MIGRATION.md) is retained as history.

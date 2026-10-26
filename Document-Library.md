@@ -27,7 +27,7 @@ The [format-review list](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Lib
 <details>
 <summary>Catalog and maintenance</summary>
 
-The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
+The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
 
 <a id="rebuild"></a>
 Run `python tools/documents/build_institutional_catalog.py` from the repository root to update this library and its database. The build updates discovery records; it does not issue new publications. Generated library pages are excluded from their own inventory.

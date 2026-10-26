@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 

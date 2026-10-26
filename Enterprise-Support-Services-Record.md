@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/charts/corporate-enterprise-support.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/charts/corporate-enterprise-support.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 Administrative membership; Corporate Secretary is a constituent function of OGC.
 
-![Enterprise support services](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-enterprise-support.png)
+![Enterprise support services](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-enterprise-support.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-enterprise-support.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-enterprise-support.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Enterprise support services](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-enterprise-support-02.png)
+![Enterprise support services](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-enterprise-support-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-enterprise-support-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-enterprise-support-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

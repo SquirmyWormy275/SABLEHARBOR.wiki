@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/charts/corporate-education-programs.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/charts/corporate-education-programs.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 J2 Education program families, not separate schools or departments.
 
-![J2 Education programs](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-education-programs.png)
+![J2 Education programs](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-education-programs.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/corporate-education-programs.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/corporate-education-programs.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -27,5 +27,5 @@ J2 Education program families, not separate schools or departments.
 
 ## Sources
 
-- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b997d1db8ce680eed0cc4cdd2dac968aee486535/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
+- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
 - [docs/j2/EDUCATION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record)

@@ -14,11 +14,11 @@ Browse company documents by subject, including Markdown records, PDFs and Excel 
 | [Identity and collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Identity) | 19 |
 | [Canon, history and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) | 58 |
 | [Reader guides and subject pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Reader) | 81 |
-| [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical) | 380 |
+| [Implementation, source guides and delivery evidence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Technical) | 381 |
 
 ## Format coverage
 
-The inventory contains 1231 Markdown files, 459 PDFs and 50 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
+The inventory contains 1232 Markdown files, 459 PDFs and 50 Excel workbooks. The existing publication manifest verifies 148 Markdown/PDF pairs.
 
 ## Published formats
 
@@ -27,7 +27,7 @@ The [format-review list](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Lib
 <details>
 <summary>Catalog and maintenance</summary>
 
-The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/4a313f3086d5c9dbfb28cb04633a72ca606ae3df/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
+The [institutional database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/internal/institutional_catalog.sqlite3) stores file paths, titles, formats and hashes in `reader_file`. `reader_search` provides text search; `reader_publication_pair` records verified source/PDF links. Evidence-package and counterpart tables retain the associated review records. Transaction data remains in the relevant accounting and operating databases.
 
 <a id="rebuild"></a>
 Run `python tools/documents/build_institutional_catalog.py` from the repository root to update this library and its database. The build updates discovery records; it does not issue new publications. Generated library pages are excluded from their own inventory.

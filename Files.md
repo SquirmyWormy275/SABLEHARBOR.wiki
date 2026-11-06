@@ -8,15 +8,15 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,723 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 12,731 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
 | [Repository guides and configuration](Files--repository) | 14 |
-| [GitHub workflows and templates](Files--github) | 30 |
+| [GitHub workflows and templates](Files--github) | 31 |
 | [Artwork and identity](Files--assets) | 187 |
-| [Audit workspace browser](Files--audit-suite-web) | 229 |
-| [Blackridge case](Files--blackridge) | 77 |
+| [Audit workspace browser](Files--audit-suite-web) | 232 |
+| [Blackridge case](Files--blackridge) | 71 |
 | [Model configuration](Files--config) | 6 |
 | [Database schemas and queries](Files--db) | 36 |
 | [General document indexes](Files--docs) | 2 |
@@ -119,8 +119,9 @@ This directory lists all 12,723 files in the published repository snapshot. Each
 | [Financial application source](Files--src) | 37 |
 | [Tests — part 1](Files--tests-1) · [All parts](Files--tests) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
-| [Tests — part 3](Files--tests-3) | 96 |
-| [Build and publication tools](Files--tools) | 150 |
+| [Tests — part 3](Files--tests-3) | 98 |
+| [Build and publication tools](Files--tools) | 157 |
+| [Var](Files--var) | 1 |
 
 ## Download packages
 

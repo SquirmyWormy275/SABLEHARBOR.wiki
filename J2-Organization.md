@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/charts/corporate-j2.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/charts/corporate-j2.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 J2 institutional structure; Judgment Watch belongs to Judgment.
 
-![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-j2.png)
+![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-j2.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-j2-02.png)
+![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-j2-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-j2-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-j2-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 J2’s relationship to the CEO is LOCKED DIRECTION; reporting details remain OPEN. See docs/j2/J2_CHARTER.md.
 
@@ -42,7 +42,7 @@ J2’s relationship to the CEO is LOCKED DIRECTION; reporting details remain OPE
 
 ## Sources
 
-- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
+- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
 - [docs/j2/J2_ESTABLISHMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment)
 - [docs/j2/J2_HEADQUARTERS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine)
 - [docs/j2/CONTACT_COLLECTION_MANAGEMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Management)

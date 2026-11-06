@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 12,731 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 20,092 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -45,7 +45,36 @@ This directory lists all 12,731 files in the published repository snapshot. Each
 | [Audit workspace guides — part 21](Files--docs-audit-suite-21) | 250 |
 | [Audit workspace guides — part 22](Files--docs-audit-suite-22) | 250 |
 | [Audit workspace guides — part 23](Files--docs-audit-suite-23) | 250 |
-| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 57 |
+| [Audit workspace guides — part 24](Files--docs-audit-suite-24) | 250 |
+| [Audit workspace guides — part 25](Files--docs-audit-suite-25) | 250 |
+| [Audit workspace guides — part 26](Files--docs-audit-suite-26) | 250 |
+| [Audit workspace guides — part 27](Files--docs-audit-suite-27) | 250 |
+| [Audit workspace guides — part 28](Files--docs-audit-suite-28) | 250 |
+| [Audit workspace guides — part 29](Files--docs-audit-suite-29) | 250 |
+| [Audit workspace guides — part 30](Files--docs-audit-suite-30) | 250 |
+| [Audit workspace guides — part 31](Files--docs-audit-suite-31) | 250 |
+| [Audit workspace guides — part 32](Files--docs-audit-suite-32) | 250 |
+| [Audit workspace guides — part 33](Files--docs-audit-suite-33) | 250 |
+| [Audit workspace guides — part 34](Files--docs-audit-suite-34) | 250 |
+| [Audit workspace guides — part 35](Files--docs-audit-suite-35) | 250 |
+| [Audit workspace guides — part 36](Files--docs-audit-suite-36) | 250 |
+| [Audit workspace guides — part 37](Files--docs-audit-suite-37) | 250 |
+| [Audit workspace guides — part 38](Files--docs-audit-suite-38) | 250 |
+| [Audit workspace guides — part 39](Files--docs-audit-suite-39) | 250 |
+| [Audit workspace guides — part 40](Files--docs-audit-suite-40) | 250 |
+| [Audit workspace guides — part 41](Files--docs-audit-suite-41) | 250 |
+| [Audit workspace guides — part 42](Files--docs-audit-suite-42) | 250 |
+| [Audit workspace guides — part 43](Files--docs-audit-suite-43) | 250 |
+| [Audit workspace guides — part 44](Files--docs-audit-suite-44) | 250 |
+| [Audit workspace guides — part 45](Files--docs-audit-suite-45) | 250 |
+| [Audit workspace guides — part 46](Files--docs-audit-suite-46) | 250 |
+| [Audit workspace guides — part 47](Files--docs-audit-suite-47) | 250 |
+| [Audit workspace guides — part 48](Files--docs-audit-suite-48) | 250 |
+| [Audit workspace guides — part 49](Files--docs-audit-suite-49) | 250 |
+| [Audit workspace guides — part 50](Files--docs-audit-suite-50) | 250 |
+| [Audit workspace guides — part 51](Files--docs-audit-suite-51) | 250 |
+| [Audit workspace guides — part 52](Files--docs-audit-suite-52) | 250 |
+| [Audit workspace guides — part 53](Files--docs-audit-suite-53) | 166 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
@@ -63,7 +92,7 @@ This directory lists all 12,731 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 140 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 142 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |

@@ -1,6 +1,6 @@
 # Facilities and workplace services
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -28,23 +28,23 @@ Each drawing identifies its own edition and purpose. Planned capacity, measured 
 
 ## Documents
 
-- [Selected Sacramento visitor map V08](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) — Owner-selected illustrative visitor view; [download PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf). Its [acceptance record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/geospatial/facilities/visitor/ACCEPTANCE.json) freezes the artwork, without adopting it as measured geometry.
+- [Selected Sacramento visitor map V08](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) — Owner-selected illustrative visitor view; [download PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf). Its [acceptance record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/geospatial/facilities/visitor/ACCEPTANCE.json) freezes the artwork, without adopting it as measured geometry.
 - [Headquarters physical doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Section 15 states the Sacramento campus intent.
 - [Facility package guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Programme-and-Atlas-R02-and-V0.2.0) — Find coverage, population/space assumptions and generated plans.
-- [Historical September 11 staged workline](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/geospatial/facilities/history/staged-workline-2026-09-11/README.md) — Exact unaccepted 90-sheet recovery checkpoint; use the corrected R02 guide above for current plans.
+- [Historical September 11 staged workline](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/geospatial/facilities/history/staged-workline-2026-09-11/README.md) — Exact unaccepted 90-sheet recovery checkpoint; use the corrected R02 guide above for current plans.
 - [Geographic archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) — Read location authority, geometry and temporal distinctions.
-- [Atlas entry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/geospatial/maps/index.html) — Interactive location-to-building-to-floor navigation; open locally or through the published atlas host.
+- [Atlas entry](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/geospatial/maps/index.html) — Interactive location-to-building-to-floor navigation; open locally or through the published atlas host.
 - [Spatial package](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Spatial-Architectural-Addendum-V1.0.0) — Sections, elevations, roofs, room schedules and context references.
 - [Services and capacity](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Shared support and conditional capacity assumptions.
-- [Runtime hosting decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md) and [recovered planning research](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/facilities/references/runtime-hosting-research-2026-09-11/README.md) — Read the accepted Reno/Boise/owned-site direction first, then the historical study and model inputs.
+- [Runtime hosting decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/canon/RUNTIME_HOSTING_AND_DATA_CENTER_DECISIONS_2026-09-11.md) and [recovered planning research](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/facilities/references/runtime-hosting-research-2026-09-11/README.md) — Read the accepted Reno/Boise/owned-site direction first, then the historical study and model inputs.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Facilities and workplace services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Facilities and workplace services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -73,7 +73,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 15. Physical headquarters doctrine
 

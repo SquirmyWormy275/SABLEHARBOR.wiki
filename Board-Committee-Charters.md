@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/governance/committees/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/committees/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -12,4 +12,4 @@ These five separately controlled charters reconcile to `SH-GOV-BOARD-001` and th
 - [Compensation & Human Capital](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Compensation-and-Human-Capital-Committee-Charter)
 - [Governance & Nominating](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)
 
-Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/docs/governance/structured/board_and_committees.json).
+Controlled PDF editions are under [`../publications/`](https://github.com/SquirmyWormy275/SABLEHARBOR/tree/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/publications). Committee membership is machine-readable in [`../structured/board_and_committees.json`](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/structured/board_and_committees.json).

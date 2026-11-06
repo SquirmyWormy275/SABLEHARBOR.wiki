@@ -51,4 +51,4 @@ The company guides describe current facts. [Records and decisions](https://githu
 
 Read Markdown in your browser, open PDFs for formatted documents and download spreadsheets to inspect their calculations. The [download guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools) explains the complete exercise packages and local tools.
 
-To build a model, query the data or improve the archive, follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/b3f778b0b32b4341d7d5cbf3d98b16ff9294a11d/CONTRIBUTING.md). Those tools are there when you need them; they are not the entrance exam.
+To build a model, query the data or improve the archive, follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/CONTRIBUTING.md). Those tools are there when you need them; they are not the entrance exam.

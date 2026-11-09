@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/RESERVED_MATTERS_AND_SUBSIDIARY_AUTONOMY.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/governance/RESERVED_MATTERS_AND_SUBSIDIARY_AUTONOMY.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 

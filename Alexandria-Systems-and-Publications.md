@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/charts/corporate-alexandria.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/charts/corporate-alexandria.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 System and publication relationships; these cards are not legal entities or reporting departments.
 
-![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-alexandria.png)
+![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-alexandria.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-alexandria.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-alexandria.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-alexandria-02.png)
+![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-alexandria-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-alexandria-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-alexandria-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

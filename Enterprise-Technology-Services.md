@@ -1,6 +1,6 @@
 # Enterprise Technology Services
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -29,9 +29,9 @@ The runtime records describe the accepted design and its implementation dependen
 ## Documents
 
 - [Technology doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
-- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
+- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
 - [Service register and requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
-- [September 10 operating-model package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/enterprise/services/history/operating-model-2026-09-10/README.md) — Exact historical synthetic comparison and source ZIP; later runtime decisions control.
+- [September 10 operating-model package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/enterprise/services/history/operating-model-2026-09-10/README.md) — Exact historical synthetic comparison and source ZIP; later runtime decisions control.
 - [Runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
 - [Architecture and procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
 
@@ -39,9 +39,9 @@ The runtime records describe the accepted design and its implementation dependen
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/a26d2e2730da201a1996d349a0149141f41a0a75/docs/organization/assets/current/corporate-technology-capabilities.png)
+[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-technology-capabilities.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
 
 **Document ID:** `SH-ITS-001` | **Version:** 1.0.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Enterprise Technology Services | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`

@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 20,092 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,476 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -74,7 +74,21 @@ This directory lists all 20,092 files in the published repository snapshot. Each
 | [Audit workspace guides — part 50](Files--docs-audit-suite-50) | 250 |
 | [Audit workspace guides — part 51](Files--docs-audit-suite-51) | 250 |
 | [Audit workspace guides — part 52](Files--docs-audit-suite-52) | 250 |
-| [Audit workspace guides — part 53](Files--docs-audit-suite-53) | 166 |
+| [Audit workspace guides — part 53](Files--docs-audit-suite-53) | 250 |
+| [Audit workspace guides — part 54](Files--docs-audit-suite-54) | 250 |
+| [Audit workspace guides — part 55](Files--docs-audit-suite-55) | 250 |
+| [Audit workspace guides — part 56](Files--docs-audit-suite-56) | 250 |
+| [Audit workspace guides — part 57](Files--docs-audit-suite-57) | 250 |
+| [Audit workspace guides — part 58](Files--docs-audit-suite-58) | 250 |
+| [Audit workspace guides — part 59](Files--docs-audit-suite-59) | 250 |
+| [Audit workspace guides — part 60](Files--docs-audit-suite-60) | 250 |
+| [Audit workspace guides — part 61](Files--docs-audit-suite-61) | 250 |
+| [Audit workspace guides — part 62](Files--docs-audit-suite-62) | 250 |
+| [Audit workspace guides — part 63](Files--docs-audit-suite-63) | 250 |
+| [Audit workspace guides — part 64](Files--docs-audit-suite-64) | 250 |
+| [Audit workspace guides — part 65](Files--docs-audit-suite-65) | 250 |
+| [Audit workspace guides — part 66](Files--docs-audit-suite-66) | 250 |
+| [Audit workspace guides — part 67](Files--docs-audit-suite-67) | 48 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
@@ -92,7 +106,7 @@ This directory lists all 20,092 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 142 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 143 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -148,7 +162,7 @@ This directory lists all 20,092 files in the published repository snapshot. Each
 | [Financial application source](Files--src) | 37 |
 | [Tests — part 1](Files--tests-1) · [All parts](Files--tests) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
-| [Tests — part 3](Files--tests-3) | 98 |
+| [Tests — part 3](Files--tests-3) | 99 |
 | [Build and publication tools](Files--tools) | 157 |
 | [Var](Files--var) | 1 |
 

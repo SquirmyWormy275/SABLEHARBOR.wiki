@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/docs/canon/EMBERLINE_VISUAL_IDENTITY_2026-09-07.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/canon/EMBERLINE_VISUAL_IDENTITY_2026-09-07.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -24,13 +24,13 @@ The owner requested a more industrial, coal-like and old-school Emberline logo, 
 
 The identity consists of heavy **EMBERLINE** slab-serif lettering, a coal ridge and layered seams inside an oxide-red roundel, the descriptor **COAL & INDUSTRIAL SERVICES**, and an ivory field. These are the selected visual elements, not a new legal company name or a change to the business model.
 
-The [approved horizontal PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/logos/emberline__primary-horizontal.png) is **2172 × 724 pixels**, RGB, **939,954 bytes**. SHA-256: `ddf4273bca6f9e0c9b050a1fc741b151550b86af5e2d2a98c46fdadfaf849312`.
+The [approved horizontal PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/logos/emberline__primary-horizontal.png) is **2172 × 724 pixels**, RGB, **939,954 bytes**. SHA-256: `ddf4273bca6f9e0c9b050a1fc741b151550b86af5e2d2a98c46fdadfaf849312`.
 
-The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/emberline_visual_manifest.json) records approval, exact source integrity and the disposition of every earlier Emberline asset. The PNG is copied byte-for-byte from the image selected in this conversation. Its ivory background is intentional source content; this decision does not approve a transparent extraction, vector redraw, separate emblem, monochrome version or reverse variant.
+The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/emberline_visual_manifest.json) records approval, exact source integrity and the disposition of every earlier Emberline asset. The PNG is copied byte-for-byte from the image selected in this conversation. Its ivory background is intentional source content; this decision does not approve a transparent extraction, vector redraw, separate emblem, monochrome version or reverse variant.
 
 ## Supersession and continuity
 
-The old geometric emblem, thin sans-serif wordmark, orange divider and “A HISTORICAL SABLE HARBOR LINE” treatment are superseded editorial artwork. All six earlier SVG/PNG files are preserved in the [historical artwork archive](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/history/emberline/2026-09-07/README.md), with their original checksums. They are removed from the current production inventory. This is an editorial design replacement, not an invented in-world rebranding event.
+The old geometric emblem, thin sans-serif wordmark, orange divider and “A HISTORICAL SABLE HARBOR LINE” treatment are superseded editorial artwork. All six earlier SVG/PNG files are preserved in the [historical artwork archive](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/history/emberline/2026-09-07/README.md), with their original checksums. They are removed from the current production inventory. This is an editorial design replacement, not an invented in-world rebranding event.
 
 Emberline remains Caleb Hargrove's Charleston-centered coal field and commercial program, formalized in 2022 and active through 2025, with enduring work subsequently absorbed into Foundry, Willow, field operations and Advisory. Its historical status, people and dates do not change. Klein remains the distinct Pittsburgh outpost rechartered as Willow in 2022.
 
@@ -38,4 +38,4 @@ The selected imagery is an explicit approved-artwork exception to the generic mo
 
 ## Validation and delivery
 
-The [brand validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/a26d2e2730da201a1996d349a0149141f41a0a75/assets/brand/VALIDATION.md) records image integrity and archive preservation. The repository's required canon, catalog, organization and hygiene checks and full Python suite are verified through the integration PR. The accepted merge and its checks provide delivery evidence; an unmerged branch alone is not canonical promotion.
+The [brand validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/VALIDATION.md) records image integrity and archive preservation. The repository's required canon, catalog, organization and hygiene checks and full Python suite are verified through the integration PR. The accepted merge and its checks provide delivery evidence; an unmerged branch alone is not canonical promotion.

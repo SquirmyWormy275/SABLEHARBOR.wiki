@@ -1,6 +1,6 @@
 # J2 Education
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -39,9 +39,9 @@ Program descriptions explain the intended learning and faculty arrangements. Cap
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Programs) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![J2 Education — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-education-programs.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/organization/assets/current/corporate-education-programs.png)
+[![J2 Education — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/corporate-education-programs.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/corporate-education-programs.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: J2 EDUCATION
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/29137e99ca16f1e099c781aa54ebac8f2780bfc7/docs/j2/EDUCATION.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/j2/EDUCATION.md)
 
 **Document ID:** `SH-J2-EDU-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** J2 Education | **Related:** Orientation, Canon, EIB, JAG, decision quality | **Cross-reference:** `ORIENTATION.md`; `ORIENTATION_OFFICER_PROFESSION.md`; `../governance/DECISION_QUALITY_AND_AFTER_ACTION_LEARNING.md`

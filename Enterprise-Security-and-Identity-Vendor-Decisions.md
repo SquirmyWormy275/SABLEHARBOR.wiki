@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/controls/CCF_ENTERPRISE_SECURITY_VENDOR_DECISIONS_2026-09-11.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Controls-and-assurance-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/controls/CCF_ENTERPRISE_SECURITY_VENDOR_DECISIONS_2026-09-11.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 

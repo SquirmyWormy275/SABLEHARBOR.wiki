@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -28,13 +28,13 @@ not mean every scenario is funded, every schedule is feasible or every control p
 
 ## Completed-period company input
 
-The [August 2026 reconstruction](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/completed-period.md) adds a separately
+The [August 2026 reconstruction](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/completed-period.md) adds a separately
 versioned employee, payroll, access and selected operating-chain input. It remains
 pending composite financial reconciliation and repository acceptance. Its
 September 15 authorship is separate from August effective dates and does not
 change the forecast population or earlier release bytes.
 
-An [October 3 local source predecessor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/internal/repository-history/local-worktree-2026-10-01-03/README.md)
+An [October 3 local source predecessor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/internal/repository-history/local-worktree-2026-10-01-03/README.md)
 is preserved at exact bytes with its unaccepted status and distinct availability
 date. Use the current document above for the operating source route.
 
@@ -62,17 +62,17 @@ normal export. Scope permissions are never inferred dynamically by a release bui
 
 | Workstream | Guide |
 |---|---|
-| Collections and Treasury | [Credit, receipts and cash obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/credit.md) |
+| Collections and Treasury | [Credit, receipts and cash obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/credit.md) |
 | Foundry Field / Atlas | [Customers, contracts, support and ARR](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Commercial-Operations-and-Contract-Economics) |
-| Advisory | [Matter gates and client handovers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/matters.md) |
-| Advisory policy | [Tier 1 pricing and carry-status integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/advisory-policy.md) |
-| Willow / Cradle / industrial | [Research, recovery, custody and service detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/research.md) |
-| Workforce / management | [Staffing, service costs and forecast revisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/management.md) |
-| Controls | [Scheduled evidence, exceptions and independent retests](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/enterprise/operations/docs/controls.md) |
+| Advisory | [Matter gates and client handovers](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/matters.md) |
+| Advisory policy | [Tier 1 pricing and carry-status integration](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/advisory-policy.md) |
+| Willow / Cradle / industrial | [Research, recovery, custody and service detail](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/research.md) |
+| Workforce / management | [Staffing, service costs and forecast revisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/management.md) |
+| Controls | [Scheduled evidence, exceptions and independent retests](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/enterprise/operations/docs/controls.md) |
 
-See the [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md),
-[export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md)
-and [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/releases/BUSINESS_OPERATIONS_RELEASES.md).
+See the [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/finance/OPERATING_DEPTH_SUCCESSOR_2026-09-09.md),
+[export specification](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/audit/OPERATING_DEPTH_EXPORT_SPECIFICATION.md)
+and [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/releases/BUSINESS_OPERATIONS_RELEASES.md).
 
 ## Tier 1 compatibility
 

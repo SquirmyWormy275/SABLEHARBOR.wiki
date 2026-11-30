@@ -1,6 +1,6 @@
 # Office of the CEO
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/49e8845c4dc764a2f96bb89eb3f74f17289018b1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -33,15 +33,15 @@ The capital and planning records explain how proposals reach the right decision-
 - [Management system](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) — Read the accepted management doctrine.
 - [Decision quality and after-action learning](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Quality-and-After-Action-Learning) — Distinguish information available at the time from later outcomes.
 - [Current named enterprise leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Leadership) — Read approved names, offices and company joining years.
-- [Controlled authority publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
+- [Controlled authority publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/organization/assets/current/corporate-headquarters.png)
+[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/organization/assets/current/corporate-headquarters.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — ENTERPRISE AUTHORITY, CAPITAL, AND EXECUTIVE RHYTHM
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/47242dc3c39ff811c7356e2084815eb8503a6d93/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/49e8845c4dc764a2f96bb89eb3f74f17289018b1/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
 
 **Document ID:** `SH-GOV-AUTH-002` | **Version:** 1.0.1 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Office of the CEO | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`

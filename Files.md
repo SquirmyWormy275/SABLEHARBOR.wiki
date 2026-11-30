@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 23,477 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,481 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -163,7 +163,7 @@ This directory lists all 23,477 files in the published repository snapshot. Each
 | [Tests — part 1](Files--tests-1) · [All parts](Files--tests) | 250 |
 | [Tests — part 2](Files--tests-2) | 250 |
 | [Tests — part 3](Files--tests-3) | 99 |
-| [Build and publication tools](Files--tools) | 157 |
+| [Build and publication tools](Files--tools) | 161 |
 | [Var](Files--var) | 1 |
 
 ## Download packages

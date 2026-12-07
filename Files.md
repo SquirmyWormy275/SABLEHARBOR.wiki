@@ -8,12 +8,12 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 23,481 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,516 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
-| [Repository guides and configuration](Files--repository) | 14 |
-| [GitHub workflows and templates](Files--github) | 31 |
+| [Repository guides and configuration](Files--repository) | 15 |
+| [GitHub workflows and templates](Files--github) | 32 |
 | [Artwork and identity](Files--assets) | 187 |
 | [Audit workspace browser](Files--audit-suite-web) | 232 |
 | [Blackridge case](Files--blackridge) | 71 |
@@ -106,7 +106,7 @@ This directory lists all 23,481 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 144 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 145 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -125,6 +125,7 @@ This directory lists all 23,481 files in the published repository snapshot. Each
 | [Operating models and records](Files--enterprise-operations) | 103 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
 | [Shared service records](Files--enterprise-services) | 45 |
+| [Environments](Files--environments) | 32 |
 | [Evidence](Files--evidence) | 1 |
 | [Geospatial](Files--geospatial) | 7 |
 | [Adjudication](Files--geospatial-adjudication) | 13 |

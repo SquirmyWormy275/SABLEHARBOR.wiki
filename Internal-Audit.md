@@ -1,6 +1,6 @@
 # Internal Audit
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -31,7 +31,7 @@ An audit starts with a question, a period and a population to test. Workpapers r
 - [Assessment workpapers and evidence requests](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) — Follow requirement, implementation, period, population, procedure and independent review; generated plans are not performed tests.
 - [Independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Read the protected reporting and communication boundaries.
 - [Audit & Compliance Committee charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit-and-Compliance-Committee-Charter) — Functional accountability and oversight.
-- [Committee reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/governance/publications/SH-GOV-COM-AUDIT-001_v1.0.0.pdf) — Controlled PDF.
+- [Committee reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/governance/publications/SH-GOV-COM-AUDIT-001_v1.0.0.pdf) — Controlled PDF.
 - [Control preparation exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Native-CCF-Preparation) — Public synthetic testing examples and explicit coverage limitations.
 - [Runtime assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Distinguish design evidence from actual operation.
 
@@ -39,9 +39,9 @@ An audit starts with a question, a period and a population to test. Workpapers r
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Internal Audit — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/corporate-board-committees.png)
+[![Internal Audit — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/corporate-board-committees.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: ENTERPRISE SUPPORT SERVICES AND INDEPENDENCE DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md)
 
 **Document ID:** `SH-GOV-ESS-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Enterprise Support Services | **Related:** OGC, Risk & Compliance, Finance, People & Culture, Technology Services, Internal Audit, Board Audit & Compliance Committee, J2

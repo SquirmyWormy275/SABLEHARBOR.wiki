@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/enterprise/runtime/docs/ARCHITECTURE_AND_RUNBOOKS.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/enterprise/runtime/docs/ARCHITECTURE_AND_RUNBOOKS.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -236,7 +236,7 @@ owns execution and remediation; Internal Audit does not operate these controls.
 
 ## Engineering, workload and personnel companions
 
-[Calculated design register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/enterprise/runtime/docs/MODEL_RESULTS.md) is regenerated from the controlling
+[Calculated design register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/enterprise/runtime/docs/MODEL_RESULTS.md) is regenerated from the controlling
 source. It includes storage ingest/IOPS constraints, interactive/agent/embedding
 workloads, recovery order for native services, hardware power uncertainty and
 component-rated utility/UPS/generation/cooling arithmetic. Drawings remain concepts;

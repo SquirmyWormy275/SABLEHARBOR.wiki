@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 23,565 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,571 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -106,7 +106,7 @@ This directory lists all 23,565 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 146 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 147 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -125,7 +125,7 @@ This directory lists all 23,565 files in the published repository snapshot. Each
 | [Operating models and records](Files--enterprise-operations) | 103 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
 | [Shared service records](Files--enterprise-services) | 45 |
-| [Environments](Files--environments) | 79 |
+| [Environments](Files--environments) | 84 |
 | [Evidence](Files--evidence) | 1 |
 | [Geospatial](Files--geospatial) | 7 |
 | [Adjudication](Files--geospatial-adjudication) | 13 |

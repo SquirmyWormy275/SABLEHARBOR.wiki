@@ -11,4 +11,4 @@ This collection spans several pages. Choose a part to open or download its files
 | [Part 3](Files--docs-legal-3) | 250 |
 | [Part 4](Files--docs-legal-4) | 250 |
 | [Part 5](Files--docs-legal-5) | 250 |
-| [Part 6](Files--docs-legal-6) | 146 |
+| [Part 6](Files--docs-legal-6) | 147 |

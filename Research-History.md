@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/charts/research-history.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/charts/research-history.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -10,13 +10,13 @@ Grouped membership; no reporting line or legal ownership is asserted.
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![Research history](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/research-history.png)
+![Research history](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/research-history.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/research-history.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/research-history.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Research history](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/research-history-02.png)
+![Research history](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/research-history-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/research-history-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/research-history-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |

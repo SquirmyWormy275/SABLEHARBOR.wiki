@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/j2/alexandria/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/j2/alexandria/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -20,6 +20,6 @@ Pinakes is the catalog. Daedalus accompanies the user: it is not a portal and ca
 
 ## Query the records
 
-The generated [institutional catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/internal/institutional_catalog.json) and [SQLite database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/137708652904f208b788bb8e46aa91185f4783c7/docs/internal/institutional_catalog.sqlite3) make the documented objects and relationships searchable. Follow the [query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Institutional-Catalog-Query-Guide) to use them. They are indexes of the source Markdown, not a separate authority for company facts.
+The generated [institutional catalog](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/internal/institutional_catalog.json) and [SQLite database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/internal/institutional_catalog.sqlite3) make the documented objects and relationships searchable. Follow the [query guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Institutional-Catalog-Query-Guide) to use them. They are indexes of the source Markdown, not a separate authority for company facts.
 
 [Alexandria company guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria) · [J2](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Record) · [Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)

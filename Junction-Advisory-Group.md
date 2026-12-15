@@ -1,6 +1,6 @@
 # Junction Advisory Group
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -29,7 +29,7 @@ The establishment provides six active teams. A deployment compact defines the te
 ## Documents
 
 - [JAG field doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) — Team roles, deployment compact, field visits and handoff requirements.
-- [Controlled JAG publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/j2/publications/SH-J2-JAG-001_v1.0.0.pdf) — Reader edition.
+- [Controlled JAG publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/j2/publications/SH-J2-JAG-001_v1.0.0.pdf) — Reader edition.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — Six active five-person teams: 30 billets within J2.
 - [Education handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record) — How field lessons become teaching material.
 
@@ -37,9 +37,9 @@ The establishment provides six active teams. A deployment compact defines the te
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Junction Advisory Group — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/corporate-j2.png)
+[![Junction Advisory Group — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/corporate-j2.png)
 
 ## Related reading
 
@@ -68,7 +68,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: JUNCTION ADVISORY GROUP — FIELD DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/j2/JUNCTION_ADVISORY_GROUP.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/j2/JUNCTION_ADVISORY_GROUP.md)
 
 **Document ID:** `SH-J2-JAG-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Junction Advisory Group | **Related:** Contact, Judgment, Willow, Education | **Cross-reference:** `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT_OFFICER_PROFESSION.md`; `EDUCATION.md`

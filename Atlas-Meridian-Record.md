@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/charts/atlas-meridian.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/charts/atlas-meridian.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 Grouped membership; no reporting line or legal ownership is asserted.
 
-![Atlas Meridian](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/atlas-meridian.png)
+![Atlas Meridian](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/atlas-meridian.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/atlas-meridian.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/atlas-meridian.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Atlas Meridian](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/atlas-meridian-02.png)
+![Atlas Meridian](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/atlas-meridian-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/atlas-meridian-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/atlas-meridian-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 The September 9 Tier 1 decision preserves Advisory as a business line of the existing contracting entity and Atlas as a separate product organization. Edition names, professional ranks and matter roles are listed in the supporting register; they do not create subsidiaries or named employees.
 
@@ -42,5 +42,5 @@ The September 9 Tier 1 decision preserves Advisory as a business line of the exi
 
 ## Sources
 
-- [docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
+- [docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
 - [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-09_ADVISORY_TIER1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Register-Addendum-Advisory-Tier-1-Operating-System)

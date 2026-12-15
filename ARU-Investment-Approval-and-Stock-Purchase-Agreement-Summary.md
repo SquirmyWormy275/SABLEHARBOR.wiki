@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-cases-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/industrial/transaction/04_ARU_APPROVAL_AND_PURCHASE_AGREEMENT.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-cases-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/industrial/transaction/04_ARU_APPROVAL_AND_PURCHASE_AGREEMENT.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -15,7 +15,7 @@ Full text from the published repository snapshot. The document retains its origi
 
 The existing unitary board approves SHIH's acquisition of all ARU shares at $62M enterprise value, with the reconciled debt/cash bridge, $22.5M new term financing and $39M parent equity before fees. The derived $1.2M transaction/financing cash fees are incremental. A separate $11M equity-funded catch-up program is authorized by asset and timing, not added to purchase consideration or funded with extra acquisition debt.
 
-The board considers the railway's thin post-maintenance cash contribution, nonrail contract margins, customer concentration, environmental/claim exposure and succession. It retains the dissent described in the [diligence memo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/industrial/transaction/03_ARU_DILIGENCE_MEMORANDUM.md). Approval does not require a synergy quota, acquisition-driven headcount cuts or future Red Wash revenue. The reconstructed minute does not invent a unanimous roll-call or a new board/committee architecture.
+The board considers the railway's thin post-maintenance cash contribution, nonrail contract margins, customer concentration, environmental/claim exposure and succession. It retains the dissent described in the [diligence memo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/industrial/transaction/03_ARU_DILIGENCE_MEMORANDUM.md). Approval does not require a synergy quota, acquisition-driven headcount cuts or future Red Wash revenue. The reconstructed minute does not invent a unanimous roll-call or a new board/committee architecture.
 
 ## Definitive agreement — December 19
 
@@ -33,6 +33,6 @@ The board considers the railway's thin post-maintenance cash contribution, nonra
 
 **Post-close authority.** Nora Ashcombe becomes ARU President/COO; Seth Kettering remains BS&T GM. Fred loses all line authority and performs knowledge transfer only. Existing property CBAs continue. The $500k retention pool and $225k consulting agreement are separate employment/service arrangements, not hidden stock consideration.
 
-**Tax cooperation.** All four sellers and buyer join the intended §338(h)(10) election. Parties use a consistent agreed allocation subject to the source tax model and legal requirements, preserve records, cooperate on returns and allocate seller-period tax obligations explicitly. [Tax memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/industrial/transaction/07_ARU_TAX_STRUCTURE_MEMORANDUM.md).
+**Tax cooperation.** All four sellers and buyer join the intended §338(h)(10) election. Parties use a consistent agreed allocation subject to the source tax model and legal requirements, preserve records, cooperate on returns and allocate seller-period tax obligations explicitly. [Tax memorandum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/industrial/transaction/07_ARU_TAX_STRUCTURE_MEMORANDUM.md).
 
 This summary creates substantive synthetic contract terms for the case. It is not legal advice or an executed agreement between real persons, and it contains no fabricated signatures, tax IDs or official approvals.

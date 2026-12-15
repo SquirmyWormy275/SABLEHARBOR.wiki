@@ -27,7 +27,7 @@ Studying accounting or audit? Start with the invoice exercise. It gives you a sp
 
 | Exercise | The question you investigate | Start here |
 |---|---|---|
-| Follow a rail shipment | When was the carrier’s invoice approved, and what would show it was paid? | [Five-minute freight walkthrough](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/docs/audit-suite/company-records/README.md#follow-a-rail-shipment-into-the-ledger) |
+| Follow a rail shipment | When was the carrier’s invoice approved, and what would show it was paid? | [Five-minute freight walkthrough](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/docs/audit-suite/company-records/README.md#follow-a-rail-shipment-into-the-ledger) |
 | Trace an invoice | How do contract terms and dated movements connect to the journal entries? | [Invoice exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger) |
 | Review an acquisition | Does the selected consideration reconcile to the accounting records, and what support is missing? | [Acquisition exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reconcile-the-ARU-Acquisition-to-Its-Opening-Books) |
 | Review contract obligations | What does the contract require, and what shows whether those obligations were met? | [Contract exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Turn-the-TaylorRed-Wash-Terms-Into-A-Testable-Obligation-Register) |
@@ -52,4 +52,4 @@ The company guides describe current facts. [Records and decisions](https://githu
 
 Read Markdown in your browser, open PDFs for formatted documents and download spreadsheets to inspect their calculations. The [download guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools) explains the complete exercise packages and local tools.
 
-To build a model, query the data or improve the archive, follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/CONTRIBUTING.md). Those tools are there when you need them; they are not the entrance exam.
+To build a model, query the data or improve the archive, follow the [contribution guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/CONTRIBUTING.md). Those tools are there when you need them; they are not the entrance exam.

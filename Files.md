@@ -8,7 +8,7 @@ For a guided introduction, use the [document library](https://github.com/Squirmy
 
 ## Browse all files
 
-This directory lists all 23,559 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,565 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
@@ -125,7 +125,7 @@ This directory lists all 23,559 files in the published repository snapshot. Each
 | [Operating models and records](Files--enterprise-operations) | 103 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
 | [Shared service records](Files--enterprise-services) | 45 |
-| [Environments](Files--environments) | 73 |
+| [Environments](Files--environments) | 79 |
 | [Evidence](Files--evidence) | 1 |
 | [Geospatial](Files--geospatial) | 7 |
 | [Adjudication](Files--geospatial-adjudication) | 13 |

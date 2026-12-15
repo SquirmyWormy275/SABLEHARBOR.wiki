@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-cases-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/industrial/transaction/01_RW_TRANSACTION_FILE.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-cases-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/industrial/transaction/01_RW_TRANSACTION_FILE.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -33,7 +33,7 @@ Pale Sun Inc. purchases 100% of Red Wash Mining, LLC from Northstar Minerals, In
 | 2025-07-11 | Buyer approves final selected consideration and funded stabilization | Material environmental, contract and continuity conditions remain explicit |
 | 2025-07-18 | Membership interests transfer; operator remains RWH | Qualified personnel, permits, contracts and assets remain inside the operating boundary |
 
-The acquisition does not sanitize East 12 continuity, variable metallurgy, tailings/water observations, closure omissions, maintenance backlog, fan/control redundancy, obsolete controls, assay/moisture timing, escalation errors, royalty step-up or title/easement defects. The [current casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/red_wash/RED_WASH_CASEBOOK.md) and instruments preserve those items.
+The acquisition does not sanitize East 12 continuity, variable metallurgy, tailings/water observations, closure omissions, maintenance backlog, fan/control redundancy, obsolete controls, assay/moisture timing, escalation errors, royalty step-up or title/easement defects. The [current casebook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/red_wash/RED_WASH_CASEBOOK.md) and instruments preserve those items.
 
 ## Closing consideration and accounting bridge
 
@@ -47,4 +47,4 @@ The purchase instrument transfers the membership interests and preserves RWH as 
 
 Operating authority passes to the buyer's retained mining organization at close. Norwood supplies records and transitional factual explanations without directing the mine. Cole remains site superintendent; Walt Sutter remains an external source. Hiring/retention and site-stop arrangements protect continuity without converting any person's memory into truth.
 
-Selected resource, 2026 production, contracts and financial amounts reside in [RWH source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/0bc1bc794e467523d46cd50d16dd83ab92d70d69/red_wash/source/core_operating_data.json). Their 2026 future periods retain forecast status. This historical close record does not claim that the entire 2026 plan was realized on July 18, 2025, or that the later ARU target was already a carrier/vendor.
+Selected resource, 2026 production, contracts and financial amounts reside in [RWH source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/89096cd400b1d7dfd7308a3a0ed79e64c7f889f4/red_wash/source/core_operating_data.json). Their 2026 future periods retain forecast status. This historical close record does not claim that the entire 2026 plan was realized on July 18, 2025, or that the later ARU target was already a carrier/vendor.

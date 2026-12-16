@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/enterprise/runtime/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/enterprise/runtime/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -33,7 +33,7 @@ the Alexandria hosting concept. Provider coordinates remain unverified regional
 constraints. The owned parcel is a 7.5-acre synthetic metric envelope, independently
 checked on the WGS84 ellipsoid.
 
-The [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/releases/RUNTIME_ESTATE_RELEASES.md) pins the accepted
+The [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/releases/RUNTIME_ESTATE_RELEASES.md) pins the accepted
 source and merge commits, checksums, CI and reproduction evidence. Later documentation
 and facility-atlas integration do not change the immutable v1.0.0 snapshot.
 
@@ -68,7 +68,7 @@ one continuous security seat. Qualified alternates and a roster still gate opera
 
 ## Design records
 
-- [Calculated capacity, engineering, finance and recovery register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/enterprise/runtime/docs/MODEL_RESULTS.md)
+- [Calculated capacity, engineering, finance and recovery register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/enterprise/runtime/docs/MODEL_RESULTS.md)
 - [Contract baseline and schedules](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules)
 - [Runtime architecture and operational procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures)
 - [Assurance scope and evidence boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies)

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/charts/people-board.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/charts/people-board.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 The Board collectively oversees the Chief Executive Officer. No individual director is shown as the CEO's separate manager.
 
-![Board and Chief Executive](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/people-board.png)
+![Board and Chief Executive](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/people-board.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/people-board.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/people-board.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Board cards use Board joining years. The CEO card uses company joining year.
 

@@ -1,6 +1,6 @@
 # Judgment
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -30,7 +30,7 @@ Investigations inform decisions by the responsible executive or operating owner.
 
 - [Judgment doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) — Commissions, Problem Books, challenge, dissent and closure.
 - [Judgment Officer profession](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Officer-Profession) — Professional responsibilities and working practice.
-- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
+- [Judgment reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/j2/publications/SH-J2-JUDGMENT-001_v1.0.0.pdf) — Controlled PDF.
 - [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 42 authorized Judgment billets.
 - [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Anika Trish is Head of Judgment; joined in 2021.
 
@@ -38,9 +38,9 @@ Investigations inform decisions by the responsible executive or operating owner.
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/corporate-j2.png)
+[![Judgment — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/corporate-j2.png)
 
 ## Related reading
 
@@ -69,7 +69,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: JUDGMENT — PROBLEM OWNERSHIP DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/j2/JUDGMENT.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/j2/JUDGMENT.md)
 
 **Document ID:** `SH-J2-JUDGMENT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Judgment | **Related:** Judgment Officers, Contact, Orientation | **Cross-reference:** `JUDGMENT_OFFICER_PROFESSION.md`; `CONTACT.md`

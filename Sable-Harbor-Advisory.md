@@ -2,7 +2,7 @@
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/assets/brand/logos/advisory__reverse-horizontal.png" alt="Sable Harbor Advisory logo" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/assets/brand/logos/advisory__reverse-horizontal.png" alt="Sable Harbor Advisory logo" width="360">
 
 Sable Harbor Advisory investigates business problems, builds client intelligence capabilities and improves operations. Intelligence Advisory, Intelligence Capability and Operational Excellence draw from one common professional bench. Work is organized into client matters with defined acceptance, review and transfer obligations.
 
@@ -23,17 +23,17 @@ Sable Harbor Advisory investigates business problems, builds client intelligence
 
 ## Start here
 
-[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/business-lines/publications/SH-BIZ-ADVISORY-001_v1.1.0.pdf)
+[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/business-lines/publications/SH-BIZ-ADVISORY-001_v1.1.0.pdf)
 
 Advisory remains a business line of the existing Sable Harbor contracting entity. It is institutionally separate from J2 and is not Junction Advisory Group. Atlas Meridian has its own product organization and licenses.
 
-The [September 9 logo and letterhead proposal](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/assets/brand/history/advisory-proposal-2026-09-09/README.md)
+The [September 9 logo and letterhead proposal](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/assets/brand/history/advisory-proposal-2026-09-09/README.md)
 is retained for visual history. Its proposal status does not replace the
 current Advisory identity shown above.
 
 ## Organization and people
 
-[![Sable Harbor Advisory organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/organization/assets/current/advisory.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Record-Advisory)
+[![Sable Harbor Advisory organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/advisory.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Record-Advisory)
 
 [Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Record-Advisory).
 
@@ -43,7 +43,7 @@ The chart shows practice and function membership. It does not name an appointed 
 
 <a id="what-remains-unknown"></a>
 
-The [parent-tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) records the adopted fictional tax treatment. The transaction records identify the execution and name-clearance evidence supplied for the selected agreement.
+The [parent-tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) records the adopted fictional tax treatment. The transaction records identify the execution and name-clearance evidence supplied for the selected agreement.
 
 | Open | What you will find |
 |---|---|
@@ -70,9 +70,9 @@ The [finance model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bu
 
 | Open | What you will find |
 |---|---|
-| [Proposed client reception floor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/geospatial/maps/facilities/SH-MAP-SAC-024.pdf) | See the Sacramento Advisory/client-reception proposal, not proof of a current dedicated office. |
+| [Proposed client reception floor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/geospatial/maps/facilities/SH-MAP-SAC-024.pdf) | See the Sacramento Advisory/client-reception proposal, not proof of a current dedicated office. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 ## Related reading
 
@@ -95,7 +95,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: Advisory — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/business-lines/ADVISORY.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Advisory-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/business-lines/ADVISORY.md)
 
 **Document ID:** `SH-BIZ-ADVISORY-001`
 **Version:** 1.1.0
@@ -133,7 +133,7 @@ The [local control and interface register](https://github.com/SquirmyWormy275/SA
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -144,9 +144,9 @@ Numerical successor assumptions remain publicly synthetic and separately version
 ### Controlling sources
 
 - [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
-- [ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
+- [ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
 - [MATTER_GOVERNANCE_AND_ECONOMICS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Governance-and-Economics)
-- [TALENT_MOBILITY_AND_CARRY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/954a33e8443f73f82c50e905485ef4f8e3ee62d7/docs/advisory/TALENT_MOBILITY_AND_CARRY.md)
+- [TALENT_MOBILITY_AND_CARRY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/advisory/TALENT_MOBILITY_AND_CARRY.md)
 
 </details>
 <!-- supporting-records:end -->

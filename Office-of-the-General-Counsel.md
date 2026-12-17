@@ -1,6 +1,6 @@
 # Office of the General Counsel
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -28,7 +28,7 @@ The [transaction guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Tran
 
 ## Documents
 
-- [Complete legal source editions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/legal/full-text/README.md) — Read all 56 selected records in full, with PDF, editable HTML, original Markdown and database access. New publication designs await exact-file review.
+- [Complete legal source editions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/legal/full-text/README.md) — Read all 56 selected records in full, with PDF, editable HTML, original Markdown and database access. New publication designs await exact-file review.
 - [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Section 3 establishes legal advice and Corporate Secretary responsibilities.
 - [ESS independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — General Counsel standing with the CEO and Board.
 - [Reserved matters and subsidiary autonomy](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reserved-Matters-Escalation-and-Subsidiary-Autonomy) — Find matters requiring enterprise approval.
@@ -39,9 +39,9 @@ The [transaction guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Tran
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Office of the General Counsel — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Office of the General Counsel — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -70,7 +70,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 3. OGC doctrine
 

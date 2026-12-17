@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/reader/exercises/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/reader/exercises/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # Three exercises using the existing records
 
-For a five-minute introduction, [follow a rail shipment into the ledger](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/audit-suite/company-records/README.md#follow-a-rail-shipment-into-the-ledger) in your browser. For a longer working paper, choose one of the three exercises below.
+For a five-minute introduction, [follow a rail shipment into the ledger](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/audit-suite/company-records/README.md#follow-a-rail-shipment-into-the-ledger) in your browser. For a longer working paper, choose one of the three exercises below.
 
 Start with a question, open the evidence, and save your own working paper. These routes require a browser and a spreadsheet application; neither SQL nor an AI assistant is needed. They are learning guides, not new company instruments, financial statements or answer keys.
 
@@ -18,10 +18,10 @@ On a narrow screen, scroll the table sideways to see the evidence and deliverabl
 
 Use the route's exact period, identifiers and source version. The acquisition schedules reproduce a 2026 industrial model; the invoice packet draws from the separate `business-operations-v1.0.0` base-2027 forecast. Do not add their populations together. All records are synthetic and retain their original authority and limitations.
 
-The exercises use the linked documents and workbook as supplied; no new design or additional software is required. The Foundry Field packet is accepted for this exercise. Its [edition record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) explains why the preserved PDF still carries earlier draft wording.
+The exercises use the linked documents and workbook as supplied; no new design or additional software is required. The Foundry Field packet is accepted for this exercise. Its [edition record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) explains why the preserved PDF still carries earlier draft wording.
 
 For each exercise, record your evidence paths, record IDs and reporting boundary before calculating. A completed working paper should distinguish a reproducible calculation from a claim requiring a missing agreement, external confirmation or filing. Keep your working papers separate from the supplied evidence. There is no private assessment solution supplied here.
 
-To extend a case, consult the [ranked legal evidence gaps](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/reader/transactions/GAP_PRIORITIES.md) first. They distinguish useful existing records from additions that would need new terms or approval.
+To extend a case, consult the [ranked legal evidence gaps](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/reader/transactions/GAP_PRIORITIES.md) first. They distinguish useful existing records from additions that would need new terms or approval.
 
-[Machine-readable route and evidence register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/docs/reader/exercises/routes.json) records exact evidence hashes and workbook sheets for link and drift checks. [Broader finance exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) and the [legal source directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) provide further material after these three routes.
+[Machine-readable route and evidence register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/reader/exercises/routes.json) records exact evidence hashes and workbook sheets for link and drift checks. [Broader finance exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) and the [legal source directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) provide further material after these three routes.

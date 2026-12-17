@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9cbeecba500959e5c6984f95a833bc8736b7b467/tools/ci/README.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/tools/ci/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -87,5 +87,5 @@ The live Wiki is initialized. From a clean checkout of current accepted main, ru
 main reference, refuses dirty or unaccepted source, exports into temporary directories,
 preserves unmanaged Wiki pages/history, pushes without force and verifies a fresh remote
 clone against every exported page hash. `var/wiki-publication.json` records the result.
-No credential is copied into repository secrets. The manual Actions workflow remains an
-alternative when its `WIKI_TOKEN` is configured. See [publication status](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki).
+You can also run **Wiki publication** manually on `main`. The publishing job uses
+GitHub’s temporary repository token. See [publication status](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki).

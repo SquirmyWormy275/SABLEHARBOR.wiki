@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/charts/people-pale-sun-red-wash.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/people-pale-sun-red-wash.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![Pale Sun and Red Wash Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/people-pale-sun-red-wash.png)
+![Pale Sun and Red Wash Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-pale-sun-red-wash.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/people-pale-sun-red-wash.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-pale-sun-red-wash.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Joining years refer to the company. Unrecorded years remain explicit.
 
@@ -30,6 +30,6 @@ Joining years refer to the company. Unrecorded years remain explicit.
 
 ## Sources
 
-- [industrial/pale_sun/01_VILANDER_BIOGRAPHY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/industrial/pale_sun/01_VILANDER_BIOGRAPHY.md)
-- [docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)
+- [industrial/pale_sun/01_VILANDER_BIOGRAPHY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/01_VILANDER_BIOGRAPHY.md)
+- [docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [industrial/corporate/LEADERSHIP_AND_AUTHORITY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/corporate/LEADERSHIP_AND_AUTHORITY.md)

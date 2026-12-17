@@ -1,6 +1,6 @@
 # Finance
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
 [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
@@ -22,7 +22,7 @@ Finance keeps the company’s economic records, prepares financial reporting, ma
 
 ## Accounts, cash and capital
 
-The exercises follow an economic event through supporting documents, journals and reconciliations. Historical reconstructions and conditional forecasts identify their periods and assumptions. The [parent-tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) records the accepted fictional tax treatment; external filings require their own evidence.
+The exercises follow an economic event through supporting documents, journals and reconciliations. Historical reconstructions and conditional forecasts identify their periods and assumptions. The [parent-tax workpaper](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/company-closeout/ADOPTED_PARENT_TAX.md) records the accepted fictional tax treatment; external filings require their own evidence.
 
 <a id="read-and-use-the-records"></a>
 
@@ -43,9 +43,9 @@ The exercises follow an economic event through supporting documents, journals an
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Finance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Finance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
@@ -74,7 +74,7 @@ Original source text follows. Read each record's date and any later replacement 
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 5. Finance doctrine
 

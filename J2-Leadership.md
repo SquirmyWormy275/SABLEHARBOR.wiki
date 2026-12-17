@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/charts/people-j2.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/people-j2.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![J2 Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/people-j2.png)
+![J2 Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-j2.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/people-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Joining years refer to Sable Harbor employment, not appointment or commission dates.
 

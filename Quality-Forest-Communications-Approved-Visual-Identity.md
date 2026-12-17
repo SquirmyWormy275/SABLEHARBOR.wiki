@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/canon/QUALITY_FOREST_COMMUNICATIONS_VISUAL_IDENTITY_2026-09-07.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/QUALITY_FOREST_COMMUNICATIONS_VISUAL_IDENTITY_2026-09-07.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -24,9 +24,9 @@ The owner supplied a Quality Forest Management logo as a visual reference and re
 
 The selected horizontal logo contains a green pine, a prominent golden-yellow serif **Q**, a small olive **AN/PRC-117G** within the Q's opening, and a tree-mounted depiction of the classic **AV2055-3 SATCOM antenna**, with its open radial reflector and crossed elements. A feed cable runs down the tree to the radio. Black brush-script wording reads **Quality / Forest / Communications** on a white field.
 
-The [approved horizontal PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/logos/quality-forest-communications__primary-horizontal.png) is **1821 × 864 pixels**, RGB, **1,099,423 bytes**. SHA-256: `d72708de214894d0184cc0c1211bcb99647c5df6bbf61a2323d668451f91060d`.
+The [approved horizontal PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/quality-forest-communications__primary-horizontal.png) is **1821 × 864 pixels**, RGB, **1,099,423 bytes**. SHA-256: `d72708de214894d0184cc0c1211bcb99647c5df6bbf61a2323d668451f91060d`.
 
-The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/quality_forest_communications_visual_manifest.json) binds approval to the exact generated source bytes. The source is copied without redraw, recompression, recoloring, cropping or background alteration. Approval covers the complete horizontal artwork only. A separate tree/Q mark, vector master, transparent-background version or other production variant requires its own approval.
+The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/quality_forest_communications_visual_manifest.json) binds approval to the exact generated source bytes. The source is copied without redraw, recompression, recoloring, cropping or background alteration. Approval covers the complete horizontal artwork only. A separate tree/Q mark, vector master, transparent-background version or other production variant requires its own approval.
 
 ## Existing company and continuity
 
@@ -38,4 +38,4 @@ The exact approved PNG controls over generic SVG-first and motif rules for this 
 
 ## Validation and delivery
 
-The [brand validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/VALIDATION.md) records source-image integrity. The acceptance PR and merge record carry the required repository checks and full CI results. An unmerged branch alone is not canonical promotion.
+The [brand validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/VALIDATION.md) records source-image integrity. The acceptance PR and merge record carry the required repository checks and full CI results. An unmerged branch alone is not canonical promotion.

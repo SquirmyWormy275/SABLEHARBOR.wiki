@@ -19,9 +19,9 @@ The Markdown files in this folder supply the Wiki's articles and navigation. Sta
 
 Read the [live GitHub Wiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki) for the published company guides. Changes are reviewed in this repository before they are published there. The manifest described below lets maintainers check that the two agree.
 
-The live Wiki's `sable-harbor-wiki-manifest.json` records what was published: the source revision, page hashes, and input files. The [publication freshness workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/.github/workflows/wiki-freshness.yml) checks those inputs and the remote pages after changes to main and once a day. It flags stale pages, edits made directly to the Wiki, and failures to inspect the publication. It does not publish changes.
+The live Wiki's `sable-harbor-wiki-manifest.json` records what was published: the source revision, page hashes, and input files. The [publication freshness workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/.github/workflows/wiki-freshness.yml) checks those inputs and the remote pages after changes to main and once a day. It flags stale pages, edits made directly to the Wiki, and failures to inspect the publication. It does not publish changes.
 
-To publish, run the [Wiki publication workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/.github/workflows/publish-wiki.yml) manually on `main`. GitHub supplies a temporary token for the publishing job. You can also run `make wiki-publish` from a clean checkout of current `main` using your local Git credentials. After either method, run `make wiki-freshness` to compare the live pages with the sources.
+To publish, run the [Wiki publication workflow](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/.github/workflows/publish-wiki.yml) manually on `main`. GitHub supplies a temporary token for the publishing job. You can also run `make wiki-publish` from a clean checkout of current `main` using your local Git credentials. After either method, run `make wiki-freshness` to compare the live pages with the sources.
 
 Edit the repository sources, not the live Wiki. The [Wiki policy](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Public-Repository-and-Wiki-Policy) explains which records are authoritative. Older page addresses still lead to the renamed pages, including their original section links.
 
@@ -42,7 +42,7 @@ python -m pip install -r tools/documents/reader-preview-requirements.txt
 python tools/documents/preview_reader.py
 ```
 
-Open `http://127.0.0.1:8765/README.md` to browse the repository Markdown. To inspect the complete reading edition and its older page addresses, follow the export and browser commands in the [publication guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/tools/wiki/README.md). The preview runs only on your machine and does not publish anything. GitHub's final layout may differ. Stop the preview with Ctrl+C.
+Open `http://127.0.0.1:8765/README.md` to browse the repository Markdown. To inspect the complete reading edition and its older page addresses, follow the export and browser commands in the [publication guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/tools/wiki/README.md). The preview runs only on your machine and does not publish anything. GitHub's final layout may differ. Stop the preview with Ctrl+C.
 
 The [automated browser review](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Repository-Checks#wiki-browser-review) checks department and business headers in light and dark themes at mobile and desktop widths. It also checks that the approved headers have not changed. Review screenshots are not replacements for the approved artwork.
 

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/reader/SOURCES_AND_FORMATS.md)
+[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/reader/SOURCES_AND_FORMATS.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -24,7 +24,7 @@ Full text from the published repository snapshot. The document retains its origi
 
 The [wiki](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) explains subjects and links to the actual records. The [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) is the detailed file inventory. Use an existing document's title, date, status, and successor references before relying on it. A historical record remains useful evidence of what the case represented at that time.
 
-The repository's [authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/MAINTAINERS.md) govern conflicts. Current canon and accepted dated decisions control their stated scope. The wiki, rendered documents, financial outputs, and database indexes are representations; they do not establish facts independently.
+The repository's [authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/MAINTAINERS.md) govern conflicts. Current canon and accepted dated decisions control their stated scope. The wiki, rendered documents, financial outputs, and database indexes are representations; they do not establish facts independently.
 
 ## Three connected forms
 
@@ -42,7 +42,7 @@ For ordinary narrative documents, the existing controlled PDF system is the star
 
 The existing institutional SQLite index identifies controlled documents. Its reader-library extension records Markdown, PDF and XLSX file locations and hashes, and links source/publication pairs verified by the controlled-publication manifest. This is discovery metadata, not an accounting subledger.
 
-Actual transactions and operational quantities remain in the native scoped financial and operating databases. A catalog row does not satisfy missing transaction detail. The [finance handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/handoffs/FINANCE_HUMAN_EVIDENCE_COMPLETION.md) separates human-document completion from native data-model work.
+Actual transactions and operational quantities remain in the native scoped financial and operating databases. A catalog row does not satisfy missing transaction detail. The [finance handoff](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/handoffs/FINANCE_HUMAN_EVIDENCE_COMPLETION.md) separates human-document completion from native data-model work.
 
 Only explicitly manifested source/publication pairs are called verified. The [format-review queue](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-Format-Review) assigns all non-navigation unpaired Markdown records to finance or corporate-document reconciliation. Unmapped files may have a valid counterpart in a release or another manifest; they need reconciliation rather than an invented pairing. The library's coverage report is an inventory, not a certificate that all three forms exist for every record.
 
@@ -60,7 +60,7 @@ The repository pages work directly in GitHub. Interactive HTML requires a local 
 
 ## Maintenance
 
-The [approved-file protection guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/reader/APPROVED_ASSET_PROTECTION.md) explains which exact files are protected by existing acceptance records and how changes are detected. It does not grant approval to new designs.
+The [approved-file protection guide](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/reader/APPROVED_ASSET_PROTECTION.md) explains which exact files are protected by existing acceptance records and how changes are detected. It does not grant approval to new designs.
 
 Rebuild the institutional catalog and reader library with:
 
@@ -70,4 +70,4 @@ python scripts/validate_institutional_catalog.py
 python scripts/validate_reader_navigation.py
 ```
 
-Publication changes first require the existing controlled-publication build and visual review. See [publication instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/tools/documents/README.md). Check the [reader delivery record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reader-Experience-Implementation-Record) for the exact implemented scope, validation, and pending approvals.
+Publication changes first require the existing controlled-publication build and visual review. See [publication instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/tools/documents/README.md). Check the [reader delivery record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reader-Experience-Implementation-Record) for the exact implemented scope, validation, and pending approvals.

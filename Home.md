@@ -1,11 +1,11 @@
 # Explore Sable Harbor
 
-**[Agent environment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/environments/enterprise/README.md)** ·
-[Transactional integrity and evidence timing](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/environments/enterprise/benchmarks/transactional-integrity.md) ·
-[Liquidity and delayed obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/environments/enterprise/benchmarks/liquidity-delayed-obligation.md) ·
-[Multi-business operating output](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/environments/enterprise/benchmarks/multi-business-operating-output.md)
+**[Agent environment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/environments/enterprise/README.md)** ·
+[Transactional integrity and evidence timing](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/environments/enterprise/benchmarks/transactional-integrity.md) ·
+[Liquidity and delayed obligations](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/environments/enterprise/benchmarks/liquidity-delayed-obligation.md) ·
+[Multi-business operating output](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/environments/enterprise/benchmarks/multi-business-operating-output.md)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
+<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor" width="360">
 
 Welcome to Sable Harbor. This fictional company develops industrial software,
 operates resource businesses and provides professional services. Follow a
@@ -36,7 +36,7 @@ people who make those decisions.
 | [Maps & facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) | Find offices and floor plans. Check which sites are operating and which are proposed. |
 | [Source decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions) | Trace a company fact to the decision behind it and see what changed. |
 | [Legal & transactions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Transaction-and-Legal-Records) | Read agreements, check approvals and identify missing records. |
-| [CLEAN/MESSY](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/audit-suite/CLEAN_MESSY_INTAKE.md) | Choose one of two alternative company histories for each audit test run. |
+| [CLEAN/MESSY](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/audit-suite/CLEAN_MESSY_INTAKE.md) | Choose one of two alternative company histories for each audit test run. |
 
 <a id="read-the-wiki"></a>
 
@@ -55,12 +55,12 @@ The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/A
 | I want to… | Open first | Then inspect |
 |---|---|---|
 | Reconcile an invoice, revenue balance, or cash shortfall | [Accounting exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) | The named workbook sheets and supporting files for the same release, unit, and period. |
-| Work through an audit engagement | [Local audit workspace](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/docs/audit-suite/LOCAL_WORKSPACE.md) | Request and collect company originals, select samples, record findings and prepare reviewed workpapers in CLEAN or MESSY cases. |
+| Work through an audit engagement | [Local audit workspace](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/audit-suite/LOCAL_WORKSPACE.md) | Request and collect company originals, select samples, record findings and prepare reviewed workpapers in CLEAN or MESSY cases. |
 | Test a control and follow an exception | [CCF example procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) | The records tested, original result, waiver, and independent retest. |
 | Prepare a SOC-oriented evidence request or compare frameworks | [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) | Excel/HTML workpapers for local use, a source inventory, and the review tasks needed to complete the assessment. |
 | Review a purchase or an operating investment | [Industrial case guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Acquisition-and-Operating-Case-Guide) | Transaction documents, operating constraints, and financial schedules for the selected scenario. |
 | Understand who decides and who reviews | [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) | Organization charts, authority documents, and dated Board records. |
-| Visit or inspect the campus concept | [Sacramento visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | The [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/3b7e264ccb08e005822600653d793e86d38de533/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview, or the [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for site, building, and floor plans. |
+| Visit or inspect the campus concept | [Sacramento visitor map](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.png) | The [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/facilities/visitor/v08/artifacts/visitor-map-v08.pdf) for a visitor overview, or the [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for site, building, and floor plans. |
 
 The [full exercise guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe) includes more exercises and explains what to produce. Use the [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) to find files by subject or format.
 
@@ -76,7 +76,7 @@ The [full exercise guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Us
 | [American Resource Utility and BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) | Rail, truck, terminal, and warehouse services for industrial customers. |
 | [Sable Harbor Advisory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory) | Investigates business problems, builds client intelligence teams, and improves operations. |
 
-[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/3b7e264ccb08e005822600653d793e86d38de533/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
+[![Business lines and their work](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/business-lines.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Lines)
 
 This chart shows business-line relationships. For legal entities and consolidation, use the [legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership).
 

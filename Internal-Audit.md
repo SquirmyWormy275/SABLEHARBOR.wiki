@@ -1,8 +1,8 @@
 # Internal Audit
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 Internal Audit examines governance, controls and operations independently of the managers responsible for them. It sets its audit scope, methods, findings and communications under its charter and the oversight of the Audit & Compliance Committee.
 
@@ -22,33 +22,33 @@ Internal Audit examines governance, controls and operations independently of the
 
 ## Independent review
 
-An audit starts with a question, a period and a population to test. Workpapers record the procedure, selected evidence, results and review. Management remains responsible for its controls and remediation. The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) brings together the training workspace, accounting cases and assessment tools.
+An audit starts with a question, a period and a population to test. Workpapers record the procedure, selected evidence, results and review. Management remains responsible for its controls and remediation. The [audit practice guide](https://github.com/akaper275/SABLEHARBOR/wiki/Audit) brings together the training workspace, accounting cases and assessment tools.
 
 <a id="read-and-use-the-records"></a>
 
 ## Documents
 
-- [Assessment workpapers and evidence requests](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) — Follow requirement, implementation, period, population, procedure and independent review; generated plans are not performed tests.
-- [Independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Read the protected reporting and communication boundaries.
-- [Audit & Compliance Committee charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit-and-Compliance-Committee-Charter) — Functional accountability and oversight.
-- [Committee reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/publications/SH-GOV-COM-AUDIT-001_v1.0.0.pdf) — Controlled PDF.
-- [Control preparation exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Native-CCF-Preparation) — Public synthetic testing examples and explicit coverage limitations.
-- [Runtime assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Distinguish design evidence from actual operation.
+- [Assessment workpapers and evidence requests](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) — Follow requirement, implementation, period, population, procedure and independent review; generated plans are not performed tests.
+- [Independence doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Read the protected reporting and communication boundaries.
+- [Audit & Compliance Committee charter](https://github.com/akaper275/SABLEHARBOR/wiki/Audit-and-Compliance-Committee-Charter) — Functional accountability and oversight.
+- [Committee reader edition](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/publications/SH-GOV-COM-AUDIT-001_v1.0.0.pdf) — Controlled PDF.
+- [Control preparation exercises](https://github.com/akaper275/SABLEHARBOR/wiki/Native-CCF-Preparation) — Public synthetic testing examples and explicit coverage limitations.
+- [Runtime assurance scope](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Distinguish design evidence from actual operation.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Internal Audit — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.png)
+[![Internal Audit — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.png)
 
 ## Related reading
 
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
-- [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Risk-and-Compliance)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
+- [Board and committees](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Committees)
+- [Risk & Compliance](https://github.com/akaper275/SABLEHARBOR/wiki/Risk-and-Compliance)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Continuity and crisis responsibilities](https://github.com/akaper275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
 
 <details>
 <summary>About this article</summary>
@@ -64,13 +64,13 @@ An audit starts with a question, a period and a population to test. Workpapers r
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: ENTERPRISE SUPPORT SERVICES AND INDEPENDENCE DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md)
 
 **Document ID:** `SH-GOV-ESS-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Enterprise Support Services | **Related:** OGC, Risk & Compliance, Finance, People & Culture, Technology Services, Internal Audit, Board Audit & Compliance Committee, J2

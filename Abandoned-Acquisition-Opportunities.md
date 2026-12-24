@@ -1,18 +1,18 @@
 # Abandoned acquisition opportunities
 
-The [historical-opportunities chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Opportunities) links the recorded candidates and their dispositions. These opportunities were never owned or operated by Sable Harbor.
+The [historical-opportunities chart](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Opportunities) links the recorded candidates and their dispositions. These opportunities were never owned or operated by Sable Harbor.
 
 | Opportunity | Recorded disposition | Source |
 |---|---|---|
-| Cedar Junction Conversion Services, LLC | Idled downstream processing property in Kentucky; acquisition abandoned February 16, 2024. | [Cedar Junction file](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) |
-| Juniper Mesa / Mesa Lantern Minerals, LLC | Western New Mexico uranium-property opportunity; acquisition abandoned June 14, 2024. Mesa Lantern is the external seller, whose own location is not established by the property. | [Juniper Mesa file](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) |
-| Salt Rim Recovery Venture | Proposed western-U.S. uranium-recovery restart; abandoned October 4, 2024. | [Chart and its source list](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Opportunities) |
+| Cedar Junction Conversion Services, LLC | Idled downstream processing property in Kentucky; acquisition abandoned February 16, 2024. | [Cedar Junction file](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) |
+| Juniper Mesa / Mesa Lantern Minerals, LLC | Western New Mexico uranium-property opportunity; acquisition abandoned June 14, 2024. Mesa Lantern is the external seller, whose own location is not established by the property. | [Juniper Mesa file](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) |
+| Salt Rim Recovery Venture | Proposed western-U.S. uranium-recovery restart; abandoned October 4, 2024. | [Chart and its source list](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Opportunities) |
 
-Review what prevented each acquisition before comparing it with the [selected Red Wash transaction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File). The dates above describe decisions, not construction, ownership or production. These rejected opportunities remain in the history rather than the current operating portfolio.
+Review what prevented each acquisition before comparing it with the [selected Red Wash transaction](https://github.com/akaper275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File). The dates above describe decisions, not construction, ownership or production. These rejected opportunities remain in the history rather than the current operating portfolio.
 
-For failed research and recovery projects rather than acquisition opportunities, see [Glasshouse and Wallaby](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments).
+For failed research and recovery projects rather than acquisition opportunities, see [Glasshouse and Wallaby](https://github.com/akaper275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments).
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -20,10 +20,10 @@ For failed research and recovery projects rather than acquisition opportunities,
 
 ## Related reading
 
-- [Pale Sun / Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Glasshouse, Wallaby and failed experiments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
-- [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
+- [Pale Sun / Red Wash](https://github.com/akaper275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Glasshouse, Wallaby and failed experiments](https://github.com/akaper275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
+- [Company history and The Crossing](https://github.com/akaper275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
 
 ## In-depth reading
 
@@ -31,13 +31,13 @@ For failed research and recovery projects rather than acquisition opportunities,
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: False start 1 — Cedar Junction processing asset
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/05_FALSE_START_CEDAR_JUNCTION.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/05_FALSE_START_CEDAR_JUNCTION.md)
 
 **Document ID:** SH-PS-FS-001 | **Version:** 1.0.0
 **Event/effective date:** 2024-02-16 | **Available to case company:** 2024-02-16
@@ -77,11 +77,11 @@ The commercial sponsor's February 12 dissent favored buying an option while pric
 
 Vilander wrote that he had mistaken strategic position for transferable capability. Management remembered the willingness to kill his own proposal. The remaining uncertainty was whether another owner with an existing qualified team could succeed; the evidence did not prove the property worthless to everyone. The consequence for later diligence was concrete: separate asset price, liability exposure, capability, customer qualification and time to cash before declaring a bottleneck investable.
 
-Related records: [original Problem Book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md), [Juniper Mesa](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
+Related records: [original Problem Book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/03_URANIUM_PROBLEM_BOOK.md), [Juniper Mesa](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property), [Red Wash AAR](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
 
 ### Source: False start 2 — Juniper Mesa uranium property
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/06_FALSE_START_JUNIPER_MESA.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-2-Juniper-Mesa-Uranium-Property) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/06_FALSE_START_JUNIPER_MESA.md)
 
 **Document ID:** SH-PS-FS-002 | **Version:** 1.0.0
 **Event/effective date:** 2024-06-14 | **Available to case company:** 2024-06-14
@@ -121,7 +121,7 @@ Kill criteria were: no purchase on a production date dependent on unheld rights;
 
 The positive change was earlier specialist involvement. The remaining weakness was treating entry price as the whole economic exposure. The next case had to show a path through permissions, representative processing evidence, construction/rehabilitation scope and a funded schedule. For Red Wash, existing infrastructure would count only if condition and operating access survived inspection. “Brownfield” became a question about usable capability, not a shortcut to low risk.
 
-Related records: [Cedar Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset), [Salt Rim](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/07_FALSE_START_SALT_RIM.md), [Red Wash AAR](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
+Related records: [Cedar Junction](https://github.com/akaper275/SABLEHARBOR/wiki/False-Start-1-Cedar-Junction-Processing-Asset), [Salt Rim](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/07_FALSE_START_SALT_RIM.md), [Red Wash AAR](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/pale_sun/09_RED_WASH_JUDGMENT_AAR.md).
 
 </details>
 <!-- supporting-records:end -->

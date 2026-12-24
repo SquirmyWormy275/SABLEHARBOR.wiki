@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/WILLOW_KLEIN_CLOSEOUT_2026-09-06.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # Willow / Klein closeout
 
-**Naming revision:** September 7, 2026, under the [Klein decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity). The substantive September 6 closeout remains in force.
+**Naming revision:** September 7, 2026, under the [Klein decision](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity). The substantive September 6 closeout remains in force.
 
 **Document ID:** `SH-CANON-WIL-KLEIN-20260906-001`
 **Version:** 1.1.0
@@ -110,7 +110,7 @@ The Fort's naming follows Willow culture: useful, slightly irreverent labels bec
 
 Klein's historical identity uses the selected petrol-blue and graphite mechanical K mark, the **KLEIN** wordmark, and **COAL & INDUSTRIAL SOLUTIONS** descriptor. The controlling approved PNG is `assets/brand/logos/klein__primary-horizontal.png`, with provenance in `assets/brand/klein_visual_manifest.json`. Willow retains its separate identity.
 
-The [September 7 name and identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) replaces the earlier name and visual selection throughout the story. It creates no in-universe intermediate rename. Earlier artwork and prior design alternatives are superseded editorial history; the old tagline and coal/stone/orange mark do not control Klein.
+The [September 7 name and identity decision](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) replaces the earlier name and visual selection throughout the story. It creates no in-universe intermediate rename. Earlier artwork and prior design alternatives are superseded editorial history; the old tagline and coal/stone/orange mark do not control Klein.
 
 ## Closeout boundary
 
@@ -118,4 +118,4 @@ This closeout resolves the prior OPEN/PROVISIONAL state of Gid's first incident,
 
 ## Quality Forest Communications visual identity — September 7
 
-[QFC-VIS-001](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity) locks the owner-selected tree/yellow-Q logo with its contained AN/PRC-117G, 2055 SATCOM antenna and script company name. It supplies the historical company artwork without changing Hoberg's history or the company relationships in this closeout.
+[QFC-VIS-001](https://github.com/akaper275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity) locks the owner-selected tree/yellow-Q logo with its contained AN/PRC-117G, 2055 SATCOM antenna and script company name. It supplies the historical company artwork without changing Hoberg's history or the company relationships in this closeout.

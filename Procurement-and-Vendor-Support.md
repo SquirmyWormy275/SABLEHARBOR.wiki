@@ -1,8 +1,8 @@
 # Procurement and vendor support
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 Procurement and vendor support helps teams source goods and services, manage suppliers and coordinate technology and supply-chain dependencies. The service register connects a need with the planned delivery arrangement and relevant contract record.
 
@@ -28,25 +28,25 @@ The records distinguish a cost estimate, selected provider, executed agreement a
 
 ## Documents
 
-- [ESS scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Accepted procurement and vendor-support remit.
-- [Service and supplier registers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Find service requirements, counterparties, dependencies and source provenance.
-- [Current sourcing decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Third-Party-Services-and-Internal-Operations-Sourcing-Decisions) — Read approved sourcing direction and its boundaries.
-- [Runtime contract dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules) — Contract baseline, schedules and outstanding execution evidence.
+- [ESS scope](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Accepted procurement and vendor-support remit.
+- [Service and supplier registers](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Find service requirements, counterparties, dependencies and source provenance.
+- [Current sourcing decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Third-Party-Services-and-Internal-Operations-Sourcing-Decisions) — Read approved sourcing direction and its boundaries.
+- [Runtime contract dossier](https://github.com/akaper275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules) — Contract baseline, schedules and outstanding execution evidence.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Procurement and vendor support — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Procurement and vendor support — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Office of the General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-- [American Resource Utility / BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Office of the General Counsel](https://github.com/akaper275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)
+- [Enterprise Technology Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [American Resource Utility / BS&T](https://github.com/akaper275/SABLEHARBOR/wiki/American-Resource-Utility)
 
 <details>
 <summary>About this article</summary>
@@ -62,13 +62,13 @@ The records distinguish a cost estimate, selected provider, executed agreement a
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 2. Enterprise Support Services
 

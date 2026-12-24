@@ -1,8 +1,8 @@
 # Project Cradle
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/project-cradle__reverse-horizontal.png" alt="Project Cradle logo" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/project-cradle__reverse-horizontal.png" alt="Project Cradle logo" width="360">
 
 Cradle recovers rare-earth materials from designated industrial side streams and mine water for specialist downstream sale. Its work connects external host deployments with the separate Bedford development, refurbishment, analytical and upgrading facility.
 
@@ -23,35 +23,35 @@ Cradle recovers rare-earth materials from designated industrial side streams and
 
 ## Start here
 
-[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/publications/SH-BIZ-PROJECT-CRADLE-001_v1.1.0.pdf)
+[Business dossier](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Dossier PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/publications/SH-BIZ-PROJECT-CRADLE-001_v1.1.0.pdf)
 
 Cradle is an early commercial parent-book business. Kelly Gang Mining and Demotte Reclamation Services are external hosts, not subsidiaries. Bedford is a fictional Fairmont-area facility concept; it is not the Demotte treatment plant.
 
 ## Organization and people
 
-[![Project Cradle organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/project-cradle.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record)
+[![Project Cradle organization chart](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/project-cradle.png)](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Record)
 
-[Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Record).
+[Chart and text roster](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Record).
 
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Team).
+[Named people and recorded roles](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Team).
 
 ## Operating, legal and control records
 
 | Open | What you will find |
 |---|---|
-| [Accepted recovery architecture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) | Read Stream 17, the Demotte slipstream, equipment ownership, host boundaries and Bedford’s purpose. |
-| [Product and deployment record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Organization-Map) | Follow the product history and deployment distinctions. |
-| [Recovery controls](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) | Find title, custody, assay, acceptance and host-settlement evidence requirements. |
+| [Accepted recovery architecture](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout) | Read Stream 17, the Demotte slipstream, equipment ownership, host boundaries and Bedford’s purpose. |
+| [Product and deployment record](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Organization-Map) | Follow the product history and deployment distinctions. |
+| [Recovery controls](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) | Find title, custody, assay, acceptance and host-settlement evidence requirements. |
 
 ## Finance and accounting practice
 
 Compare feed measurements with recovered lots, assay and downstream acceptance, then follow inventory, invoices and host obligations. Keep mineral tonnes separate from water volume and dissolved concentration. Unsold recovered material is not cash.
 
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
+1. Read the [business-finance release index](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
 2. Open `units/project-cradle/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts contain the same records; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+3. Read the [unit evidence guide](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
 
-The [finance model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
+The [finance model guide](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
 
 ## Places and plans
 
@@ -61,21 +61,21 @@ The host owns and operates its site. Cradle’s footprint and access follow the 
 
 | Open | What you will find |
 |---|---|
-| [Bedford program](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the four modelled building functions and host/site separation. |
-| [Facility maps](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) | Find the SH-MAP-CRD Bedford and host context assets, each with its own status. |
+| [Bedford program](https://github.com/akaper275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the four modelled building functions and host/site separation. |
+| [Facility maps](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) | Find the SH-MAP-CRD Bedford and host context assets, each with its own status. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
-[Kelly Gang Mining and Demotte host interfaces](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) · [Wallaby history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
+[Kelly Gang Mining and Demotte host interfaces](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) · [Wallaby history](https://github.com/akaper275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
 
 ## Related reading
 
-- [Cradle's external hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts)
-- [Safety and environmental governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
-- [Quality and technical standards](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards)
-- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow)
+- [Cradle's external hosts](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-S-External-Hosts)
+- [Safety and environmental governance](https://github.com/akaper275/SABLEHARBOR/wiki/Safety-and-Environmental-Governance)
+- [Quality and technical standards](https://github.com/akaper275/SABLEHARBOR/wiki/Quality-and-Technical-Standards)
+- [Willow](https://github.com/akaper275/SABLEHARBOR/wiki/Willow)
 
-[Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
+[Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
 ## In-depth reading
 
@@ -83,13 +83,13 @@ Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SA
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Cradle — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/PROJECT_CRADLE.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-Current-Business-Dossier) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/PROJECT_CRADLE.md)
 
 **Document ID:** `SH-BIZ-PROJECT-CRADLE-001`
 **Version:** 1.1.0
@@ -123,11 +123,11 @@ Stream-rights scope; bypass/stop log; feed and assay; module run and maintenance
 
 Priority failure modes: Conflating water with mineral feed, treating all contained material as payable sale, unsupported product title, selling before assay/acceptance, missing host-share liabilities, and counting unsold intermediate as cash.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -137,8 +137,8 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [CRADLE_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout)
-- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
+- [CRADLE_CLOSEOUT_2026-09-06.md](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout)
+- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
 
 </details>
 <!-- supporting-records:end -->

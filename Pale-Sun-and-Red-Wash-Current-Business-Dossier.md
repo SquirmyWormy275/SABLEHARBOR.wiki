@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/PALE_SUN.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/PALE_SUN.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -50,11 +50,11 @@ Mine plan and production reconciliation; maintenance and qualified labor; sales 
 
 Priority failure modes: Unqualified logistics assumed available; treating conditional funding as cash committed; double counting common mine capital; omitting closure support; swapping a planning scenario for historical financial evidence.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ## Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ## Remaining boundaries
 
@@ -64,7 +64,7 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ## Controlling sources
 
-- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/source/entities.json)
-- [FIVE_YEAR_FINANCIAL_PLAN.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md)
-- [PROGRAM_CLOSEOUT_MATRIX.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md)
+- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [entities.json](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/source/entities.json)
+- [FIVE_YEAR_FINANCIAL_PLAN.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/planning/docs/FIVE_YEAR_FINANCIAL_PLAN.md)
+- [PROGRAM_CLOSEOUT_MATRIX.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/docs/PROGRAM_CLOSEOUT_MATRIX.md)

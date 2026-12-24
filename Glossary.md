@@ -1,8 +1,8 @@
 # Reading glossary
 
-[Start here](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Start-Here) · [Open questions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Open-Questions) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Start here](https://github.com/akaper275/SABLEHARBOR/wiki/Start-Here) · [Open questions](https://github.com/akaper275/SABLEHARBOR/wiki/Open-Questions) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home)
 
-These short definitions explain how to read the archive. The [source and status guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) and [maintainer authority rules](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/MAINTAINERS.md) provide the controlling detail.
+These short definitions explain how to read the archive. The [source and status guide](https://github.com/akaper275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) and [maintainer authority rules](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/MAINTAINERS.md) provide the controlling detail.
 
 | Term | Meaning in this archive |
 |---|---|
@@ -26,13 +26,13 @@ These short definitions explain how to read the archive. The [source and status 
 
 | Abbreviation | Name and reading route |
 |---|---|
-| ARU | [American Resource Utility](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) |
-| BS&T | Blood, Sweat & Tears Railway Company, within the [ARU ownership chain](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) |
-| CCF | Common Controls Framework; start with [Risk & Compliance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Risk-and-Compliance) |
-| ESS | [Enterprise Support Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services) |
-| J2 | [Judgment and Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2) |
-| JAG | [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group) |
-| OGC | Office of the General Counsel; start with [Legal](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel) |
-| P&C | [People & Culture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture) |
+| ARU | [American Resource Utility](https://github.com/akaper275/SABLEHARBOR/wiki/American-Resource-Utility) |
+| BS&T | Blood, Sweat & Tears Railway Company, within the [ARU ownership chain](https://github.com/akaper275/SABLEHARBOR/wiki/American-Resource-Utility) |
+| CCF | Common Controls Framework; start with [Risk & Compliance](https://github.com/akaper275/SABLEHARBOR/wiki/Risk-and-Compliance) |
+| ESS | [Enterprise Support Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services) |
+| J2 | [Judgment and Junction](https://github.com/akaper275/SABLEHARBOR/wiki/J2) |
+| JAG | [Junction Advisory Group](https://github.com/akaper275/SABLEHARBOR/wiki/Junction-Advisory-Group) |
+| OGC | Office of the General Counsel; start with [Legal](https://github.com/akaper275/SABLEHARBOR/wiki/Office-of-the-General-Counsel) |
+| P&C | [People & Culture](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-Culture) |
 
-A business line, legal entity, department, capability and external counterparty are different kinds of subject. Use the [organization records](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) for their actual relationships.
+A business line, legal entity, department, capability and external counterparty are different kinds of subject. Use the [organization records](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) for their actual relationships.

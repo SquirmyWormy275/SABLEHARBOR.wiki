@@ -1,19 +1,19 @@
 # All files
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) · [Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Document library](https://github.com/akaper275/SABLEHARBOR/wiki/Document-Library) · [Audit practice](https://github.com/akaper275/SABLEHARBOR/wiki/Audit)
 
 Find any document, dataset, map, image, program or other repository file here. From the company home page or README, open **All files**, choose a collection, then open the file. That is three clicks to the original.
 
-For a guided introduction, use the [document library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) or the [full-text reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading). For downloadable exercise packages, open [release downloads](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Downloads). Each package includes a manifest of its contents. The [release guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools) explains how to use them.
+For a guided introduction, use the [document library](https://github.com/akaper275/SABLEHARBOR/wiki/Document-Library) or the [full-text reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading). For downloadable exercise packages, open [release downloads](https://github.com/akaper275/SABLEHARBOR/wiki/Downloads). Each package includes a manifest of its contents. The [release guide](https://github.com/akaper275/SABLEHARBOR/wiki/Using-the-Sable-Harbor-Universe#downloads-and-tools) explains how to use them.
 
 ## Browse all files
 
-This directory lists all 23,582 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
+This directory lists all 23,846 files in the published repository snapshot. Each link opens the original file. Use your browser’s Find command to locate a filename in a collection.
 
 | Collection | Files |
 |---|---:|
 | [Repository guides and configuration](Files--repository) | 15 |
-| [GitHub workflows and templates](Files--github) | 32 |
+| [GitHub workflows and templates](Files--github) | 33 |
 | [Artwork and identity](Files--assets) | 187 |
 | [Audit workspace browser](Files--audit-suite-web) | 232 |
 | [Blackridge case](Files--blackridge) | 71 |
@@ -88,7 +88,8 @@ This directory lists all 23,582 files in the published repository snapshot. Each
 | [Audit workspace guides — part 64](Files--docs-audit-suite-64) | 250 |
 | [Audit workspace guides — part 65](Files--docs-audit-suite-65) | 250 |
 | [Audit workspace guides — part 66](Files--docs-audit-suite-66) | 250 |
-| [Audit workspace guides — part 67](Files--docs-audit-suite-67) | 48 |
+| [Audit workspace guides — part 67](Files--docs-audit-suite-67) | 250 |
+| [Audit workspace guides — part 68](Files--docs-audit-suite-68) | 32 |
 | [Business dossiers](Files--docs-business-lines) | 25 |
 | [Company decisions and history](Files--docs-canon) | 56 |
 | [Commercial planning](Files--docs-commercialization) | 4 |
@@ -106,7 +107,7 @@ This directory lists all 23,582 files in the published repository snapshot. Each
 | [Legal and transaction records — part 3](Files--docs-legal-3) | 250 |
 | [Legal and transaction records — part 4](Files--docs-legal-4) | 250 |
 | [Legal and transaction records — part 5](Files--docs-legal-5) | 250 |
-| [Legal and transaction records — part 6](Files--docs-legal-6) | 148 |
+| [Legal and transaction records — part 6](Files--docs-legal-6) | 150 |
 | [Organization charts and rosters — part 1](Files--docs-organization-1) · [All parts](Files--docs-organization) | 250 |
 | [Organization charts and rosters — part 2](Files--docs-organization-2) | 12 |
 | [Procurement records](Files--docs-procurement) | 1 |
@@ -125,7 +126,7 @@ This directory lists all 23,582 files in the published repository snapshot. Each
 | [Operating models and records](Files--enterprise-operations) | 103 |
 | [Runtime design and recovery](Files--enterprise-runtime) | 87 |
 | [Shared service records](Files--enterprise-services) | 45 |
-| [Environments](Files--environments) | 86 |
+| [Environments](Files--environments) | 113 |
 | [Evidence](Files--evidence) | 1 |
 | [Geospatial](Files--geospatial) | 7 |
 | [Adjudication](Files--geospatial-adjudication) | 13 |

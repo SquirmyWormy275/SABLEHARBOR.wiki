@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/AMERICAN_RESOURCE_UTILITY.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -50,11 +50,11 @@ Customer rate and service agreement; dispatch/service event; interchange/waybill
 
 Priority failure modes: Rail and nonrail double counts, route/track mileage confusion, allocation presented as a sampled historical invoice, unsupported demand, scarce capacity sold twice, and acquisition price/financing conflation.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ## Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ## Remaining boundaries
 
@@ -64,7 +64,7 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ## Controlling sources
 
-- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
-- [entities.json](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/source/entities.json)
-- [OPERATING_SCENARIOS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/planning/docs/OPERATING_SCENARIOS.md)
-- [CAPITAL_INVESTMENT_REVIEW.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review)
+- [INDUSTRIAL_CLOSEOUT_2026-09-05.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/INDUSTRIAL_CLOSEOUT_2026-09-05.md)
+- [entities.json](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/source/entities.json)
+- [OPERATING_SCENARIOS.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/planning/docs/OPERATING_SCENARIOS.md)
+- [CAPITAL_INVESTMENT_REVIEW.md](https://github.com/akaper275/SABLEHARBOR/wiki/Prospective-Logistics-Investment-Review)

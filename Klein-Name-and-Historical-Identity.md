@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/KLEIN_NAME_AND_IDENTITY_2026-09-07.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/KLEIN_NAME_AND_IDENTITY_2026-09-07.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -35,7 +35,7 @@ All established events, people, dates, the Sar-e-Sang incident, the Fort, the Mu
 
 ## Approved artwork
 
-The selected source is [klein__primary-horizontal.png](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/klein__primary-horizontal.png): a petrol-blue and graphite mechanical K, **KLEIN** wordmark and **COAL & INDUSTRIAL SOLUTIONS** descriptor. The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/klein_visual_manifest.json) records its exact bytes and provenance; the [identity record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/KLEIN_IDENTITY.md) records the generation prompt.
+The selected source is [klein__primary-horizontal.png](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/klein__primary-horizontal.png): a petrol-blue and graphite mechanical K, **KLEIN** wordmark and **COAL & INDUSTRIAL SOLUTIONS** descriptor. The [visual manifest](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/klein_visual_manifest.json) records its exact bytes and provenance; the [identity record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/KLEIN_IDENTITY.md) records the generation prompt.
 
 This supersedes the previous coal/stone/orange Evalon design and its `PEOPLE | GROUND | PROGRESS` line. It does not replace Willow or Emberline artwork. Do not synthesize additional approved variants or claim a vector master exists. The PNG is controlling source artwork.
 
@@ -45,12 +45,12 @@ The former `assets/brand/logos/evalon/evalon-logo-canonical.png` was a truncated
 
 | Prior record | Current naming successor |
 |---|---|
-| Finance-pinned corporate lore v0.3 | [Corporate lore v0.3.1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
-| Finance-pinned base decision register | [Decision register v0.3.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/DECISION_REGISTER_v0.3.1.md) |
-| Finance-pinned organizational lineage | [Current lineage v0.3.1](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Organizational-Lineage-20152026) |
-| Willow/Evalon closeout | [Willow/Klein closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) |
-| Willow/Evalon corporate record | [Willow/Klein corporate record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) |
-| Willow/Evalon finance model | [Willow/Klein finance model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) |
+| Finance-pinned corporate lore v0.3 | [Corporate lore v0.3.1](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
+| Finance-pinned base decision register | [Decision register v0.3.1](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/DECISION_REGISTER_v0.3.1.md) |
+| Finance-pinned organizational lineage | [Current lineage v0.3.1](https://github.com/akaper275/SABLEHARBOR/wiki/Organizational-Lineage-20152026) |
+| Willow/Evalon closeout | [Willow/Klein closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) |
+| Willow/Evalon corporate record | [Willow/Klein corporate record](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) |
+| Willow/Evalon finance model | [Willow/Klein finance model](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) |
 
 This decision supersedes the former name wherever an older repository source uses it for the Pittsburgh outpost, including WIL-003 through WIL-005, WIL-011, lore sections 7.2–7.7, the old legal/status map and CHG-006. It also supersedes the prior visual-selection language. The dated successors make the current reading explicit without rewriting immutable releases.
 
@@ -60,4 +60,4 @@ The v0.3.1 naming successors do not purport to consolidate all later canon. Acce
 
 ## Delivery evidence
 
-The [validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/internal/validation/KLEIN_RENAME_2026-09-07.md) records the checks, preservation boundary and remaining limits. The current indexes and brand inventory link the accepted records and approved source image. No historical distribution ZIP is silently rebuilt or relabeled.
+The [validation record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/internal/validation/KLEIN_RENAME_2026-09-07.md) records the checks, preservation boundary and remaining limits. The current indexes and brand inventory link the accepted records and approved source image. No historical distribution ZIP is silently rebuilt or relabeled.

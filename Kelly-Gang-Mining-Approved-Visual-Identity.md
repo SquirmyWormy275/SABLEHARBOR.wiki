@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/KELLY_GANG_MINING_VISUAL_IDENTITY_2026-09-07.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/KELLY_GANG_MINING_VISUAL_IDENTITY_2026-09-07.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -22,13 +22,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 The owner requested **Kelly Gang Mining with Ned Kelly wielding pickaxes**, viewed the generated design, then explicitly instructed that it be locked. The exact selected image is the controlling logo.
 
-The emblem shows Ned Kelly in his iron helmet and armour, gripping one pickaxe in each hand, above the **KELLY GANG / MINING** lettering. Bottle green, iron black, brass/ochre and cream define the selected artwork. The [approved stacked PNG](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/kelly-gang-mining__stacked.png) is **1254 × 1254 pixels**, RGBA, **1,509,892 bytes**; SHA-256 is `2b6958413abe5989120a5ed9b85480750cb385a397cb8228fa871f1a392f22e6`.
+The emblem shows Ned Kelly in his iron helmet and armour, gripping one pickaxe in each hand, above the **KELLY GANG / MINING** lettering. Bottle green, iron black, brass/ochre and cream define the selected artwork. The [approved stacked PNG](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/kelly-gang-mining__stacked.png) is **1254 × 1254 pixels**, RGBA, **1,509,892 bytes**; SHA-256 is `2b6958413abe5989120a5ed9b85480750cb385a397cb8228fa871f1a392f22e6`.
 
-The [visual manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/kelly_gang_mining_visual_manifest.json) binds the approval to the exact source bytes. The source is copied without redraw, recompression, recoloring, cropping or alteration of its alpha channel. This approves the complete stacked emblem only; no separate character, pickaxe mark, wordmark, vector master or alternate-color version is implied.
+The [visual manifest](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/kelly_gang_mining_visual_manifest.json) binds the approval to the exact source bytes. The source is copied without redraw, recompression, recoloring, cropping or alteration of its alpha channel. This approves the complete stacked emblem only; no separate character, pickaxe mark, wordmark, vector master or alternate-color version is implied.
 
 ## Existing company and relationship
 
-The [Cradle closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) continues to control Kelly Gang Mining's identity and operating role. It is a fictional Tasmanian industrial-minerals / heavy-mineral operator whose separation circuit creates Stream 17. Kelly Gang Mining retains authority over its host plant. Cradle owns and operates its bounded recovery intervention under the established arrangement.
+The [Cradle closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout) continues to control Kelly Gang Mining's identity and operating role. It is a fictional Tasmanian industrial-minerals / heavy-mineral operator whose separation circuit creates Stream 17. Kelly Gang Mining retains authority over its host plant. Cradle owns and operates its bounded recovery intervention under the established arrangement.
 
 The logo creates no Sable Harbor ownership of Kelly Gang Mining, no new business line, no new legal entity or founding date, and no change to the Stream 17 economics or operating boundaries. Ned Kelly is the selected emblem subject, not an added company officer or a new historical event in the enterprise narrative.
 
@@ -36,4 +36,4 @@ This exact approved artwork controls over generic motif rules that would otherwi
 
 ## Validation and delivery
 
-The [brand validation record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/VALIDATION.md) records source-image integrity. The acceptance PR and merge record carry the required repository checks and full CI results. An unmerged branch alone is not canonical promotion.
+The [brand validation record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/VALIDATION.md) records source-image integrity. The acceptance PR and merge record carry the required repository checks and full CI results. An unmerged branch alone is not canonical promotion.

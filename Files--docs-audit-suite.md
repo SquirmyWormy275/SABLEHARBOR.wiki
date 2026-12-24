@@ -72,4 +72,5 @@ This collection spans several pages. Choose a part to open or download its files
 | [Part 64](Files--docs-audit-suite-64) | 250 |
 | [Part 65](Files--docs-audit-suite-65) | 250 |
 | [Part 66](Files--docs-audit-suite-66) | 250 |
-| [Part 67](Files--docs-audit-suite-67) | 48 |
+| [Part 67](Files--docs-audit-suite-67) | 250 |
+| [Part 68](Files--docs-audit-suite-68) | 32 |

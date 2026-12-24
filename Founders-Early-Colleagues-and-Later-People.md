@@ -1,25 +1,25 @@
 # Founders, early colleagues and later people
 
-The [Original Eight chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) introduces the early colleagues and their recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023 and is represented in his non-management role.
+The [Original Eight chart](https://github.com/akaper275/SABLEHARBOR/wiki/The-Original-Eight) introduces the early colleagues and their recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023 and is represented in his non-management role.
 
 | Question | Open |
 |---|---|
-| Who belonged to the original cohort, and what is actually known about joining years? | [Original Eight chart and biographies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) |
-| Who governs now? | [Board chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Chief-Executive), [Board/capital source](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
-| Who leads the enterprise functions? | [Enterprise leadership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Leadership), [departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) |
-| Who are the ten people in the current J2 leadership record? | [Current leadership and profiles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Record#current-leadership). The [people chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership) and [September 10 record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) preserve the earlier six-person edition. |
-| Where are business teams documented? | [Business pages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses), [complete chart index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) |
-| How does this relate to seats and billets? | [Population bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Headcount-Occupancy-and-Space-Bridge) |
+| Who belonged to the original cohort, and what is actually known about joining years? | [Original Eight chart and biographies](https://github.com/akaper275/SABLEHARBOR/wiki/The-Original-Eight) |
+| Who governs now? | [Board chart](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Chief-Executive), [Board/capital source](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
+| Who leads the enterprise functions? | [Enterprise leadership chart](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Leadership), [departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) |
+| Who are the ten people in the current J2 leadership record? | [Current leadership and profiles](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Record#current-leadership). The [people chart](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Leadership) and [September 10 record](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) preserve the earlier six-person edition. |
+| Where are business teams documented? | [Business pages](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses), [complete chart index](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts) |
+| How does this relate to seats and billets? | [Population bridge](https://github.com/akaper275/SABLEHARBOR/wiki/Headcount-Occupancy-and-Space-Bridge) |
 
-Open the [original full-size cohort artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+Open the [original full-size cohort artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/people-original-eight.png) or [complete PDF chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
 The charts record names, roles and joining years where supported. Appointment records describe later changes in responsibility. Staffing plans show authorized positions, so use personnel records when counting employees at a particular date.
 
-The [September 9 chart mockups and wording review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/history/2026-09-09-draft/README.md)
+The [September 9 chart mockups and wording review](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/history/2026-09-09-draft/README.md)
 are preserved as a draft for approval. They do not override the later chart
 editions or supply the missing personnel facts.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -27,10 +27,10 @@ editions or supply the missing personnel facts.
 
 ## Related reading
 
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
-- [J2 — Judgment & Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2)
-- [People & Culture](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-Culture)
-- [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
+- [Board and committees](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Committees)
+- [J2 — Judgment & Junction](https://github.com/akaper275/SABLEHARBOR/wiki/J2)
+- [People & Culture](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-Culture)
+- [Company history and The Crossing](https://github.com/akaper275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
 
 ## In-depth reading
 
@@ -38,13 +38,13 @@ editions or supply the missing personnel facts.
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: The Original Eight
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/people-original-eight.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/The-Original-Eight) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/charts/people-original-eight.md)
 
 **SH-ORG-PEOPLE-ORIGINAL-EIGHT · 2026-09-13 · v1.2.0**
 
@@ -52,9 +52,9 @@ Historical founding-cohort membership, not current employee headcount or reporti
 
 Historical/reference view. Inclusion does not establish a current subsidiary or employee.
 
-![The Original Eight](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-original-eight.png)
+![The Original Eight](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/people-original-eight.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/people-original-eight.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Titles show latest recorded roles. Rachel Kim left in 2024; Jon Bell left management in 2023.
 
@@ -84,8 +84,8 @@ Titles show latest recorded roles. Rachel Kim left in 2024; Jon Bell left manage
 
 ### Sources
 
-- [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance)
-- [docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
+- [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance)
+- [docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
 
 </details>
 <!-- supporting-records:end -->

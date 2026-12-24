@@ -1,8 +1,8 @@
 # Safety and environmental governance
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 Safety and environmental governance sets shared requirements where enterprise oversight is needed. Mine, railway, laboratory and recovery teams apply them in their own technical setting and remain responsible for the work at their sites.
 
@@ -28,26 +28,26 @@ The business records describe operating permissions, qualifications and engineer
 
 ## Documents
 
-- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Accepted enterprise safety/environmental scope.
-- [ESS doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Administrative and professional authority boundaries.
-- [Industrial operating sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Operating-Evidence) — Read business-specific operating constraints.
-- [Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Evidence) — Mine setting, engineering and operating records.
-- [Control domains](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Domain-Taxonomy) — Find the framework’s safety and environmental coverage.
+- [Headquarters closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Accepted enterprise safety/environmental scope.
+- [ESS doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Administrative and professional authority boundaries.
+- [Industrial operating sources](https://github.com/akaper275/SABLEHARBOR/wiki/ARU-and-Bs-and-T-Operating-Evidence) — Read business-specific operating constraints.
+- [Red Wash](https://github.com/akaper275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Evidence) — Mine setting, engineering and operating records.
+- [Control domains](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Domain-Taxonomy) — Find the framework’s safety and environmental coverage.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Safety and environmental governance — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Safety and environmental governance — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
-- [Pale Sun / Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
-- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle)
-- [American Resource Utility / BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility)
-- [Quality and technical standards](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-and-Technical-Standards)
+- [Pale Sun / Red Wash](https://github.com/akaper275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash)
+- [Project Cradle](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle)
+- [American Resource Utility / BS&T](https://github.com/akaper275/SABLEHARBOR/wiki/American-Resource-Utility)
+- [Quality and technical standards](https://github.com/akaper275/SABLEHARBOR/wiki/Quality-and-Technical-Standards)
 
 <details>
 <summary>About this article</summary>
@@ -63,13 +63,13 @@ The business records describe operating permissions, qualifications and engineer
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 2. Enterprise Support Services
 

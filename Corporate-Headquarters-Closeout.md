@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -396,7 +396,7 @@ Corporate leaders are expected to spend meaningful time in the businesses. Headq
 
 The following are intentionally not resolved by this closeout:
 
-- Sable Harbor Management System (SHMS) full doctrine — subsequently **LOCKED** in [the SHMS doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms); #87 closed;
+- Sable Harbor Management System (SHMS) full doctrine — subsequently **LOCKED** in [the SHMS doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms); #87 closed;
 - detailed failing-business intervention doctrine;
 - detailed organic business formation/incubation doctrine;
 - detailed Alexandria runtime stack, raw-source entitlements, retention/deletion, Semaphore precedence, Daedalus runtime/leakage controls, spatial/AR, business/finance portal boundaries — defer until the CCF and technology-control architecture provide the underlying environment;

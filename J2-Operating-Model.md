@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/J2_OPERATING_MODEL.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/J2_OPERATING_MODEL.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -9,7 +9,7 @@ Full text from the published repository snapshot. The document retains its origi
 
 ## High-level organization
 
-See the [current J2 organization chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization). The chart distinguishes institutional membership from the CEO reporting direction whose details remain open.
+See the [current J2 organization chart](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Organization). The chart distinguishes institutional membership from the CEO reporting direction whose details remain open.
 
 ## Functional loop
 

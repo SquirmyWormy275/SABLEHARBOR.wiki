@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/ADVISORY.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Business-dossiers-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/ADVISORY.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -50,11 +50,11 @@ Conflict and rights review; engagement letter and outcome schedule; staffing ass
 
 Priority failure modes: Hours silently becoming revenue, pressure to sell a favorable judgment, unapproved J2 methods disclosed, a client receiving another client’s working files, unclear acceptance and uncompensated rework.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ## Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ## Remaining boundaries
 
@@ -64,7 +64,7 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ## Controlling sources
 
-- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
-- [ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
-- [MATTER_GOVERNANCE_AND_ECONOMICS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Governance-and-Economics)
-- [TALENT_MOBILITY_AND_CARRY.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/advisory/TALENT_MOBILITY_AND_CARRY.md)
+- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
+- [ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/ADVISORY_ATLAS_MERIDIAN_CLOSEOUT_2026-09-08.md)
+- [MATTER_GOVERNANCE_AND_ECONOMICS.md](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Advisory-Matter-Governance-and-Economics)
+- [TALENT_MOBILITY_AND_CARRY.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/advisory/TALENT_MOBILITY_AND_CARRY.md)

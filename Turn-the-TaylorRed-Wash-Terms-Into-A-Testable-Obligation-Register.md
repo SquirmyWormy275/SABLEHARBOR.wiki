@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/reader/exercises/CONTRACTS.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/reader/exercises/CONTRACTS.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -19,7 +19,7 @@ Use `SH-IND-IC-001` version `1.0.0`, the reconstructed Taylor–Red Wash logisti
 
 ## Open the complete existing source
 
-Read the [full agreement summary](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/transaction/08_INTERCOMPANY_LOGISTICS_AGREEMENT.md) or its [existing complete PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/publications/SH-IND-IC-001_v1.0.0.pdf). Read “Parties, authority and term” and **all four schedules A–D**. The short [reader record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) helps navigation but is not a replacement for the complete source. Its [source/section database](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/reader/transactions/legal-records.sqlite3) is optional.
+Read the [full agreement summary](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/transaction/08_INTERCOMPANY_LOGISTICS_AGREEMENT.md) or its [existing complete PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/publications/SH-IND-IC-001_v1.0.0.pdf). Read “Parties, authority and term” and **all four schedules A–D**. The short [reader record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/legal/evidence/commercial/SH-LEGAL-READ-IC-001.md) helps navigation but is not a replacement for the complete source. Its [source/section database](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/reader/transactions/legal-records.sqlite3) is optional.
 
 This existing source is explicitly a synthetic reconstructed agreement summary, not an authentic executed agreement. Reproducing its full text does not supply signatures, insurer certificates or an external carrier tariff.
 
@@ -39,4 +39,4 @@ Deliver a clause-based obligation register and a prioritized evidence-request li
 
 No new contract terms, execution status or service-performance findings are created. Third-party linehaul and carrier charges require their own governing terms and supporting invoices. The source excludes a Red Wash mine spur and direct uranium custody; the exercise must preserve both boundaries. The result is a reading and evidence-design exercise, not an assertion of legal compliance or an executed amendment.
 
-[Return to the three exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records)
+[Return to the three exercises](https://github.com/akaper275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records)

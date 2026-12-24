@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/J2-and-institutional-memory-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/alexandria/ALEXANDRIA_CHARTER.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -7,7 +7,7 @@ Full text from the published repository snapshot. The document retains its origi
 **Document ID:** `SH-J2-ALX-001` | **Version:** 1.0.1 | **Revised:** September 6, 2026 | **State:** LOCKED DIRECTION
 **Owner:** Orientation | **Related:** temporal integrity, provenance, connection, search | **Cross-reference:** `TEMPORAL_INTEGRITY.md`; `PROVENANCE_AND_LINEAGE.md`; `INSTITUTIONAL_MEMORY_AND_CONNECTION.md`
 
-**Revision authority:** The [September 6 canon closeout addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
+**Revision authority:** The [September 6 canon closeout addendum](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md) locks desktop usability with planned future AR and VR integration. It supersedes uncertainty about whether those future interfaces are intended, not the open details of their implementation or the historical scope of earlier approvals.
 
 Alexandria **preserves** what Sable Harbor believed, when, why, and what changed; **connects** questions, evidence, judgments, decisions, outcomes, finance, business lines, JAG, and learning; and **orients** users to what is current, disputed, unresolved, historical, or superseded. Machine suggestions never silently become facts.
 
@@ -39,4 +39,4 @@ Alexandria must remain fully usable through an ordinary desktop interface. Futur
 
 These are interfaces to the same institutional environment, not new institutions or sources of authority. They must preserve the same access, disclosure, provenance, temporal-integrity, and human-authorship boundaries as the desktop experience. Visual prominence cannot create truth, consensus, or authority, and spatial presentation cannot expose restricted relationships.
 
-Specific devices, vendors, interface implementations, and delivery dates remain OPEN. This planned direction makes no claim that AR or VR capability already exists. See [visualization and branching history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Visualization-and-Branching-History).
+Specific devices, vendors, interface implementations, and delivery dates remain OPEN. This planned direction makes no claim that AR or VR capability already exists. See [visualization and branching history](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria-Visualization-and-Branching-History).

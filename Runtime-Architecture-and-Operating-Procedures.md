@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/runtime/docs/ARCHITECTURE_AND_RUNBOOKS.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/runtime/docs/ARCHITECTURE_AND_RUNBOOKS.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -236,7 +236,7 @@ owns execution and remediation; Internal Audit does not operate these controls.
 
 ## Engineering, workload and personnel companions
 
-[Calculated design register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/runtime/docs/MODEL_RESULTS.md) is regenerated from the controlling
+[Calculated design register](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/runtime/docs/MODEL_RESULTS.md) is regenerated from the controlling
 source. It includes storage ingest/IOPS constraints, interactive/agent/embedding
 workloads, recovery order for native services, hardware power uncertainty and
 component-rated utility/UPS/generation/cooling arithmetic. Drawings remain concepts;
@@ -260,7 +260,7 @@ Land never depreciates; no forecast date commissions plant.
 
 ## Accepted enterprise vendor direction
 
-The September 11 [security and identity vendor decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Security-and-Identity-Vendor-Decisions)
+The September 11 [security and identity vendor decision](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Security-and-Identity-Vendor-Decisions)
 controls enterprise vendor selection. `technical_design.enterprise_vendor_direction`
 records the native service bindings: Okta IAM; IBM Security Verify IGA; SAP
 SuccessFactors HR authority; IBM MaaS360 UEM; Cortex XDR endpoint protection;

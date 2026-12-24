@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/ORGANIZATIONAL_LINEAGE_2015_2026_v0.3.1.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/ORGANIZATIONAL_LINEAGE_2015_2026_v0.3.1.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # SABLE HARBOR — ORGANIZATIONAL LINEAGE, 2015–2026
 
-**Editorial revision:** September 7, 2026. The [Klein name and identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) controls this naming successor. This applies the Klein replacement to the preserved source; all accepted dated addenda still control their respective scopes, including September 6 Willow details and Daniel Mercer. It is not a full consolidation of later canon. The predecessor remains byte-preserved for historical finance reproducibility.
+**Editorial revision:** September 7, 2026. The [Klein name and identity decision](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) controls this naming successor. This applies the Klein replacement to the preserved source; all accepted dated addenda still control their respective scopes, including September 6 Willow details and Daniel Mercer. It is not a full consolidation of later canon. The predecessor remains byte-preserved for historical finance reproducibility.
 
 **Map ID:** `SH-ORG-004`
 **Version:** 0.3.1

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/tools/ci/README.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Publication-tools-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/tools/ci/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -88,4 +88,4 @@ main reference, refuses dirty or unaccepted source, exports into temporary direc
 preserves unmanaged Wiki pages/history, pushes without force and verifies a fresh remote
 clone against every exported page hash. `var/wiki-publication.json` records the result.
 You can also run **Wiki publication** manually on `main`. The publishing job uses
-GitHub’s temporary repository token. See [publication status](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/About-the-Wiki).
+GitHub’s temporary repository token. See [publication status](https://github.com/akaper275/SABLEHARBOR/wiki/About-the-Wiki).

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/people-j2.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/charts/people-j2.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,9 +8,9 @@ Full text from the published repository snapshot. The document retains its origi
 
 Named role membership only; no person-to-person reporting relationship is inferred.
 
-![J2 Leadership](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-j2.png)
+![J2 Leadership](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/people-j2.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/people-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/people-j2.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 Joining years refer to Sable Harbor employment, not appointment or commission dates.
 
@@ -36,6 +36,6 @@ The Chief of Staff and remaining unnamed deputies are outside this six-person de
 
 ## Sources
 
-- [docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026)
-- [docs/j2/J2_HEADQUARTERS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine)
-- [docs/j2/J2_ESTABLISHMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment)
+- [docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026)
+- [docs/j2/J2_HEADQUARTERS.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine)
+- [docs/j2/J2_ESTABLISHMENT.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Establishment)

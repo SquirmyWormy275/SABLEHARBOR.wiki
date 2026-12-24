@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/README.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Finance-and-accounting-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -20,19 +20,19 @@ Follow the money from a business question to the workbook and the records behind
 
 | Work | Open first |
 |---|---|
-| Trace an invoice or investigate a balance | [Finance exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) and the [invoice exercise](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger). |
-| Inspect supporting accounting records | [Accounting evidence packages](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-Evidence-Scope-and-Source-Access), with reconciliations and CSV/SQLite extracts. |
-| Compare the seven businesses | The [business finance model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) and [release guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases). Its 2027–2031 figures are conditional forecasts. |
-| Work through an industrial acquisition | The [Pale Sun, Red Wash, ARU and BS&T case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/README.md) and [finance bridge](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/INDUSTRIAL_FINANCE_BRIDGE_v1.0.md). |
+| Trace an invoice or investigate a balance | [Finance exercises](https://github.com/akaper275/SABLEHARBOR/wiki/Accounting-Finance-and-Audit-Practice) and the [invoice exercise](https://github.com/akaper275/SABLEHARBOR/wiki/Follow-One-Foundry-Field-Invoice-Into-the-Ledger). |
+| Inspect supporting accounting records | [Accounting evidence packages](https://github.com/akaper275/SABLEHARBOR/wiki/Finance-Evidence-Scope-and-Source-Access), with reconciliations and CSV/SQLite extracts. |
+| Compare the seven businesses | The [business finance model](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) and [release guide](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases). Its 2027–2031 figures are conditional forecasts. |
+| Work through an industrial acquisition | The [Pale Sun, Red Wash, ARU and BS&T case](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/README.md) and [finance bridge](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/INDUSTRIAL_FINANCE_BRIDGE_v1.0.md). |
 
-Keep each exercise's period, scenario and source edition together. The [business model design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) explains which later assumptions replace the earlier platform forecast and which historical records remain unchanged.
+Keep each exercise's period, scenario and source edition together. The [business model design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) explains which later assumptions replace the earlier platform forecast and which historical records remain unchanged.
 
-The [undated September financial build readiness report](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/history/build-readiness-undated-2026-09/README.md)
+The [undated September financial build readiness report](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/history/build-readiness-undated-2026-09/README.md)
 is a historical planning predecessor. Its workforce, revenue and capital
 ranges were scenarios reviewed before PR #9 merged, not observed company
 results or current canon.
 
-The [September 3 diagnostic reconstruction branch](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/history/corporate-reconstruction-remote-2026-09-03/README.md) preserves two unaccepted source stages and their conditional model outputs at exact bytes. It does not establish a company census or supersede the current finance sources.
+The [September 3 diagnostic reconstruction branch](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/history/corporate-reconstruction-remote-2026-09-03/README.md) preserves two unaccepted source stages and their conditional model outputs at exact bytes. It does not establish a company census or supersede the current finance sources.
 
 ## Reproduce the original v0.1 platform
 
@@ -58,12 +58,12 @@ SHFIN_DATABASE_URL=sqlite:///var/standard.db uv run shfin workbooks --generation
 SHFIN_DATABASE_URL=sqlite:///var/standard.db uv run shfin package-release --generation-run-id "$RUN_ID"
 ```
 
-Read [the v0.1 limitations](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Known-Limitations) before interpreting this edition. Its generated values and proposed implementation details do not replace later company decisions. For the current industrial legal structure, use the [industrial case](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/industrial/README.md) and its linked legal records rather than treating this earlier snapshot as a current ownership chart.
+Read [the v0.1 limitations](https://github.com/akaper275/SABLEHARBOR/wiki/Known-Limitations) before interpreting this edition. Its generated values and proposed implementation details do not replace later company decisions. For the current industrial legal structure, use the [industrial case](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/industrial/README.md) and its linked legal records rather than treating this earlier snapshot as a current ownership chart.
 
 ## Current Willow / Klein model
 
-The [Willow/Klein finance and corporate model](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) uses the owner-selected historical name under the [September 7 decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity). Klein is a closed historical program, not a new current reporting segment. All prior finance source-lock files and release inputs remain unchanged.
+The [Willow/Klein finance and corporate model](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) uses the owner-selected historical name under the [September 7 decision](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity). Klein is a closed historical program, not a new current reporting segment. All prior finance source-lock files and release inputs remain unchanged.
 
 ## Historical closeout source stages
 
-The [September 14–22 local worktree history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/company-closeout/history/local-worktree-2026-09-14-22/README.md) and its [release index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/releases/FINANCE_CLOSEOUT_HISTORY_RELEASES.md) preserve exact predecessor tax, treasury and closeout implementation bytes. They carry their own commit/availability dates and do not revise the current [company closeout source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/company-closeout/README.md) or any source-locked finance release.
+The [September 14–22 local worktree history](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/company-closeout/history/local-worktree-2026-09-14-22/README.md) and its [release index](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/releases/FINANCE_CLOSEOUT_HISTORY_RELEASES.md) preserve exact predecessor tax, treasury and closeout implementation bytes. They carry their own commit/availability dates and do not revise the current [company closeout source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/company-closeout/README.md) or any source-locked finance release.

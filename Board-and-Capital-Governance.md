@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -10,7 +10,7 @@ Full text from the published repository snapshot. The document retains its origi
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.
@@ -86,7 +86,7 @@ Terms are genuinely balanced: no founder dictatorship, investor control, ordinar
 
 Each committee supports the board and does not displace lawful board or management authority. Committee chairs control agendas and report material conclusions and dissent. Investor-appointed directors act for Sable Harbor, disclose conflicts, and recuse where appropriate.
 
-Formal separately controlled charters are published under [`committees/`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committee-Charters); the summaries below reconcile to those instruments.
+Formal separately controlled charters are published under [`committees/`](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Committee-Charters); the summaries below reconcile to those instruments.
 
 ### Audit & Compliance
 

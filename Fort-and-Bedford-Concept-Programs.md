@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/facilities/RESEARCH_CAMPUSES.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Places-and-facilities-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/facilities/RESEARCH_CAMPUSES.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # Fort and Bedford concept programs
 
-[Structured source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/facilities/source/research_campuses.json) extends the Sacramento local-metric plan standard. Both sites are accepted operating concepts; **the footprints, floor configurations, capacities and plans here are proposed models, not records of existing construction**. Actual population, occupancy dates, tenure, measured floor areas and construction milestones remain null. The [coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) retains geographic issue #106 and detailed-plan issue #107 boundaries.
+[Structured source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/facilities/source/research_campuses.json) extends the Sacramento local-metric plan standard. Both sites are accepted operating concepts; **the footprints, floor configurations, capacities and plans here are proposed models, not records of existing construction**. Actual population, occupancy dates, tenure, measured floor areas and construction milestones remain null. The [coverage matrix](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) retains geographic issue #106 and detailed-plan issue #107 boundaries.
 
 | Site | Illustrative envelope | Buildings / floors | Gross / assignable / support m² | Day peak |
 |---|---:|---:|---:|---:|
@@ -24,7 +24,7 @@ Dimensions select practical concept bays inside accepted acreage ranges. Large a
 
 ## The Fort
 
-The [accepted Willow closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) establishes the three named sheds and outdoor Museum.
+The [accepted Willow closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) establishes the three named sheds and outdoor Museum.
 
 The Big Shed is a 60 × 30 m single-level research building with varied fabrication, test, instrumentation, RF and integration workspaces. Its 20-person day allocation includes movement between benches, write-up desks and experiment debriefing. The Small Shed places reception and administration at the southern visitor edge. Its 36 × 24 m footprint carries administration below and six temporary guest rooms above. The lodging is a modest visiting-staff component; it is neither permanent housing nor an extra resident workforce. The White Shed's 36 × 24 m single floor segregates intake, quarantine, secure storage and field-gear staging. Equipment reaches the research floor only after controlled release.
 
@@ -34,7 +34,7 @@ The day scenario places 20 people in Big, eight in Small's administration and fo
 
 ## Bedford
 
-The [Cradle closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) places Bedford in Fairmont on a fictional 15–20 acre redeveloped industrial brownfield. It supersedes Belle/Kanawha as Bedford's intended geography. Bedford remains separate from the Demotte host installation and Kelly Gang Mining's Stream 17 host. No host treatment assets, mine liabilities or host employees move into this site model.
+The [Cradle closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout) places Bedford in Fairmont on a fictional 15–20 acre redeveloped industrial brownfield. It supersedes Belle/Kanawha as Bedford's intended geography. Bedford remains separate from the Demotte host installation and Kelly Gang Mining's Stream 17 host. No host treatment assets, mine liabilities or host employees move into this site model.
 
 Four proposed structures separate analytical/process development; field-unit assembly and refurbishment; intermediate upgrading/blending; and material receipt/outbound logistics. The assembly/refurbishment hall is 48 × 30 m; the other structures are 36 × 24 m. All have one modelled level. Their functions follow accepted canon while their building identities and geometry are explicit implementation assumptions. No new installed chemical process, rail siding, river berth or commercial individual-REE separation operation is created.
 

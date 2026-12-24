@@ -1,8 +1,8 @@
 # Willow
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/willow__reverse-horizontal.png" alt="Willow logo" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/willow__reverse-horizontal.png" alt="Willow logo" width="360">
 
 Willow builds and tests industrial prototypes, sensors, software and experimental processes at the Pittsburgh-area Fort. Its outputs include experiments, failed-test records, prototypes and qualified transfers to operating owners.
 
@@ -23,59 +23,59 @@ Willow builds and tests industrial prototypes, sensors, software and experimenta
 
 ## Start here
 
-[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
+[Business dossier](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Dossier PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/publications/SH-BIZ-WILLOW-001_v1.1.0.pdf)
 
 Willow is an internal parent-book program and cost center, not a subsidiary or a product-sales business. Klein is its historical Pittsburgh lineage. The Fort’s three sheds and outdoor Museum have distinct functions.
 
 ## Organization and people
 
-[![Willow organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/willow-fort.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort)
+[![Willow organization chart](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/willow-fort.png)](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-the-Fort)
 
-[Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-the-Fort).
+[Chart and text roster](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-the-Fort).
 
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Research-Team).
+[Named people and recorded roles](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-Research-Team).
 
 ## Operating, legal and control records
 
 | Open | What you will find |
 |---|---|
-| [Accepted Willow/Klein record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) | Read the laboratory’s remit, history, authority and physical concept. |
-| [Corporate history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) | Trace the historical program without treating it as a separate current company. |
-| [Research finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) | Distinguish research expense, reusable equipment and internal transfer accounting. |
+| [Accepted Willow/Klein record](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout) | Read the laboratory’s remit, history, authority and physical concept. |
+| [Corporate history](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record) | Trace the historical program without treating it as a separate current company. |
+| [Research finance](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model) | Distinguish research expense, reusable equipment and internal transfer accounting. |
 
 ## Finance and accounting practice
 
 Follow an experiment from authorization through materials and equipment to a continue/change/kill/transfer decision. Compare reusable-asset depreciation and transfers with project costs. An internal transfer within SHI creates no external profit.
 
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
+1. Read the [business-finance release index](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
 2. Open `units/willow/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts contain the same records; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+3. Read the [unit evidence guide](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
 
-The [finance model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
+The [finance model guide](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
 
 ## Places and plans
 
 <a id="what-remains-unknown"></a>
 
-The [geographic decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) and [Fort occupancy history](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md) record the selected location and staged move. The 24-person calibration is a planning population.
+The [geographic decisions](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/GEOGRAPHIC_COMPLETION_2026-09-13.md) and [Fort occupancy history](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/KLEIN_FORT_OCCUPANCY_2026-09-13.md) record the selected location and staged move. The 24-person calibration is a planning population.
 
 | Open | What you will find |
 |---|---|
-| [Fort and Bedford programs](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the Fort’s building purposes, visitor/service separation and explicit planning assumptions. |
-| [Fort master plan](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
+| [Fort and Bedford programs](https://github.com/akaper275/SABLEHARBOR/wiki/Fort-and-Bedford-Concept-Programs) | Read the Fort’s building purposes, visitor/service separation and explicit planning assumptions. |
+| [Fort master plan](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/facilities/SH-MAP-WIL-020.pdf) | View the modelled campus; use the facility index below for each shed and floor. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
-[Klein, Emberline and the Willow transition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow) · [Failed research projects](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
+[Klein, Emberline and the Willow transition](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow) · [Failed research projects](https://github.com/akaper275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
 
 ## Related reading
 
-- [Klein, Emberline and Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
-- [Glasshouse, Wallaby and failed experiments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Klein, Emberline and Willow](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
+- [Glasshouse, Wallaby and failed experiments](https://github.com/akaper275/SABLEHARBOR/wiki/Glasshouse-Wallaby-and-Failed-Experiments)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Enterprise Technology Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
 
-[Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
+[Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
 ## In-depth reading
 
@@ -83,13 +83,13 @@ Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SA
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Willow — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/WILLOW.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-Current-Business-Dossier) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/WILLOW.md)
 
 **Document ID:** `SH-BIZ-WILLOW-001`
 **Version:** 1.1.0
@@ -123,11 +123,11 @@ Project authorization and budget; experiment and failure log; purchase and recei
 
 Priority failure modes: Endless projects, unsupported capitalized research, duplicate borrowed-staff payroll, orphan prototypes, and a historical program mistakenly retained as a current entity.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -137,9 +137,9 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [WILLOW_KLEIN_CLOSEOUT_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout)
-- [WILLOW_KLEIN_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model)
-- [WILLOW_KLEIN_CORPORATE_RECORD.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record)
+- [WILLOW_KLEIN_CLOSEOUT_2026-09-06.md](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout)
+- [WILLOW_KLEIN_FINANCE_AND_CORPORATE_MODEL_2026-09-06.md](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Finance-and-Corporate-Model)
+- [WILLOW_KLEIN_CORPORATE_RECORD.md](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Corporate-and-Site-Record)
 
 </details>
 <!-- supporting-records:end -->

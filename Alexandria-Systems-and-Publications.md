@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/corporate-alexandria.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/charts/corporate-alexandria.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 System and publication relationships; these cards are not legal entities or reporting departments.
 
-![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-alexandria.png)
+![Alexandria systems and publications](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-alexandria.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-alexandria.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-alexandria.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Alexandria systems and publications](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-alexandria-02.png)
+![Alexandria systems and publications](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-alexandria-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-alexandria-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-alexandria-02.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -37,10 +37,10 @@ System and publication relationships; these cards are not legal entities or repo
 
 ## Sources
 
-- [docs/j2/alexandria/ALEXANDRIA_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage)
-- [docs/j2/alexandria/PINAKES_PORTAL_AND_UX.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pinakes-Portal-and-Human-UX)
-- [docs/j2/alexandria/CANON_INSTITUTIONAL_KNOWLEDGE.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-Institutional-Knowledge-Corpus)
-- [docs/j2/alexandria/SEMAPHORE_TRAFFIC_SYSTEM.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Semaphore-Traffic-System)
-- [docs/j2/EIB_AND_ENTERPRISE_QUESTIONS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard)
-- [docs/j2/alexandria/DAEDALUS_OPERATING_DOCTRINE.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Daedalus-Operating-Doctrine-and-AI-Authority-Boundaries)
-- [docs/j2/alexandria/DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Daedalus-Personal-Instance-and-Investigative-Workspace)
+- [docs/j2/alexandria/ALEXANDRIA_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria-Charter-Temporal-Integrity-Provenance-and-Lineage)
+- [docs/j2/alexandria/PINAKES_PORTAL_AND_UX.md](https://github.com/akaper275/SABLEHARBOR/wiki/Pinakes-Portal-and-Human-UX)
+- [docs/j2/alexandria/CANON_INSTITUTIONAL_KNOWLEDGE.md](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-Institutional-Knowledge-Corpus)
+- [docs/j2/alexandria/SEMAPHORE_TRAFFIC_SYSTEM.md](https://github.com/akaper275/SABLEHARBOR/wiki/Semaphore-Traffic-System)
+- [docs/j2/EIB_AND_ENTERPRISE_QUESTIONS.md](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Intelligence-Brief-and-Edge-Reporting-Standard)
+- [docs/j2/alexandria/DAEDALUS_OPERATING_DOCTRINE.md](https://github.com/akaper275/SABLEHARBOR/wiki/Daedalus-Operating-Doctrine-and-AI-Authority-Boundaries)
+- [docs/j2/alexandria/DAEDALUS_PERSONAL_INSTANCE_AND_WORKSPACE.md](https://github.com/akaper275/SABLEHARBOR/wiki/Daedalus-Personal-Instance-and-Investigative-Workspace)

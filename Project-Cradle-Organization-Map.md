@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/PROJECT_CRADLE.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/PROJECT_CRADLE.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,7 +8,7 @@ Full text from the published repository snapshot. The document retains its origi
 **Version:** 0.3.1
 **Canonical date:** September 6, 2026  
 **Map type:** Program/business operating-boundary map  
-**Current authority:** [`CRADLE_CLOSEOUT_2026-09-06.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout)
+**Current authority:** [`CRADLE_CLOSEOUT_2026-09-06.md`](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout)
 
 <details>
 <summary>On this page</summary>
@@ -27,7 +27,7 @@ Full text from the published repository snapshot. The document retains its origi
 
 ## Founding team
 
-See the [Project Cradle people chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Team). The operating-boundary diagram below is a process and custody reference.
+See the [Project Cradle people chart](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Team). The operating-boundary diagram below is a process and custody reference.
 
 ## Current operating boundary
 
@@ -98,6 +98,6 @@ The commercial chain is:
 
 ## Controlling canon
 
-Primary anchors: [`CRADLE_CLOSEOUT_2026-09-06.md`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), corporate-lore canon sections 10.6 and 11, and decision-register IDs `AUS-004` and `CRD-001`–`CRD-010` as superseded within the closeout's stated scope.
+Primary anchors: [`CRADLE_CLOSEOUT_2026-09-06.md`](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout), corporate-lore canon sections 10.6 and 11, and decision-register IDs `AUS-004` and `CRD-001`–`CRD-010` as superseded within the closeout's stated scope.
 
-The September 7 [Demotte name-and-identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity) controls the U.S. host's current name. Its operating role and authority are unchanged.
+The September 7 [Demotte name-and-identity decision](https://github.com/akaper275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity) controls the U.S. host's current name. Its operating role and authority are unchanged.

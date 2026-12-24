@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/J2_LEADERSHIP_APPOINTMENTS_2026-09-10.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -49,7 +49,7 @@ No discarded suggestion supplies another appointment. No ethnicity, degree, age,
 
 ## Existing offices and authority remain controlling
 
-The [J2 establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment), [headquarters doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine), [J2 charter](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Charter) and current arm-specific doctrine continue to define the offices. This record supplies occupants, not a new operating model.
+The [J2 establishment](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Establishment), [headquarters doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine), [J2 charter](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Charter) and current arm-specific doctrine continue to define the offices. This record supplies occupants, not a new operating model.
 
 Jonathan's institutional remit is stewardship of professional standards, boundaries and continuity under the headquarters doctrine. Mara's collection tradecraft and external-engagement remit operates within Contact's existing authority; it does not create operating-business command or permission beyond existing collection rules. The remaining offices inherit their existing doctrine without new delegated powers.
 

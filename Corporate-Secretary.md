@@ -1,8 +1,8 @@
 # Corporate Secretary
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 The Corporate Secretary arranges Board business, maintains formal corporate records and coordinates entity administration. The office also brings together the governance work for continuity and crisis response: who must be informed, who can act and how decisions are recorded.
 
@@ -28,27 +28,27 @@ Recovery plans and technical test results support that work. A record of a compl
 
 ## Documents
 
-- [Runtime recovery and assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Locate technical recovery evidence and its limitations when reviewing continuity records.
-- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 2–3 define the office within OGC and its continuity duty.
-- [ESS and independence](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Administrative and substantive boundaries.
-- [Board record archive](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records) — Read minutes, written consent and supporting exhibits.
-- [Structured approval register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/structured/board_approval_records.json) — Locate dated approval objects and source references.
-- [Controlled document standard](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Document-Standard-V0.1) — Document identification, control and publication requirements.
+- [Runtime recovery and assurance scope](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) — Locate technical recovery evidence and its limitations when reviewing continuity records.
+- [Headquarters closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 2–3 define the office within OGC and its continuity duty.
+- [ESS and independence](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) — Administrative and substantive boundaries.
+- [Board record archive](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Approval-Records) — Read minutes, written consent and supporting exhibits.
+- [Structured approval register](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/structured/board_approval_records.json) — Locate dated approval objects and source references.
+- [Controlled document standard](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Document-Standard-V0.1) — Document identification, control and publication requirements.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-Record) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Corporate Secretary — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-enterprise-support.png)
+[![Corporate Secretary — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-enterprise-support.png)
 
 ## Related reading
 
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
-- [Office of the General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)
-- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Board and committees](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Committees)
+- [Office of the General Counsel](https://github.com/akaper275/SABLEHARBOR/wiki/Office-of-the-General-Counsel)
+- [Continuity and crisis responsibilities](https://github.com/akaper275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
+- [Enterprise Technology Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
 
 <details>
 <summary>About this article</summary>
@@ -64,13 +64,13 @@ Recovery plans and technical test results support that work. A record of a compl
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 2. Enterprise Support Services
 

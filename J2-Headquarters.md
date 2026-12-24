@@ -1,8 +1,8 @@
 # J2 Headquarters
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 J2 Headquarters coordinates intelligence priorities, professional standards, staffing and administrative support. The Head of J2 reports administratively to the CEO and has protected access to the Board. The individual arms retain responsibility for their collection, investigation, briefing, field and teaching work.
 
@@ -22,32 +22,32 @@ J2 Headquarters coordinates intelligence priorities, professional standards, sta
 
 ## Coordinating J2
 
-Jonathan Goldstryker leads J2, Amanda Chenahot is Deputy Head, and Miriam Solano is Chief of Staff. Miriam joined Sable Harbor in 2019. The headquarters establishment provides 28 billets; the [leadership guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Record#current-leadership) introduces the current leaders and links their professional profiles and appointment records.
+Jonathan Goldstryker leads J2, Amanda Chenahot is Deputy Head, and Miriam Solano is Chief of Staff. Miriam joined Sable Harbor in 2019. The headquarters establishment provides 28 billets; the [leadership guide](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Judgment-and-Junction-Record#current-leadership) introduces the current leaders and links their professional profiles and appointment records.
 
 <a id="read-and-use-the-records"></a>
 
 ## Documents
 
-- [Headquarters doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) — Institutional responsibilities and support structure.
-- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 28 headquarters billets within the 237-billet J2 total.
-- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Jonathan Goldstryker, Head of J2, joined 2020; Amanda Chenahot, Deputy Head, joined 2021.
-- [Personnel profiles](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/J2_PERSONNEL_COMPLETION_2026-09-22.md) — The completed ten-person leadership record, including the Chief of Staff and three deputies.
-- [Headquarters publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/publications/SH-J2-HQ-001_v1.0.0.pdf) — Reader edition.
+- [Headquarters doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) — Institutional responsibilities and support structure.
+- [Establishment](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Establishment) — 28 headquarters billets within the 237-billet J2 total.
+- [Leadership appointments](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Jonathan Goldstryker, Head of J2, joined 2020; Amanda Chenahot, Deputy Head, joined 2021.
+- [Personnel profiles](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/J2_PERSONNEL_COMPLETION_2026-09-22.md) — The completed ten-person leadership record, including the Chief of Staff and three deputies.
+- [Headquarters publication](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/publications/SH-J2-HQ-001_v1.0.0.pdf) — Reader edition.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Organization) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![J2 Headquarters — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2.png)
+[![J2 Headquarters — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2.png)
 
 ## Related reading
 
-- [J2 — Judgment & Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2)
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
-- [Junction Advisory Group](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
+- [J2 — Judgment & Junction](https://github.com/akaper275/SABLEHARBOR/wiki/J2)
+- [Founders, early colleagues and later people](https://github.com/akaper275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
+- [Junction Advisory Group](https://github.com/akaper275/SABLEHARBOR/wiki/Junction-Advisory-Group)
+- [Alexandria institutional environment](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria)
 
 <details>
 <summary>About this article</summary>
@@ -63,13 +63,13 @@ Jonathan Goldstryker leads J2, Amanda Chenahot is Deputy Head, and Miriam Solano
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: J2 HEADQUARTERS DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/J2_HEADQUARTERS.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/J2_HEADQUARTERS.md)
 
 **Document ID:** `SH-J2-HQ-001` | **Version:** 1.1.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** J2 Headquarters | **Related:** Contact, Judgment, Orientation, JAG, Education | **Cross-reference:** `J2_CHARTER.md`; `J2_OPERATING_MODEL.md`; `J2_ESTABLISHMENT.md`

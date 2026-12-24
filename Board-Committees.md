@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/corporate-board-committees.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/charts/corporate-board-committees.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 Board committee membership and Internal Audit functional oversight.
 
-![Board committees](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.png)
+![Board committees](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![Board committees](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees-02.png)
+![Board committees](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees-02.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 | Name | Location | Actual work |
 | --- | --- | --- |
@@ -38,11 +38,11 @@ Board committee membership and Internal Audit functional oversight.
 
 ## Sources
 
-- [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance)
-- [docs/governance/committees/AUDIT_AND_COMPLIANCE_COMMITTEE_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit-and-Compliance-Committee-Charter)
-- [docs/governance/committees/FINANCE_AND_INVESTMENT_COMMITTEE_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance-and-Investment-Committee-Charter)
-- [docs/governance/committees/TECHNOLOGY_AND_OPERATIONS_COMMITTEE_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Technology-and-Operations-Committee-Charter)
-- [docs/governance/committees/COMPENSATION_AND_HUMAN_CAPITAL_COMMITTEE_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Compensation-and-Human-Capital-Committee-Charter)
-- [docs/governance/committees/GOVERNANCE_AND_NOMINATING_COMMITTEE_CHARTER.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)
-- [docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout)
-- [docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine)
+- [docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance)
+- [docs/governance/committees/AUDIT_AND_COMPLIANCE_COMMITTEE_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Audit-and-Compliance-Committee-Charter)
+- [docs/governance/committees/FINANCE_AND_INVESTMENT_COMMITTEE_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Finance-and-Investment-Committee-Charter)
+- [docs/governance/committees/TECHNOLOGY_AND_OPERATIONS_COMMITTEE_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Technology-and-Operations-Committee-Charter)
+- [docs/governance/committees/COMPENSATION_AND_HUMAN_CAPITAL_COMMITTEE_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Compensation-and-Human-Capital-Committee-Charter)
+- [docs/governance/committees/GOVERNANCE_AND_NOMINATING_COMMITTEE_CHARTER.md](https://github.com/akaper275/SABLEHARBOR/wiki/Governance-and-Nominating-Committee-Charter)
+- [docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout)
+- [docs/governance/ENTERPRISE_SUPPORT_SERVICES_AND_INDEPENDENCE.md](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine)

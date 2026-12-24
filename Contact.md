@@ -1,8 +1,8 @@
 # Contact
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/j2__primary-horizontal.png" alt="J2 approved identity" width="240">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 Contact gathers records, interviews, field observations and external research for J2 investigations. It chooses lawful ways to obtain the information and records where it came from. The Judgment Officer then uses that evidence to investigate the problem.
 
@@ -22,32 +22,32 @@ Contact gathers records, interviews, field observations and external research fo
 
 ## Collecting evidence
 
-Collection disciplines describe the methods available to Contact. Source access follows the permissions of the relevant system; the [Alexandria guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria) explains the portal and its supported authorization scope.
+Collection disciplines describe the methods available to Contact. Source access follows the permissions of the relevant system; the [Alexandria guide](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria) explains the portal and its supported authorization scope.
 
 <a id="read-and-use-the-records"></a>
 
 ## Documents
 
-- [Contact doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) — Collection scope and boundaries.
-- [Collection management](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Management) — Requirements, capacity allocation, methods and evidentiary handoff.
-- [Contact reader edition](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
-- [Establishment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment) — 78 authorized Contact billets.
-- [Leadership appointments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
+- [Contact doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) — Collection scope and boundaries.
+- [Collection management](https://github.com/akaper275/SABLEHARBOR/wiki/Contact-Collection-Management) — Requirements, capacity allocation, methods and evidentiary handoff.
+- [Contact reader edition](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/publications/SH-J2-CONTACT-001_v1.0.0.pdf) — Controlled PDF.
+- [Establishment](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Establishment) — 78 authorized Contact billets.
+- [Leadership appointments](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Leadership-Appointments-September-10-2026) — Mara Hammer is Head of Contact; joined Sable Harbor in 2021.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Contact-Collection-Disciplines) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-contact-disciplines.png)
+[![Contact — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-contact-disciplines.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-contact-disciplines.png)
 
 ## Related reading
 
-- [Judgment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment)
-- [Orientation](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
-- [J2 Headquarters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters)
+- [Judgment](https://github.com/akaper275/SABLEHARBOR/wiki/Judgment)
+- [Orientation](https://github.com/akaper275/SABLEHARBOR/wiki/Orientation)
+- [Alexandria institutional environment](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria)
+- [J2 Headquarters](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters)
 
 <details>
 <summary>About this article</summary>
@@ -63,13 +63,13 @@ Collection disciplines describe the methods available to Contact. Source access 
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: CONTACT — COLLECTION DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/j2/CONTACT.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Contact-Collection-Doctrine) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/j2/CONTACT.md)
 
 **Document ID:** `SH-J2-CONTACT-001` | **Version:** 1.0.0 | **State:** LOCKED DIRECTION
 **Owner:** Contact | **Related:** collection management, Judgment Watch, JAG | **Cross-reference:** `CONTACT_COLLECTION_MANAGEMENT.md`; `JUDGMENT.md`

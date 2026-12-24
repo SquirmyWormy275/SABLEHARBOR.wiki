@@ -1,8 +1,8 @@
 # Office of the CEO
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 The CEO directs Sable Harbor within the authority reserved to the Board. The corporate center allocates surplus capital and provides shared services, while business presidents take responsibility for their operations. Executive coordination groups bring context and expertise to a decision; the accountable owner still makes it.
 
@@ -28,27 +28,27 @@ The capital and planning records explain how proposals reach the right decision-
 
 ## Documents
 
-- [Enterprise authority and executive rhythm](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) — Decision owners, capital allocation and executive coordination.
-- [Headquarters closeout](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 9–14 explain capital, planning, executive rings and business authority.
-- [Management system](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) — Read the accepted management doctrine.
-- [Decision quality and after-action learning](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Decision-Quality-and-After-Action-Learning) — Distinguish information available at the time from later outcomes.
-- [Current named enterprise leadership](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Leadership) — Read approved names, offices and company joining years.
-- [Controlled authority publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
+- [Enterprise authority and executive rhythm](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) — Decision owners, capital allocation and executive coordination.
+- [Headquarters closeout](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) — Sections 9–14 explain capital, planning, executive rings and business authority.
+- [Management system](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) — Read the accepted management doctrine.
+- [Decision quality and after-action learning](https://github.com/akaper275/SABLEHARBOR/wiki/Decision-Quality-and-After-Action-Learning) — Distinguish information available at the time from later outcomes.
+- [Current named enterprise leadership](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Leadership) — Read approved names, offices and company joining years.
+- [Controlled authority publication](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/publications/SH-GOV-AUTH-002_v1.0.1.pdf) — Reader edition of enterprise authority and rhythm.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-headquarters.png)
+[![Office of the CEO — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-headquarters.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-headquarters.png)
 
 ## Related reading
 
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
-- [Enterprise Support Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services)
-- [J2 — Judgment & Junction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
+- [Board and committees](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Committees)
+- [Enterprise Support Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services)
+- [J2 — Judgment & Junction](https://github.com/akaper275/SABLEHARBOR/wiki/J2)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
 
 <details>
 <summary>About this article</summary>
@@ -64,13 +64,13 @@ The capital and planning records explain how proposals reach the right decision-
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — ENTERPRISE AUTHORITY, CAPITAL, AND EXECUTIVE RHYTHM
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Authority-Capital-and-Executive-Rhythm) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
 
 **Document ID:** `SH-GOV-AUTH-002` | **Version:** 1.0.1 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Office of the CEO | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`
@@ -173,7 +173,7 @@ Acquisitions have three legitimate paths: integrate into an existing business; o
 
 ### 9. Management-system boundary
 
-The [Sable Harbor Management System](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) is now LOCKED under the September 3 closeout. It supplies the ten-principle management doctrine beneath this authority architecture. The earlier next-workstream description is superseded; issue #87 is closed.
+The [Sable Harbor Management System](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) is now LOCKED under the September 3 closeout. It supplies the ten-principle management doctrine beneath this authority architecture. The earlier next-workstream description is superseded; issue #87 is closed.
 
 ### 10. Deferred topics
 

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/FOUNDRY_AND_FOUNDRY_FIELD.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/FOUNDRY_AND_FOUNDRY_FIELD.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -22,11 +22,11 @@ Full text from the published repository snapshot. The document retains its origi
 
 ## Product architecture
 
-See the [Foundry and Foundry Field chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record).
+See the [Foundry and Foundry Field chart](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record).
 
 ## Authority and contribution map
 
-See [named product and delivery personnel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery). Group membership does not establish direct reporting.
+See [named product and delivery personnel](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery). Group membership does not establish direct reporting.
 
 ## Locked distinctions
 

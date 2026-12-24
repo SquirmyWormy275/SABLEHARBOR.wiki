@@ -1,10 +1,10 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Release-packages-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/releases/BUSINESS_FINANCE_RELEASES.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Release-packages-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/releases/BUSINESS_FINANCE_RELEASES.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # Business-driven finance releases
 
-The [business successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) replaces 2027–2031 Core operating forecasts, preserves 2026 and industrial source boundaries, and distributes seven reconciled unit evidence packages.
+The [business successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) replaces 2027–2031 Core operating forecasts, preserves 2026 and industrial source boundaries, and distributes seven reconciled unit evidence packages.
 
 | Version | Source and acceptance | Distribution |
 |---|---|---|
@@ -12,4 +12,4 @@ The [business successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Bus
 
 The release contains `sable-harbor-business-finance-v1.0.0.zip` and its `SHA256SUMS.txt`. The ZIP includes its own full-file manifest/checksums, identity, validation, enterprise comparison, business/industrial evidence and unit SQLite/workbook/CSV packages. Published September 9, 2026 at 08:42:31 UTC after main workflow run `34330009419` passed. The tag points directly to the accepted commit. The ZIP is 58,300,423 bytes; its SHA-256 is `ee4de4ce6aa59fc2dfd358034e7fa97f4700848033a67b582cf8364f0751d6fb`. The published checksum-file digest matches that exact digest/filename line. A release action must not replace an existing tag with different source or overwrite published bytes.
 
-This is a separate successor line. [Finance v0.1](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) and [industrial v1/v2](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/releases/INDUSTRIAL_CASE_RELEASES.md) retain their original bytes and scope. Synthetic conditional forecasts are not observations, real permits, executed contracts, funding commitments or audited accounts.
+This is a separate successor line. [Finance v0.1](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/PLATFORM_ACCEPTANCE_v0.1.md) and [industrial v1/v2](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/releases/INDUSTRIAL_CASE_RELEASES.md) retain their original bytes and scope. Synthetic conditional forecasts are not observations, real permits, executed contracts, funding commitments or audited accounts.

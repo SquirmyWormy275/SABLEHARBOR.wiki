@@ -1,6 +1,6 @@
 # This page has a new title
 
-Continue to **[Research History](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History)**.
+Continue to **[Research History](https://github.com/akaper275/SABLEHARBOR/wiki/Research-History)**.
 
 This address is retained for existing bookmarks. The article and its source history remain available at the link above.
 
@@ -8,10 +8,10 @@ This address is retained for existing bookmarks. The article and its source hist
 <summary>Links to the original sections</summary>
 
 <a id="research-history"></a>
-- [Continue to research history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History#research-history)
+- [Continue to research history](https://github.com/akaper275/SABLEHARBOR/wiki/Research-History#research-history)
 <a id="source-qualifications"></a>
-- [Continue to source qualifications](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History#source-qualifications)
+- [Continue to source qualifications](https://github.com/akaper275/SABLEHARBOR/wiki/Research-History#source-qualifications)
 <a id="sources"></a>
-- [Continue to sources](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Research-History#sources)
+- [Continue to sources](https://github.com/akaper275/SABLEHARBOR/wiki/Research-History#sources)
 
 </details>

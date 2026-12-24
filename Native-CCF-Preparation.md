@@ -1,14 +1,14 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/ccf/README.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/ccf/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
 # CCF control register and testing examples
 
-[Audit practice](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) · [Procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) · [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Audit practice](https://github.com/akaper275/SABLEHARBOR/wiki/Audit) · [Procedures](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) · [Assessment workbench](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
 
 This package lets you browse the Common Controls Framework and work through three control tests: finance close, employee access and runtime recovery. The examples follow the evidence, show failures and missing attachments, and retain remediation and independent retesting. The register connects common controls with the business and system designs that use them.
 
-Start with the [procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) to read an example. Use the commands below to build a queryable register and reproduce its results. These fictional examples cover their stated records and conditions; a wider conclusion about operating effectiveness requires the relevant operating evidence.
+Start with the [procedures](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) to read an example. Use the commands below to build a queryable register and reproduce its results. These fictional examples cover their stated records and conditions; a wider conclusion about operating effectiveness requires the relevant operating evidence.
 
 <details>
 <summary>On this page</summary>
@@ -58,7 +58,7 @@ The index is a derived query tool, not an authenticated production record servic
 
 ## Complete examples
 
-[Procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) explain source scope and actor separation.
+[Procedures](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Preparation-Procedures) explain source scope and actor separation.
 
 | Example | Existing parent / implementation | Demonstrated negative behavior |
 |---|---|---|
@@ -74,7 +74,7 @@ These are three bounded examples, not live vendor integrations or the full 7,560
 
 ## Assessment tools and further work
 
-The [assessment and delta workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) adds a versioned companion schema, framework selection, evidence reuse, internal Excel/HTML views and reviewed-input validation. Its real-framework starter remains an incomplete discovery queue; the eight demonstrated adapter cases use fictional requirements. It does not populate this preparation schema's external mapping arrays or establish operating effectiveness.
+The [assessment and delta workbench](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) adds a versioned companion schema, framework selection, evidence reuse, internal Excel/HTML views and reviewed-input validation. Its real-framework starter remains an incomplete discovery queue; the eight demonstrated adapter cases use fictional requirements. It does not populate this preparation schema's external mapping arrays or establish operating effectiveness.
 
 The generated coverage report contains twelve policy dispositions and six decision packets covering material authority thresholds, risk appetite, information access/retention, legal execution, appointments and deployment commitments. None requires an answer to run this preparatory build. Routine technical mechanics remain delegated. Future work should refine each material decision into a scoped proposal when its implementation reaches that gate.
 

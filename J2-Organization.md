@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/charts/corporate-j2.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/People-and-organization-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/charts/corporate-j2.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -8,13 +8,13 @@ Full text from the published repository snapshot. The document retains its origi
 
 J2 institutional structure; Judgment Watch belongs to Judgment.
 
-![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2.png)
+![J2 organization](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
-![J2 organization](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2-02.png)
+![J2 organization](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2-02.png)
 
-[Vector artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-j2-02.svg) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
+[Vector artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-j2-02.svg) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf)
 
 J2’s relationship to the CEO is LOCKED DIRECTION; reporting details remain OPEN. See docs/j2/J2_CHARTER.md.
 
@@ -42,12 +42,12 @@ J2’s relationship to the CEO is LOCKED DIRECTION; reporting details remain OPE
 
 ## Sources
 
-- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
-- [docs/j2/J2_ESTABLISHMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Establishment)
-- [docs/j2/J2_HEADQUARTERS.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine)
-- [docs/j2/CONTACT_COLLECTION_MANAGEMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Contact-Collection-Management)
-- [docs/j2/JUDGMENT.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine)
-- [docs/j2/ORIENTATION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model)
-- [docs/j2/ORIENTATION_OFFICER_PROFESSION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Orientation-Officer-Profession)
-- [docs/j2/JUNCTION_ADVISORY_GROUP.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine)
-- [docs/j2/EDUCATION.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/J2-Education-Record)
+- [docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-03.md)
+- [docs/j2/J2_ESTABLISHMENT.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Establishment)
+- [docs/j2/J2_HEADQUARTERS.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Headquarters-Doctrine)
+- [docs/j2/CONTACT_COLLECTION_MANAGEMENT.md](https://github.com/akaper275/SABLEHARBOR/wiki/Contact-Collection-Management)
+- [docs/j2/JUDGMENT.md](https://github.com/akaper275/SABLEHARBOR/wiki/Judgment-Problem-Ownership-Doctrine)
+- [docs/j2/ORIENTATION.md](https://github.com/akaper275/SABLEHARBOR/wiki/Orientation-Institutional-Mental-Model)
+- [docs/j2/ORIENTATION_OFFICER_PROFESSION.md](https://github.com/akaper275/SABLEHARBOR/wiki/Orientation-Officer-Profession)
+- [docs/j2/JUNCTION_ADVISORY_GROUP.md](https://github.com/akaper275/SABLEHARBOR/wiki/Junction-Advisory-Group-Field-Doctrine)
+- [docs/j2/EDUCATION.md](https://github.com/akaper275/SABLEHARBOR/wiki/J2-Education-Record)

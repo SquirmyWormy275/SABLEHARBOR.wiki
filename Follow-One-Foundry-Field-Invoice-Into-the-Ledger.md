@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/reader/exercises/INVOICE.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Practical-reading-and-exercises-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/reader/exercises/INVOICE.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -19,7 +19,7 @@ Use `INV-base-FF-003-TERM-0`, customer `SYN-CUSTOMER-003`, contract `FF-003`, te
 
 ## Open the accepted packet
 
-Start at the [accepted packet index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/README.md), then download its [PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) and [Excel workbook](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx). The [Markdown packet](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) is readable directly on GitHub. The [acceptance record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) applies to these exact files; their frozen draft wording is historical.
+Start at the [accepted packet index](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/README.md), then download its [PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/packet.pdf) and [Excel workbook](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/reconciliation.xlsx). The [Markdown packet](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/PACKET.md) is readable directly on GitHub. The [acceptance record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/ACCEPTANCE.json) applies to these exact files; their frozen draft wording is historical.
 
 | Exact workbook sheet | Use it for |
 |---|---|
@@ -29,7 +29,7 @@ Start at the [accepted packet index](https://github.com/SquirmyWormy275/SABLEHAR
 | Journal | Trace the six included events to twelve journal lines |
 | Reconciliation | Inspect the supplied formulas after making your own movement schedule |
 
-The [source extract](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/evidence/SH-FIN-HUMAN-001/source.json) preserves all original columns and native IDs. It is optional deeper evidence; the worksheet views are sufficient for the core exercise.
+The [source extract](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/evidence/SH-FIN-HUMAN-001/source.json) preserves all original columns and native IDs. It is optional deeper evidence; the worksheet views are sufficient for the core exercise.
 
 ## Work through it
 
@@ -46,4 +46,4 @@ Produce a dated movement bridge, six-event journal cross-reference and an eviden
 
 The packet supplies no original customer invoice, billing address, tax specification, payment instruction, signed contract, bank statement or independent collection confirmation. Its PDF, workbook and JSON are derivatives of the same population, not three independent confirmations. Broader revenue recognition and allowance entries are outside this selected packet. Proposed fictional billing data and new workbook designs are not prerequisites for this exercise.
 
-[Return to the three exercises](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records)
+[Return to the three exercises](https://github.com/akaper275/SABLEHARBOR/wiki/Three-Exercises-Using-the-Existing-Records)

@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/runtime/README.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-models-and-services-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/runtime/README.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -33,7 +33,7 @@ the Alexandria hosting concept. Provider coordinates remain unverified regional
 constraints. The owned parcel is a 7.5-acre synthetic metric envelope, independently
 checked on the WGS84 ellipsoid.
 
-The [release record](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/releases/RUNTIME_ESTATE_RELEASES.md) pins the accepted
+The [release record](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/releases/RUNTIME_ESTATE_RELEASES.md) pins the accepted
 source and merge commits, checksums, CI and reproduction evidence. Later documentation
 and facility-atlas integration do not change the immutable v1.0.0 snapshot.
 
@@ -68,10 +68,10 @@ one continuous security seat. Qualified alternates and a roster still gate opera
 
 ## Design records
 
-- [Calculated capacity, engineering, finance and recovery register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/runtime/docs/MODEL_RESULTS.md)
-- [Contract baseline and schedules](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules)
-- [Runtime architecture and operational procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures)
-- [Assurance scope and evidence boundary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies)
+- [Calculated capacity, engineering, finance and recovery register](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/runtime/docs/MODEL_RESULTS.md)
+- [Contract baseline and schedules](https://github.com/akaper275/SABLEHARBOR/wiki/Proposed-Colocation-Agreement-and-Incorporated-Schedules)
+- [Runtime architecture and operational procedures](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures)
+- [Assurance scope and evidence boundary](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies)
 
 The controlled publications, integrated posting bridge and concept drawings are implemented. See `DISPOSITION.md` for the handover finding-by-finding scope and acceptance evidence; `readiness.json` contains the separately blocked external evidence gates. Selected platform versions, component-rated concepts and construction accounting reference cases remain synthetic design; actual qualification and execution are typed readiness gates.
 

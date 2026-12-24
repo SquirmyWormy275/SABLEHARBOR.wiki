@@ -1,21 +1,21 @@
 # Company history and The Crossing
 
-Sable Harbor began as a services-led mining-data and operating-consulting business. Its history follows the move to reusable software and, later, a broader portfolio of industrial and professional work. The [organizational history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Organizational-Lineage-20152026) brings that development together.
+Sable Harbor began as a services-led mining-data and operating-consulting business. Its history follows the move to reusable software and, later, a broader portfolio of industrial and professional work. The [organizational history](https://github.com/akaper275/SABLEHARBOR/wiki/Organizational-Lineage-20152026) brings that development together.
 
 | Period | What changed | Read more |
 |---|---|---|
-| 2016–2018 | Incorporated in Sacramento as a services-led mining-data and operating-consulting business; the reusable Foundry software begins in 2018. | [Corporate lore, sections 4 and 6](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
+| 2016–2018 | Incorporated in Sacramento as a services-led mining-data and operating-consulting business; the reusable Foundry software begins in 2018. | [Corporate lore, sections 4 and 6](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
 | 2019 | Customers seek continuing access to representations developed in engagements, while deployments remain highly dependent on specialists. | Lore section 6.5 |
-| 2020–2021 | COVID travel restrictions expose that dependency. The Crossing produces a remotely deployable workflow; Foundry Field becomes the commercial identity and is standardized in 2021. | Lore sections 6.6–6.7; [Foundry/Foundry Field distinction](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map) |
-| 2020–2022 | Klein's experimental outpost evolves into Willow; Emberline is a distinct coal-facing program. | [Research history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow), [Klein’s name and history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) |
-| 2021–2024 | Financing, Board membership and the CEO/Chair separation develop over time. | [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026), [current Board/capital record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
-| 2025–2026 | Cradle's reference work and the current business/management structure acquire their recorded scope. | [Cradle’s development](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [Headquarters and management](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) |
+| 2020–2021 | COVID travel restrictions expose that dependency. The Crossing produces a remotely deployable workflow; Foundry Field becomes the commercial identity and is standardized in 2021. | Lore sections 6.6–6.7; [Foundry/Foundry Field distinction](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map) |
+| 2020–2022 | Klein's experimental outpost evolves into Willow; Emberline is a distinct coal-facing program. | [Research history](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow), [Klein’s name and history](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Name-and-Historical-Identity) |
+| 2021–2024 | Financing, Board membership and the CEO/Chair separation develop over time. | [Board evolution](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Evolution-20162026), [current Board/capital record](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
+| 2025–2026 | Cradle's reference work and the current business/management structure acquire their recorded scope. | [Cradle’s development](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout), [Headquarters and management](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) |
 
 For a management case, compare one specific pre-Crossing dependency with the change in remote deployment, then identify which emergency exceptions should not become permanent authority. The archive's retrospective narrative is not a contemporaneous incident log or an audited historical financial series.
 
-Use the [history library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Library-History) for detail and [source authority guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) for conflicts. The personnel and location records provide the joining years, appointments and occupancy dates available for a particular period.
+Use the [history library](https://github.com/akaper275/SABLEHARBOR/wiki/Library-History) for detail and [source authority guide](https://github.com/akaper275/SABLEHARBOR/wiki/Sources-Formats-and-Reading-the-Archive) for conflicts. The personnel and location records provide the joining years, appointments and occupancy dates available for a particular period.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -23,10 +23,10 @@ Use the [history library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Li
 
 ## Related reading
 
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
-- [Klein, Emberline and Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
-- [Foundry Field](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field)
-- [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian)
+- [Founders, early colleagues and later people](https://github.com/akaper275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
+- [Klein, Emberline and Willow](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
+- [Foundry Field](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-Field)
+- [Atlas Meridian](https://github.com/akaper275/SABLEHARBOR/wiki/Atlas-Meridian)
 
 ## In-depth reading
 
@@ -34,13 +34,13 @@ Use the [history library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Li
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 4.1 Incorporation
 

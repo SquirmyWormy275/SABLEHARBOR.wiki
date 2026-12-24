@@ -4,14 +4,14 @@ Glasshouse and Wallaby were unsuccessful projects whose lessons shaped later wor
 
 | Project | Recorded outcome | Read more |
 |---|---|---|
-| Glasshouse | Underground machine vision works under controlled conditions but fails amid dust, moisture, condensation, glare and ordinary mine contamination. The project fails as designed. | [Corporate lore, section 8.2](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
-| Wallaby | An investigated tailings/process-residue opportunity is abandoned. Maeve's material-genealogy insight changes the later search method; it does not rescue Wallaby. | [Corporate lore, section 11.5](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [Cradle history, section 4](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle-Closeout) |
+| Glasshouse | Underground machine vision works under controlled conditions but fails amid dust, moisture, condensation, glare and ordinary mine contamination. The project fails as designed. | [Corporate lore, section 8.2](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon) |
+| Wallaby | An investigated tailings/process-residue opportunity is abandoned. Maeve's material-genealogy insight changes the later search method; it does not rescue Wallaby. | [Corporate lore, section 11.5](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon), [Cradle history, section 4](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle-Closeout) |
 
-A useful case question is which physical assumption invalidated the original design or sampling plan, what evidence revealed it, and which later procedure changed. Read the [Willow business page](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow) and [Cradle host interfaces](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) for the surviving work.
+A useful case question is which physical assumption invalidated the original design or sampling plan, what evidence revealed it, and which later procedure changed. Read the [Willow business page](https://github.com/akaper275/SABLEHARBOR/wiki/Willow) and [Cradle host interfaces](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-S-External-Hosts) for the surviving work.
 
-The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) records the location evidence available for these projects. For abandoned property opportunities, see [acquisition history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities).
+The [facility coverage matrix](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Coverage-Matrix) records the location evidence available for these projects. For abandoned property opportunities, see [acquisition history](https://github.com/akaper275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities).
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -19,10 +19,10 @@ The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wi
 
 ## Related reading
 
-- [Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow)
-- [Project Cradle](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle)
-- [Klein, Emberline and Willow](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
-- [Abandoned acquisition opportunities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities)
+- [Willow](https://github.com/akaper275/SABLEHARBOR/wiki/Willow)
+- [Project Cradle](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle)
+- [Klein, Emberline and Willow](https://github.com/akaper275/SABLEHARBOR/wiki/Klein-Emberline-and-Willow)
+- [Abandoned acquisition opportunities](https://github.com/akaper275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities)
 
 ## In-depth reading
 
@@ -30,13 +30,13 @@ The [facility coverage matrix](https://github.com/SquirmyWormy275/SABLEHARBOR/wi
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE LORE CANON
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md)
 
 ### 8.1 The 2023 inventory
 

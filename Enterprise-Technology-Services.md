@@ -1,8 +1,8 @@
 # Enterprise Technology Services
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 Technology Services runs employee technology, shared platforms, developer systems, compute infrastructure and reliability services. Product engineering belongs to the businesses that build the products. Shared identity, security and delegated authority support the work across both.
 
@@ -28,27 +28,27 @@ The runtime records describe the accepted design and its implementation dependen
 
 ## Documents
 
-- [Technology doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
-- [Controlled technology publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
-- [Service register and requirements](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
-- [September 10 operating-model package](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/enterprise/services/history/operating-model-2026-09-10/README.md) — Exact historical synthetic comparison and source ZIP; later runtime decisions control.
-- [Runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
-- [Architecture and procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
+- [Technology doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) — Read the seven technology capability areas and autonomy/security boundaries.
+- [Controlled technology publication](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/publications/SH-ITS-001_v1.0.0.pdf) — Reader edition.
+- [Service register and requirements](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) — Services, workload requirements, dependencies and cost comparison.
+- [September 10 operating-model package](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/enterprise/services/history/operating-model-2026-09-10/README.md) — Exact historical synthetic comparison and source ZIP; later runtime decisions control.
+- [Runtime estate](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) — Accepted synthetic runtime design, hosting, finance and recovery records.
+- [Architecture and procedures](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Architecture-and-Operating-Procedures) — Runtime design and operational reference procedures.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Capabilities) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-technology-capabilities.png)
+[![Enterprise Technology Services — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-technology-capabilities.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-technology-capabilities.png)
 
 ## Related reading
 
-- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
-- [Alexandria institutional environment](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Alexandria)
-- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
-- [Continuity and crisis responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
+- [Enterprise security capability](https://github.com/akaper275/SABLEHARBOR/wiki/Security)
+- [Alexandria institutional environment](https://github.com/akaper275/SABLEHARBOR/wiki/Alexandria)
+- [Procurement and vendor support](https://github.com/akaper275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
+- [Continuity and crisis responsibilities](https://github.com/akaper275/SABLEHARBOR/wiki/Continuity-and-Crisis-Responsibilities)
 
 <details>
 <summary>About this article</summary>
@@ -64,13 +64,13 @@ The runtime records describe the accepted design and its implementation dependen
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — ENTERPRISE TECHNOLOGY SERVICES DOCTRINE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services-Doctrine) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/ENTERPRISE_TECHNOLOGY_SERVICES_DOCTRINE.md)
 
 **Document ID:** `SH-ITS-001` | **Version:** 1.0.0 | **Effective:** September 3, 2026 | **State:** LOCKED
 **Owner:** Enterprise Technology Services | **Controlling source:** `../canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md`

@@ -1,6 +1,6 @@
 # Identity and collateral
 
-[Library](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Document-Library) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files) · [Company index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home)
+[Library](https://github.com/akaper275/SABLEHARBOR/wiki/Document-Library) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files) · [Company index](https://github.com/akaper275/SABLEHARBOR/wiki/Home)
 
 Browse the documents below, grouped by folder. Earlier editions remain available alongside current records. Where a formatted PDF has been verified against its source, the two are linked together.
 
@@ -21,46 +21,46 @@ Browse the documents below, grouped by folder. Earlier editions remain available
 
 ## `assets/brand`
 
-- [Sable Harbor Brand Standards](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/BRAND_STANDARDS.md) — MD
-- [Font Provenance](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/FONT_PROVENANCE.md) — MD
-- [Klein — approved historical identity](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/KLEIN_IDENTITY.md) — MD
-- [Brand Manifest Scope](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/MANIFEST_SCOPE.md) — MD
-- [Sable Harbor Logo System — v0.1.0](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Logo-System-V0.1.0) — MD
-- [Logo Package Validation](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/VALIDATION.md) — MD
+- [Sable Harbor Brand Standards](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/BRAND_STANDARDS.md) — MD
+- [Font Provenance](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/FONT_PROVENANCE.md) — MD
+- [Klein — approved historical identity](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/KLEIN_IDENTITY.md) — MD
+- [Brand Manifest Scope](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/MANIFEST_SCOPE.md) — MD
+- [Sable Harbor Logo System — v0.1.0](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Logo-System-V0.1.0) — MD
+- [Logo Package Validation](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/VALIDATION.md) — MD
 
 ## `assets/brand/collateral`
 
-- [Sable Harbor Corporate Collateral](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/README.md) — MD
+- [Sable Harbor Corporate Collateral](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/README.md) — MD
 
 ## `assets/brand/collateral/guides`
 
-- [sable-harbor-brand-standards-v0.2.0](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/guides/sable-harbor-brand-standards-v0.2.0.pdf) — PDF
+- [sable-harbor-brand-standards-v0.2.0](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/guides/sable-harbor-brand-standards-v0.2.0.pdf) — PDF
 
 ## `assets/brand/collateral/letterhead`
 
-- [sable-harbor-letterhead-a4](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/letterhead/sable-harbor-letterhead-a4.pdf) — PDF
-- [sable-harbor-letterhead-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/letterhead/sable-harbor-letterhead-us-letter.pdf) — PDF
+- [sable-harbor-letterhead-a4](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/letterhead/sable-harbor-letterhead-a4.pdf) — PDF
+- [sable-harbor-letterhead-us-letter](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/letterhead/sable-harbor-letterhead-us-letter.pdf) — PDF
 
 ## `assets/brand/collateral/letterhead/business-lines`
 
-- [Business-line letterhead working templates](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/letterhead/business-lines/README.md) — MD
+- [Business-line letterhead working templates](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/letterhead/business-lines/README.md) — MD
 
 ## `assets/brand/collateral/memo`
 
-- [sable-harbor-memorandum-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/memo/sable-harbor-memorandum-us-letter.pdf) — PDF
+- [sable-harbor-memorandum-us-letter](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/memo/sable-harbor-memorandum-us-letter.pdf) — PDF
 
 ## `assets/brand/collateral/report`
 
-- [sable-harbor-report-cover-a4](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/report/sable-harbor-report-cover-a4.pdf) — PDF
-- [sable-harbor-report-cover-us-letter](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/collateral/report/sable-harbor-report-cover-us-letter.pdf) — PDF
+- [sable-harbor-report-cover-a4](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/report/sable-harbor-report-cover-a4.pdf) — PDF
+- [sable-harbor-report-cover-us-letter](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/collateral/report/sable-harbor-report-cover-us-letter.pdf) — PDF
 
 ## `assets/brand/history/advisory-proposal-2026-09-09`
 
-- [Advisory visual and letterhead proposal, September 9, 2026](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/history/advisory-proposal-2026-09-09/README.md) — MD
-- [Sable Harbor Advisory logo and letterhead](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/history/advisory-proposal-2026-09-09/SOURCE_README.md) — MD
-- [Sable-Harbor-Advisory-Letterhead-Print-Packaged](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/history/advisory-proposal-2026-09-09/Sable-Harbor-Advisory-Letterhead-Print-Packaged.pdf) — PDF
-- [Sable-Harbor-Advisory-Letterhead-Print-Standalone](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/history/advisory-proposal-2026-09-09/Sable-Harbor-Advisory-Letterhead-Print-Standalone.pdf) — PDF
+- [Advisory visual and letterhead proposal, September 9, 2026](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/history/advisory-proposal-2026-09-09/README.md) — MD
+- [Sable Harbor Advisory logo and letterhead](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/history/advisory-proposal-2026-09-09/SOURCE_README.md) — MD
+- [Sable-Harbor-Advisory-Letterhead-Print-Packaged](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/history/advisory-proposal-2026-09-09/Sable-Harbor-Advisory-Letterhead-Print-Packaged.pdf) — PDF
+- [Sable-Harbor-Advisory-Letterhead-Print-Standalone](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/history/advisory-proposal-2026-09-09/Sable-Harbor-Advisory-Letterhead-Print-Standalone.pdf) — PDF
 
 ## `assets/brand/history/emberline/2026-09-07`
 
-- [Emberline — superseded artwork](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/history/emberline/2026-09-07/README.md) — MD
+- [Emberline — superseded artwork](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/history/emberline/2026-09-07/README.md) — MD

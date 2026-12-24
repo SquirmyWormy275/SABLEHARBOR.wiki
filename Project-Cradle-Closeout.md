@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CRADLE_CLOSEOUT_2026-09-06.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Canon-and-decisions-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CRADLE_CLOSEOUT_2026-09-06.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -259,8 +259,8 @@ Remaining enterprise-wide implementation or governance work must not be relabele
 
 ## Kelly Gang Mining visual identity — September 7
 
-The [KGM-VIS-001 artwork decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) locks the owner-selected Ned Kelly/two-pickaxe logo for the existing Stream 17 host operator. It changes no company relationship, host authority, recovery right or financial assumption in this closeout.
+The [KGM-VIS-001 artwork decision](https://github.com/akaper275/SABLEHARBOR/wiki/Kelly-Gang-Mining-Approved-Visual-Identity) locks the owner-selected Ned Kelly/two-pickaxe logo for the existing Stream 17 host operator. It changes no company relationship, host authority, recovery right or financial assumption in this closeout.
 
 ## Demotte naming and artwork — September 7
 
-[DEM-RS-001](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity) replaces the former Morrow Run company name with Demotte Reclamation Services as an editorial correction and records the owner-directed logo. This version incorporates that naming decision; all host, recovery, financial and operating boundaries remain unchanged.
+[DEM-RS-001](https://github.com/akaper275/SABLEHARBOR/wiki/Demotte-Reclamation-Services-Name-and-Visual-Identity) replaces the former Morrow Run company name with Demotte Reclamation Services as an editorial correction and records the owner-directed logo. This version incorporates that naming decision; all host, recovery, financial and operating boundaries remain unchanged.

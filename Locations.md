@@ -1,6 +1,6 @@
 # Locations and facilities
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Maps and floor plans](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) · [Agent environment](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/environments/enterprise/README.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Maps and floor plans](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) · [Agent environment](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/environments/enterprise/README.md)
 
 Sable Harbor's main operating base is Sacramento. Its businesses also use regional offices, industrial facilities, customer sites and external hosting providers. This directory describes the current setting; individual drawings show their own edition and whether they are studies, proposals or occupied accommodation.
 
@@ -30,10 +30,10 @@ Foundry Field works across Reno, Sacramento and customer sites. Atlas Meridian w
 
 | Business or facility | Location and purpose |
 |---|---|
-| [Pale Sun / Red Wash](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash) | The Red Wash uranium mine is in the Great Divide Basin / Red Desert, north of Wamsutter in Sweetwater County, Wyoming. This is Pale Sun's mining operation. |
-| [American Resource Utility / BS&T](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/American-Resource-Utility) | Taylor, Wamsutter and Rawlins, Wyoming, with the individual terminals, warehouses and railway facilities shown in the industrial maps. |
-| [Willow / the Fort](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow) | Hazelwood, Pittsburgh, Pennsylvania. The research compound includes the Big Shed, Small Shed, White Shed and outdoor Museum. |
-| [Cradle / Bedford](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Project-Cradle) | The Fairmont / White Hall area of West Virginia. Bedford supports research, development, assembly and intermediate upgrading on a selected 15.27-acre fictional redevelopment site. |
+| [Pale Sun / Red Wash](https://github.com/akaper275/SABLEHARBOR/wiki/Pale-Sun-and-Red-Wash) | The Red Wash uranium mine is in the Great Divide Basin / Red Desert, north of Wamsutter in Sweetwater County, Wyoming. This is Pale Sun's mining operation. |
+| [American Resource Utility / BS&T](https://github.com/akaper275/SABLEHARBOR/wiki/American-Resource-Utility) | Taylor, Wamsutter and Rawlins, Wyoming, with the individual terminals, warehouses and railway facilities shown in the industrial maps. |
+| [Willow / the Fort](https://github.com/akaper275/SABLEHARBOR/wiki/Willow) | Hazelwood, Pittsburgh, Pennsylvania. The research compound includes the Big Shed, Small Shed, White Shed and outdoor Museum. |
+| [Cradle / Bedford](https://github.com/akaper275/SABLEHARBOR/wiki/Project-Cradle) | The Fairmont / White Hall area of West Virginia. Bedford supports research, development, assembly and intermediate upgrading on a selected 15.27-acre fictional redevelopment site. |
 | Cradle's external hosts | Kelly Gang Mining hosts Stream 17 in Tasmania; Demotte Reclamation Services hosts the separate mine-water recovery deployment in north-central West Virginia. These are host operations, not Sable Harbor-owned mines or treatment companies. |
 
 Red Wash is road-served; it has no mine railway spur. Uranium transport remains subject to its custody and release requirements.
@@ -42,21 +42,21 @@ Red Wash is road-served; it has no mine railway spur. Uranium transport remains 
 
 Switch Tahoe-Reno is the selected primary hosting provider; IDACORE Boise is the selected independent recovery provider. Selection is not evidence that contracts were executed or the services went live.
 
-The owned Northern Nevada data-center project is at acquired-land and preconstruction stage. Proposed building plans do not depict a completed or commissioned facility. See the [runtime estate guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) for the implementation record.
+The owned Northern Nevada data-center project is at acquired-land and preconstruction stage. Proposed building plans do not depict a completed or commissioned facility. See the [runtime estate guide](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) for the implementation record.
 
 ## Open a map or plan
 
-The [facility index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
+The [facility index](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) links the individual site, building and floor drawings. The [geographic guide](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Geospatial-Framework) provides the GeoPackage, QGIS project and map collections. Open the [interactive atlas](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/index.html) locally in a browser; GitHub displays its source rather than running it.
 
-Some older chart and map editions predate the current location decisions. A known city or operating site should not be read as unknown merely because a street address, historical lease date or standalone office was never specified. The [location notes and decision history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions#locations) identify those distinctions, including the difference between Red Wash's established mine location and Pale Sun's separately unrecorded office.
+Some older chart and map editions predate the current location decisions. A known city or operating site should not be read as unknown merely because a street address, historical lease date or standalone office was never specified. The [location notes and decision history](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions#locations) identify those distinctions, including the difference between Red Wash's established mine location and Pale Sun's separately unrecorded office.
 
-The [September 5 geographic foundation and addendum](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/history/foundation-addendum-2026-09-05/README.md)
+The [September 5 geographic foundation and addendum](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/history/foundation-addendum-2026-09-05/README.md)
 retain the earlier map conflict and its subsequent correction as historical
 source packages. They do not replace the current locations above.
 
-The [v1.5.0 preview-stage index](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/history/v1.5.0-previews-2026-10-03/README.md) preserves later unaccepted geographic package and rail-history corrections. The accepted v1.5.0 release and current location decisions remain controlling.
+The [v1.5.0 preview-stage index](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/history/v1.5.0-previews-2026-10-03/README.md) preserves later unaccepted geographic package and rail-history corrections. The accepted v1.5.0 release and current location decisions remain controlling.
 
-The [September 11 office estate review](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/facilities/history/office-estate-review-2026-09-11/README.md)
+The [September 11 office estate review](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/facilities/history/office-estate-review-2026-09-11/README.md)
 is an earlier recovered planning draft. Its proposed accommodations, capacity
 cases and ten queued decisions remain historical; the three missing companion
 files are listed in its source manifest. It does not amend the current locations.

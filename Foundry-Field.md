@@ -1,8 +1,8 @@
 # Foundry Field
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Businesses](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/foundry-field__reverse-horizontal.png" alt="Foundry Field logo" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/foundry-field__reverse-horizontal.png" alt="Foundry Field logo" width="360">
 
 Foundry Field is software for production tracking, maintenance, reconciliations and operating exceptions. Foundry supplies the underlying representation of records, relationships, provenance and authority. Foundry Field packages that capability for customer operating work.
 
@@ -23,56 +23,56 @@ Foundry Field is software for production tracking, maintenance, reconciliations 
 
 ## Start here
 
-[Business dossier](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field-Current-Business-Dossier) · [Dossier PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/publications/SH-BIZ-FOUNDRY-FIELD-001_v1.1.0.pdf)
+[Business dossier](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-Field-Current-Business-Dossier) · [Dossier PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/publications/SH-BIZ-FOUNDRY-FIELD-001_v1.1.0.pdf)
 
-Foundry Field is recorded on the parent’s SHI books. Its team uses shared offices in Reno and Sacramento, alongside customer-embedded and mobile field work. The Sacramento product-floor drawing is a fit-out proposal, not an additional completed facility. See the [location directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Locations) for the current working bases.
+Foundry Field is recorded on the parent’s SHI books. Its team uses shared offices in Reno and Sacramento, alongside customer-embedded and mobile field work. The Sacramento product-floor drawing is a fit-out proposal, not an additional completed facility. See the [location directory](https://github.com/akaper275/SABLEHARBOR/wiki/Locations) for the current working bases.
 
 ## Organization and people
 
-[![Foundry Field organization chart](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/foundry-field.png)](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record)
+[![Foundry Field organization chart](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/foundry-field.png)](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record)
 
-[Chart and text roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record).
+[Chart and text roster](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Record).
 
-[Named people and recorded roles](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery).
+[Named people and recorded roles](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Customer-Delivery).
 
 ## Operating, legal and control records
 
 | Open | What you will find |
 |---|---|
-| [Product and authority](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map) | Understand the distinction between the substrate and deployable product, and between information and operating authority. |
-| [Product responsibilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field) | Read the documented architecture, deployment and customer-delivery responsibilities. |
-| [Business controls](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) | Find the evidence expected at contract, acceptance, support and billing boundaries. |
+| [Product and authority](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map) | Understand the distinction between the substrate and deployable product, and between information and operating authority. |
+| [Product responsibilities](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field) | Read the documented architecture, deployment and customer-delivery responsibilities. |
+| [Business controls](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) | Find the evidence expected at contract, acceptance, support and billing boundaries. |
 
 ## Finance and accounting practice
 
 <a id="what-remains-unknown"></a>
 
-The [September 13 billing decision](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/FOUNDRY_FIELD_BILLING_ADOPTION_2026-09-13.md) adopts the billing terms. FF-003 describes a January 2027 conditional forecast; the customer records show the transactions recorded for each case.
+The [September 13 billing decision](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/FOUNDRY_FIELD_BILLING_ADOPTION_2026-09-13.md) adopts the billing terms. FF-003 describes a January 2027 conditional forecast; the customer records show the transactions recorded for each case.
 
 Compare deployment acceptance with deployment revenue; then compare subscription service periods, advance billing, deferred revenue and collections. The unit package includes contracts, subscription events, invoices, renewal/churn and capacity evidence.
 
-1. Read the [business-finance release index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
+1. Read the [business-finance release index](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Finance-Releases) and download its indexed ZIP.
 2. Open `units/foundry-field/audit.xlsx` in the extracted release. Its `README.md` explains the unit scope. The matching CSV and SQLite extracts contain the same records; SQL is optional.
-3. Read the [unit evidence guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
+3. Read the [unit evidence guide](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) before choosing samples. Select scenario and period together, and distinguish retained 2026 reconstruction from conditional 2027–2031 forecasts.
 
-The [finance model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
+The [finance model guide](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) explains generation, reconciliation and limits. The workbook records the selected scenario and its assumptions.
 
 ## Places and plans
 
 | Open | What you will find |
 |---|---|
-| [Proposed product floor](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/facilities/SH-MAP-SAC-025.pdf) | Open the Sacramento product-engineering/deployment floor proposal. |
+| [Proposed product floor](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/facilities/SH-MAP-SAC-025.pdf) | Open the Sacramento product-engineering/deployment floor proposal. |
 
-Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
+Use the [complete facility artifact index](https://github.com/akaper275/SABLEHARBOR/wiki/Facility-Atlas-Artifact-Index-R02-and-V0.2.0) for independently saved maps and floor plans, or open the [interactive atlas](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/geospatial/maps/index.html) locally in a browser. GitHub displays the linked Markdown and images directly; it does not execute the atlas HTML.
 
 ## Related reading
 
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
-- [Atlas Meridian](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Atlas-Meridian)
+- [Enterprise Technology Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Company history and The Crossing](https://github.com/akaper275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
+- [Atlas Meridian](https://github.com/akaper275/SABLEHARBOR/wiki/Atlas-Meridian)
 
-[Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
+[Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Business dossiers](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Lines) · [Company charts](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Organization-Charts)
 
 ## In-depth reading
 
@@ -80,13 +80,13 @@ Use the [complete facility artifact index](https://github.com/SquirmyWormy275/SA
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Foundry Field — current business dossier
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-Field-Current-Business-Dossier) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/FOUNDRY_FIELD.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-Field-Current-Business-Dossier) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/FOUNDRY_FIELD.md)
 
 **Document ID:** `SH-BIZ-FOUNDRY-FIELD-001`
 **Version:** 1.1.0
@@ -120,11 +120,11 @@ Customer and contract master; order and performance obligations; deployment acce
 
 Priority failure modes: Premature recognition before acceptance; a support promise exceeding capacity; cross-selling counted twice; restricted operational data copied into demonstrations; configuration drift.
 
-The [local control and interface register](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
+The [local control and interface register](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Finance-and-Alexandria-Interfaces) connects owner roles, evidence populations and existing CCF controls. Listed evidence requirements are not assertions that real controls operated.
 
 ### Executable financial evidence
 
-The [business-driven successor](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
+The [business-driven successor](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Driven-Enterprise-Finance-Successor) now implements the current operating model and produces this unit's reconciled CSV, SQLite and audit workbook package. The [financial design](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/finance/BUSINESS_DRIVEN_SUCCESSOR_2026-09-09.md) and [export contract](https://github.com/akaper275/SABLEHARBOR/wiki/Current-Business-Unit-Evidence-Export-Contract) identify source events, preserved industrial references, scenario assumptions and remaining granularity. New Core economics begin in 2027; retained 2026 calibration remains explicit. Treasury schedules identify unfunded payment requests.
 
 ### Remaining boundaries
 
@@ -134,8 +134,8 @@ Numerical successor assumptions remain publicly synthetic and separately version
 
 ### Controlling sources
 
-- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
-- [FOUNDRY_AND_FOUNDRY_FIELD.md](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map)
+- [SABLE_HARBOR_CORPORATE_LORE_CANON_v0.3.1.md](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Lore-Canon)
+- [FOUNDRY_AND_FOUNDRY_FIELD.md](https://github.com/akaper275/SABLEHARBOR/wiki/Foundry-and-Foundry-Field-Organization-Map)
 
 </details>
 <!-- supporting-records:end -->

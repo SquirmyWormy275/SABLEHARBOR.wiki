@@ -1,4 +1,4 @@
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Reading room](https://github.com/akaper275/SABLEHARBOR/wiki/Reading) · [Topic](https://github.com/akaper275/SABLEHARBOR/wiki/Governance-and-authority-Reading-Room) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/ENTERPRISE_AUTHORITY_CAPITAL_AND_EXECUTIVE_RHYTHM.md)
 
 Full text from the published repository snapshot. The document retains its original date and status.
 
@@ -124,7 +124,7 @@ Acquisitions have three legitimate paths: integrate into an existing business; o
 
 ## 9. Management-system boundary
 
-The [Sable Harbor Management System](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) is now LOCKED under the September 3 closeout. It supplies the ten-principle management doctrine beneath this authority architecture. The earlier next-workstream description is superseded; issue #87 is closed.
+The [Sable Harbor Management System](https://github.com/akaper275/SABLEHARBOR/wiki/Sable-Harbor-Management-System-Shms) is now LOCKED under the September 3 closeout. It supplies the ten-principle management doctrine beneath this authority architecture. The earlier next-workstream description is superseded; issue #87 is closed.
 
 ## 10. Deferred topics
 

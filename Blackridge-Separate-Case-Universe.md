@@ -1,21 +1,21 @@
 # Blackridge — separate case universe
 
-Blackridge is a separate case, not a Sable Harbor subsidiary. Its 2015 mine/enterprise records, accounting assumptions and scenario period stay separate from Sable Harbor's company history and books. The [boundary record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) controls that separation.
+Blackridge is a separate case, not a Sable Harbor subsidiary. Its 2015 mine/enterprise records, accounting assumptions and scenario period stay separate from Sable Harbor's company history and books. The [boundary record](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) controls that separation.
 
 | Reader task | Open |
 |---|---|
-| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
-| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
-| Understand accounting and model scope | [Accounting policies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies), [financial model guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) |
-| Query the small committed starting database | [m00 SQLite](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
-| Build the larger 2015 data population | [Blackridge build instructions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Enterprise-Data-Foundation-V0.1.0) |
-| Understand dated evidence access | [Snapshot guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide) |
+| Inspect the existing human-facing workbook | [Blackridge master tracker XLSX](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/blackridge/data/public/workbooks/BLACKRIDGE_MASTER_TRACKER_v0.1.0.xlsx) |
+| Review workbook rendering evidence | [Saved workbook preview PDF](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/blackridge/reports/workbook_previews/BLACKRIDGE_WORKBOOK_RENDER_PREVIEWS.pdf), [workbook QA report](https://github.com/akaper275/SABLEHARBOR/wiki/Workbook-Qa-Report) |
+| Understand accounting and model scope | [Accounting policies](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Provisional-Accounting-Policies), [financial model guide](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) |
+| Query the small committed starting database | [m00 SQLite](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/blackridge/data/public/databases/blackridge_m00_v0.1.0.sqlite3) |
+| Build the larger 2015 data population | [Blackridge build instructions](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Enterprise-Data-Foundation-V0.1.0) |
+| Understand dated evidence access | [Snapshot guide](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Case-Snapshot-Guide) |
 
-Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
+Download the workbook to open it in a spreadsheet application. The full-profile database named in the [data manifest](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/blackridge/data/public/manifests/DATA_MANIFEST.json) is not the committed m00 database. Use the documented generation/export commands for the full profile; do not treat a manifest path as a delivered download or replace it with the smaller database while claiming the same population.
 
 The workbook is a generated interface and the case database is its own structured source. A workbook row or preview is not an independently obtained mine record. Keep profile, seed, period and dataset version with any analysis. The build guide and data manifest identify the available profiles and their assumptions.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -23,10 +23,10 @@ The workbook is a generated interface and the case database is its own structure
 
 ## Related reading
 
-- [Company history and The Crossing](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
-- [Finance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Finance)
-- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
+- [Company history and The Crossing](https://github.com/akaper275/SABLEHARBOR/wiki/Company-History-and-the-Crossing)
+- [Finance](https://github.com/akaper275/SABLEHARBOR/wiki/Finance)
+- [Internal Audit](https://github.com/akaper275/SABLEHARBOR/wiki/Internal-Audit)
+- [Founders, early colleagues and later people](https://github.com/akaper275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
 
 ## In-depth reading
 
@@ -34,13 +34,13 @@ The workbook is a generated interface and the case database is its own structure
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Blackridge Financial Model Guide
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Financial-Model-Guide) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/blackridge/docs/accounting/BLACKRIDGE_FINANCIAL_MODEL_GUIDE.md)
 
 Monthly revenue and operating costs arise from deterministic activity drivers and post as balanced
 double-entry journals. Four statement surfaces are populated for all twelve months. Phase 4's

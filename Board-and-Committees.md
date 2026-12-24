@@ -1,8 +1,8 @@
 # Board and committees
 
-<img src="https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
+<img src="https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/sable-harbor__reverse-horizontal.png" alt="Sable Harbor approved identity" width="360">
 
-[Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [Departments](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 The Board appoints senior leadership, oversees management and approves commitments reserved to it. Its five committees cover audit, finance, technology and operations, compensation, and governance. Management runs the businesses; committees examine the work and challenge the decisions within their charters.
 
@@ -28,27 +28,27 @@ The charters describe each committee’s responsibilities. Dated minutes and con
 
 ## Documents
 
-- [Current Board and capital governance](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) — Read the current membership and governance rules before older financing proposals.
-- [Five committee charters](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committee-Charters) — Find each committee’s remit and authority.
-- [Board minutes and written consents](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Approval-Records) — Read the dated financing, committee and institutional ratification records.
-- [Board evolution](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Evolution-20162026) — Follow changes between 2016 and 2026.
-- [Board publication](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
-- [Board and committee register](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
+- [Current Board and capital governance](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance) — Read the current membership and governance rules before older financing proposals.
+- [Five committee charters](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Committee-Charters) — Find each committee’s remit and authority.
+- [Board minutes and written consents](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Approval-Records) — Read the dated financing, committee and institutional ratification records.
+- [Board evolution](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Evolution-20162026) — Follow changes between 2016 and 2026.
+- [Board publication](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/publications/SH-GOV-BOARD-001_v1.0.1.pdf) — Download the controlled reader edition.
+- [Board and committee register](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/structured/board_and_committees.json) — Inspect the structured counterpart to the governance sources.
 
 <a id="organization-and-identity"></a>
 
 ## Organization
 
-[Organization chart and roster](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
+[Organization chart and roster](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Committees) · [Complete chart book](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/Sable-Harbor-Organization-Charts.pdf).
 
-[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/SquirmyWormy275/SABLEHARBOR/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/organization/assets/current/corporate-board-committees.png)
+[![Board and committees — shared organization chart, first page](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.png)](https://raw.githubusercontent.com/akaper275/SABLEHARBOR/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/organization/assets/current/corporate-board-committees.png)
 
 ## Related reading
 
-- [Office of the CEO](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-CEO)
-- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary)
-- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
+- [Office of the CEO](https://github.com/akaper275/SABLEHARBOR/wiki/Office-of-the-CEO)
+- [Corporate Secretary](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Secretary)
+- [Internal Audit](https://github.com/akaper275/SABLEHARBOR/wiki/Internal-Audit)
+- [Founders, early colleagues and later people](https://github.com/akaper275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
 
 <details>
 <summary>About this article</summary>
@@ -64,13 +64,13 @@ The charters describe each committee’s responsibilities. Dated minutes and con
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — BOARD AND CAPITAL GOVERNANCE
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/governance/BOARD_AND_CAPITAL_GOVERNANCE_v1.0.1.md)
 
 **Document ID:** `SH-GOV-BOARD-001`
 **Version:** 1.0.1 | **Effective:** September 2, 2026 | **Revised:** September 6, 2026 | **State:** LOCKED
@@ -78,7 +78,7 @@ Original source text follows. Read each record's date and any later replacement 
 **Structured record:** `structured/board_and_committees.json`
 **Related:** board evolution, committee charters, financing | **Cross-reference:** `BOARD_EVOLUTION_2016_2026.md`; `GOVERNANCE_CONSTITUTION.md`
 
-**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
+**Revision authority:** [September 6 canon closeout, CLOSE-001](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/DECISION_REGISTER_ADDENDUM_2026-09-06_CLOSEOUT.md#close-001---daniel-mercer).
 Version 1.0.1 reconciles the founder's name following the repository owner's explicit approval.
 The original September 2 effective date and board approval history are retained; this editorial
 revision does not assert a new board meeting or change any director or committee appointment.
@@ -136,7 +136,7 @@ Terms are genuinely balanced: no founder dictatorship, investor control, ordinar
 
 Each committee supports the board and does not displace lawful board or management authority. Committee chairs control agendas and report material conclusions and dissent. Investor-appointed directors act for Sable Harbor, disclose conflicts, and recuse where appropriate.
 
-Formal separately controlled charters are published under [`committees/`](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-Committee-Charters); the summaries below reconcile to those instruments.
+Formal separately controlled charters are published under [`committees/`](https://github.com/akaper275/SABLEHARBOR/wiki/Board-Committee-Charters); the summaries below reconcile to those instruments.
 
 #### Audit & Compliance
 

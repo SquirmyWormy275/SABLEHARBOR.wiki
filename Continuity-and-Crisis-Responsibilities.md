@@ -1,20 +1,20 @@
 # Continuity and crisis responsibilities
 
-Continuity work brings together corporate governance, technology recovery, facilities and independent review. The Corporate Secretary coordinates the governance work within OGC and ESS; operating teams carry out their recovery responsibilities. The [headquarters record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) describes those roles.
+Continuity work brings together corporate governance, technology recovery, facilities and independent review. The Corporate Secretary coordinates the governance work within OGC and ESS; operating teams carry out their recovery responsibilities. The [headquarters record](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) describes those roles.
 
 | Question | Start here |
 |---|---|
-| Who coordinates crisis governance and formal records? | [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary), [General Counsel](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Office-of-the-General-Counsel) |
-| Where are technology recovery responsibilities and dependencies documented? | [Technology](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services), [runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation), [assurance scope](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
-| Where are workplace and physical-security dependencies? | [Facilities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Facilities-and-Workplace-Services), [Security](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security), [service dependencies](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) |
-| How can a reader examine a failed or incomplete recovery exercise? | [Control-testing procedures](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Preparation-Procedures), [Assessment workbench](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) |
-| How is independent assurance kept separate from management? | [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit), [ESS/independence doctrine](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) |
+| Who coordinates crisis governance and formal records? | [Corporate Secretary](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Secretary), [General Counsel](https://github.com/akaper275/SABLEHARBOR/wiki/Office-of-the-General-Counsel) |
+| Where are technology recovery responsibilities and dependencies documented? | [Technology](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services), [runtime estate](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Estate-Implementation), [assurance scope](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Assurance-Scope-and-Evidence-Dependencies) |
+| Where are workplace and physical-security dependencies? | [Facilities](https://github.com/akaper275/SABLEHARBOR/wiki/Facilities-and-Workplace-Services), [Security](https://github.com/akaper275/SABLEHARBOR/wiki/Security), [service dependencies](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies) |
+| How can a reader examine a failed or incomplete recovery exercise? | [Control-testing procedures](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Preparation-Procedures), [Assessment workbench](https://github.com/akaper275/SABLEHARBOR/wiki/CCF-Assessment-and-Framework-Delta-Workbench) |
+| How is independent assurance kept separate from management? | [Internal Audit](https://github.com/akaper275/SABLEHARBOR/wiki/Internal-Audit), [ESS/independence doctrine](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Support-Services-and-Independence-Doctrine) |
 
 A useful exercise follows one service dependency, the stated recovery requirement, the evidence actually available, and the responsible review path. Record missing evidence separately from a test failure. A successful synthetic restore does not establish enterprise-wide operating effectiveness, and planning capacity does not prove that a provider contract or deployment exists.
 
-The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Audit) connects the recovery exercises with the wider control-testing and assessment tools.
+The [audit practice guide](https://github.com/akaper275/SABLEHARBOR/wiki/Audit) connects the recovery exercises with the wider control-testing and assessment tools.
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -22,10 +22,10 @@ The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/A
 
 ## Related reading
 
-- [Corporate Secretary](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Secretary)
-- [Enterprise Technology Services](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
-- [Enterprise security capability](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Security)
-- [Internal Audit](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Internal-Audit)
+- [Corporate Secretary](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Secretary)
+- [Enterprise Technology Services](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Technology-Services)
+- [Enterprise security capability](https://github.com/akaper275/SABLEHARBOR/wiki/Security)
+- [Internal Audit](https://github.com/akaper275/SABLEHARBOR/wiki/Internal-Audit)
 
 ## In-depth reading
 
@@ -33,13 +33,13 @@ The [audit practice guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/A
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: SABLE HARBOR — CORPORATE HEADQUARTERS CLOSEOUT
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Corporate-Headquarters-Closeout) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/canon/CORPORATE_HEADQUARTERS_CLOSEOUT_2026-09-03.md)
 
 ### 3. OGC doctrine
 

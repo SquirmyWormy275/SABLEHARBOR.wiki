@@ -1,20 +1,20 @@
 # Other external and personal relationships
 
-Sable Harbor’s history includes former colleagues’ businesses, transaction counterparties, investors and suppliers. The relationships below explain how each connects to the company. The [relationship guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) provides the supporting detail.
+Sable Harbor’s history includes former colleagues’ businesses, transaction counterparties, investors and suppliers. The relationships below explain how each connects to the company. The [relationship guide](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) provides the supporting detail.
 
 | Subject | Relationship | Read and inspect |
 |---|---|---|
-| Quality Forest Communications | Eli Hoberg’s earlier forestry-communications company, recorded as part of his history. | [Willow/Klein history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity), [logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/quality-forest-communications__primary-horizontal.png) |
-| Northstar Minerals, Inc. | External Wyoming Red Wash seller led by Henry Norwood; separate from the ARU sale. | [Red Wash transaction history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Record), [identity decision](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Northstar-Minerals-Inc.-Approved-Visual-Identity), [logo](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/assets/brand/logos/northstar-minerals__primary-horizontal.png) |
-| Harrison Vale Partners and Wolf Ridge Holdings | External investors; financing and director relationships do not supply operational vetoes or privileged commercial access. | [Investor chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/External-Investors), [Board/capital record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
-| Gid's balloon activity | Personal biographical context, not corporate operations. | [Willow/Klein history](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [boundary record](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) |
-| Corporate service and infrastructure providers | Third parties with separately recorded selection, contract and deployment status. A selected brand is not an installed service or owned building. | [Services register and guide](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies), [runtime estate](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) |
+| Quality Forest Communications | Eli Hoberg’s earlier forestry-communications company, recorded as part of his history. | [Willow/Klein history](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [identity decision](https://github.com/akaper275/SABLEHARBOR/wiki/Quality-Forest-Communications-Approved-Visual-Identity), [logo](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/quality-forest-communications__primary-horizontal.png) |
+| Northstar Minerals, Inc. | External Wyoming Red Wash seller led by Henry Norwood; separate from the ARU sale. | [Red Wash transaction history](https://github.com/akaper275/SABLEHARBOR/wiki/Red-Wash-Transaction-and-Operating-Record), [identity decision](https://github.com/akaper275/SABLEHARBOR/wiki/Northstar-Minerals-Inc.-Approved-Visual-Identity), [logo](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/assets/brand/logos/northstar-minerals__primary-horizontal.png) |
+| Harrison Vale Partners and Wolf Ridge Holdings | External investors; financing and director relationships do not supply operational vetoes or privileged commercial access. | [Investor chart](https://github.com/akaper275/SABLEHARBOR/wiki/External-Investors), [Board/capital record](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Capital-Governance) |
+| Gid's balloon activity | Personal biographical context, not corporate operations. | [Willow/Klein history](https://github.com/akaper275/SABLEHARBOR/wiki/Willow-and-Klein-Closeout), [boundary record](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) |
+| Corporate service and infrastructure providers | Third parties with separately recorded selection, contract and deployment status. A selected brand is not an installed service or owned building. | [Services register and guide](https://github.com/akaper275/SABLEHARBOR/wiki/Enterprise-Services-Infrastructure-and-External-Dependencies), [runtime estate](https://github.com/akaper275/SABLEHARBOR/wiki/Runtime-Estate-Implementation) |
 
-For a transaction exercise, follow the [Red Wash transaction file](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File) into its native schedules. Seller proceeds do not make seller-wide books part of consolidation. [External counterparties chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Business-Origins-and-Former-Counterparties) retains its source qualifications; the [legal ownership chart](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Industrial-Ownership) answers a different question.
+For a transaction exercise, follow the [Red Wash transaction file](https://github.com/akaper275/SABLEHARBOR/wiki/Red-Wash-Acquisition-Transaction-and-Authority-File) into its native schedules. Seller proceeds do not make seller-wide books part of consolidation. [External counterparties chart](https://github.com/akaper275/SABLEHARBOR/wiki/Business-Origins-and-Former-Counterparties) retains its source qualifications; the [legal ownership chart](https://github.com/akaper275/SABLEHARBOR/wiki/Industrial-Ownership) answers a different question.
 
-Related: [Cradle hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts), [abandoned acquisition opportunities](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities), [Blackridge separate case](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Blackridge-Separate-Case-Universe).
+Related: [Cradle hosts](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-S-External-Hosts), [abandoned acquisition opportunities](https://github.com/akaper275/SABLEHARBOR/wiki/Abandoned-Acquisition-Opportunities), [Blackridge separate case](https://github.com/akaper275/SABLEHARBOR/wiki/Blackridge-Separate-Case-Universe).
 
-[Subject directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Files)
+[Subject directory](https://github.com/akaper275/SABLEHARBOR/wiki/History-and-Relationships) · [Business directory](https://github.com/akaper275/SABLEHARBOR/wiki/Businesses) · [Department directory](https://github.com/akaper275/SABLEHARBOR/wiki/Departments) · [Wiki home](https://github.com/akaper275/SABLEHARBOR/wiki/Home) · [All files](https://github.com/akaper275/SABLEHARBOR/wiki/Files)
 
 <a id="reading-guide"></a>
 
@@ -22,10 +22,10 @@ Related: [Cradle hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Crad
 
 ## Related reading
 
-- [Cradle's external hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Cradle-S-External-Hosts)
-- [Founders, early colleagues and later people](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
-- [Procurement and vendor support](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
-- [Board and committees](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Board-and-Committees)
+- [Cradle's external hosts](https://github.com/akaper275/SABLEHARBOR/wiki/Cradle-S-External-Hosts)
+- [Founders, early colleagues and later people](https://github.com/akaper275/SABLEHARBOR/wiki/Founders-Early-Colleagues-and-Later-People)
+- [Procurement and vendor support](https://github.com/akaper275/SABLEHARBOR/wiki/Procurement-and-Vendor-Support)
+- [Board and committees](https://github.com/akaper275/SABLEHARBOR/wiki/Board-and-Committees)
 
 ## In-depth reading
 
@@ -33,13 +33,13 @@ Related: [Cradle hosts](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Crad
 <details>
 <summary>Supporting records and decision history</summary>
 
-[Records and decisions](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Records-and-Decisions)
+[Records and decisions](https://github.com/akaper275/SABLEHARBOR/wiki/Records-and-Decisions)
 
 Original source text follows. Read each record's date and any later replacement alongside it.
 
 ### Source: Historical programs and external counterparties
 
-[Full reading edition](https://github.com/SquirmyWormy275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) · [Repository source](https://github.com/SquirmyWormy275/SABLEHARBOR/blob/9fc54a971ca51d7be183edfa470e0b857dd6bcb1/docs/business-lines/HISTORICAL_AND_EXTERNAL_BOUNDARIES.md)
+[Full reading edition](https://github.com/akaper275/SABLEHARBOR/wiki/Historical-Programs-and-External-Counterparties) · [Repository source](https://github.com/akaper275/SABLEHARBOR/blob/e517aaa5f4d7441d131197cd76516923ebd9e643/docs/business-lines/HISTORICAL_AND_EXTERNAL_BOUNDARIES.md)
 
 **Document ID:** `SH-BIZ-BOUNDARY-001`
 **Version:** 1.0.0
